@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28 10:21 UTC",
+ "checked": "2026-11-28 18:54 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -302,11 +302,11 @@
     "Hitpoints": 95,
     "Ranged": 92,
     "Magic": 94,
-    "Prayer": 80,
+    "Prayer": 81,
     "Slayer": 75,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1917
+    "Overall": 1918
    },
    "top_kc": [
     {
@@ -315,7 +315,7 @@
     },
     {
      "name": "Mad Angel",
-     "kc": 205
+     "kc": 251
     },
     {
      "name": "Wintertodt",
@@ -361,7 +361,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 204
+     "gain": 250
     },
     {
      "name": "The Royal Titans",
@@ -395,7 +395,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 204
+     "gain": 250
     },
     {
      "name": "The Royal Titans",
@@ -3516,11 +3516,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 204,
+    "kills": 250,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 204
+      "kills": 250
      }
     ],
     "on_it_kills": [],
@@ -4848,11 +4848,11 @@
   },
   {
    "boss": "Mad Angel",
-   "kills": 204,
+   "kills": 250,
    "by": [
     {
      "player": "DemonWolfy",
-     "kills": 204
+     "kills": 250
     }
    ]
   },
@@ -5131,7 +5131,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 884,
+   "kills": 930,
    "top": [
     {
      "name": "Brutus",
@@ -5139,7 +5139,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 204
+     "gain": 250
     },
     {
      "name": "The Royal Titans",
