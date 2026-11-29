@@ -107,7 +107,7 @@ KC_TILES = {
     "Little": {
         1: ["Mad Angel", "Grotesque Guardians"], 2: ["The Royal Titans"], 3: ["Zulrah", "Kraken"], 4: RAIDS,
         6: GWD, 7: ["The Hueycoatl"], 8: ["Dagannoth Rex", "Dagannoth Prime", "Dagannoth Supreme"],
-        9: ["Lunar Chests"], 10: ["Barrows Chests"], 11: ["Wintertodt", "Tempoross", "The Hueycoatl"],
+        9: ["Lunar Chests"], 10: ["Barrows Chests"], 11: ["Wintertodt", "Tempoross", "The Hueycoatl", "The Fractured Archive"],
         12: ["Obor", "Bryophyta"], 13: ["TzTok-Jad"], 14: ["Vorkath", "King Black Dragon"], 15: ["Sarachnis"],
         16: ["Grotesque Guardians", "General Graardor"], 17: ["General Graardor", "Theatre of Blood"], 18: RAIDS,
         19: GWD, 20: ["Scorpia", "Chaos Fanatic", "Crazy Archaeologist"], 21: ["Brutus"],
@@ -115,7 +115,7 @@ KC_TILES = {
     },
     "Big": {
         1: ["Maggot King"], 2: ["Yama"], 3: ["Doom of Mokhaiotl"],
-        4: ["Theatre of Blood", "Theatre of Blood: Hard Mode", "Tombs of Amascut", "Tombs of Amascut: Expert Mode"],
+        4: ["Theatre of Blood", "Theatre of Blood: Hard Mode", "Tombs of Amascut", "Tombs of Amascut: Expert Mode", "The Fractured Archive"],
         6: DT2, 7: ["Nex"], 8: ["Chambers of Xeric", "Chambers of Xeric: Challenge Mode", "Theatre of Blood", "Theatre of Blood: Hard Mode"],
         10: RAIDS, 11: ["Zalcano"], 12: ["Phantom Muspah"], 14: DT2, 15: ["The Gauntlet", "The Corrupted Gauntlet"],
         16: GWD + ["Nex"],
