@@ -22,6 +22,7 @@
  "Primal Sin": {
   "tiles": [
    6,
+   12,
    14,
    15,
    19,
@@ -33,7 +34,8 @@
    "Sarachnis (15)",
    "Vorkath for visage and dragonbone necklace (14, 23)",
    "Yama any time",
-   "Bandos for God Wars uniques (☆6, ☆19)"
+   "Bandos for God Wars uniques (☆6, ☆19)",
+   "Obor for the club (12): 176 chests so far"
   ],
   "notes": "Prefers group content and tiles not logged yet. Slayer 99, so the only Little Boy who can do Krakens for tile 3 (1,227 Kraken kills). Very experienced at the Dagannoth Kings (400+ kills of each), so a good partner for tile ☆8."
  },
@@ -41,6 +43,7 @@
   "tiles": [
    1,
    4,
+   11,
    18,
    21,
    25
@@ -49,13 +52,20 @@
    "Mad Angel (1)",
    "Mixology: chugging barrel or potion storage (25)",
    "ToA (4, 18)",
-   "Brutus for cow slippers (21): ~500 kills, two Beef pets so far"
+   "Brutus for cow slippers (21): ~500 kills, two Beef pets so far",
+   "Wintertodt for a tome (11)"
   ],
   "notes": "First bingo, GMT. New to DKs and God Wars."
  },
  "Trobro12": {
-  "tiles": [],
-  "going": [],
+  "tiles": [
+   13,
+   23
+  ],
+  "going": [
+   "Fire cape (13)",
+   "Vorkath heads (23): 1 of 10"
+  ],
   "notes": "Mobile only, first bingo: no RuneLite plugins. Proof is a screenshot with the event password typed in chat. Good fit for tile 12 (Obor or Bryophyta): already has Bryophyta 43 and Obor 11 kills, and it works on mobile. The club or essence is 1/118 per boss kill."
  },
  "SSora": {
@@ -65,6 +75,7 @@
    7,
    8,
    10,
+   12,
    15,
    17
   ],
@@ -76,7 +87,8 @@
    "8-man ToA (10)",
    "CG speed CAs (15)",
    "Jars on slayer (17)",
-   "Inferno help"
+   "Inferno help",
+   "Muspah for venator shards (12): 1 of 2"
   ],
   "notes": "Team captain. Can teach most content. Skipping tiles where they already have the CA (13, 14). Ping for group content."
  },
@@ -98,7 +110,8 @@
    "Zalcano (11)",
    "God Wars squad this week (☆16, and helps Little ☆6/☆19)",
    "Yama duos (☆2, 18)",
-   "Quartz for the sceptre (19)"
+   "Quartz for the sceptre (19)",
+   "Up for a Hueycoatl team to help the Little Boys with a tome (Little 11)"
   ],
   "notes": ""
  },

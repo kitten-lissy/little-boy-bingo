@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29 17:46 UTC",
+ "checked": "2026-11-29 19:34 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -45,7 +45,7 @@
     },
     {
      "name": "Barrows Chests",
-     "kc": 52
+     "kc": 53
     },
     {
      "name": "Hespori",
@@ -132,7 +132,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 30
+     "gain": 31
     },
     {
      "name": "Tempoross",
@@ -146,7 +146,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 30
+     "gain": 31
     },
     {
      "name": "Tempoross",
@@ -219,7 +219,8 @@
     "Sarachnis (15)",
     "Vorkath for visage and dragonbone necklace (14, 23)",
     "Yama any time",
-    "Bandos for God Wars uniques (\u26066, \u260619)"
+    "Bandos for God Wars uniques (\u26066, \u260619)",
+    "Obor for the club (12): 176 chests so far"
    ],
    "notes": "Prefers group content and tiles not logged yet. Slayer 99, so the only Little Boy who can do Krakens for tile 3 (1,227 Kraken kills). Very experienced at the Dagannoth Kings (400+ kills of each), so a good partner for tile \u26068.",
    "baseline_has_log": true,
@@ -239,7 +240,7 @@
     },
     {
      "name": "Obor",
-     "gain": 149
+     "gain": 166
     },
     {
      "name": "Brutus",
@@ -265,7 +266,7 @@
     },
     {
      "name": "Obor",
-     "gain": 149
+     "gain": 166
     },
     {
      "name": "Brutus",
@@ -349,7 +350,8 @@
     "Mad Angel (1)",
     "Mixology: chugging barrel or potion storage (25)",
     "ToA (4, 18)",
-    "Brutus for cow slippers (21): ~500 kills, two Beef pets so far"
+    "Brutus for cow slippers (21): ~500 kills, two Beef pets so far",
+    "Wintertodt for a tome (11)"
    ],
    "notes": "First bingo, GMT. New to DKs and God Wars.",
    "baseline_has_log": true,
@@ -497,7 +499,10 @@
    "log_items": 0,
    "has_baseline": true,
    "log_since": "",
-   "going": [],
+   "going": [
+    "Fire cape (13)",
+    "Vorkath heads (23): 1 of 10"
+   ],
    "notes": "Mobile only, first bingo: no RuneLite plugins. Proof is a screenshot with the event password typed in chat. Good fit for tile 12 (Obor or Bryophyta): already has Bryophyta 43 and Obor 11 kills, and it works on mobile. The club or essence is 1/118 per boss kill.",
    "baseline_has_log": false,
    "new_items": [],
@@ -606,7 +611,8 @@
     "8-man ToA (10)",
     "CG speed CAs (15)",
     "Jars on slayer (17)",
-    "Inferno help"
+    "Inferno help",
+    "Muspah for venator shards (12): 1 of 2"
    ],
    "notes": "Team captain. Can teach most content. Skipping tiles where they already have the CA (13, 14). Ping for group content.",
    "baseline_has_log": true,
@@ -1826,6 +1832,10 @@
      "gain": 16
     },
     {
+     "name": "The Fractured Archive",
+     "gain": 6
+    },
+    {
      "name": "Vardorvis",
      "gain": 5
     },
@@ -1835,10 +1845,6 @@
     },
     {
      "name": "Sarachnis",
-     "gain": 4
-    },
-    {
-     "name": "The Fractured Archive",
      "gain": 4
     },
     {
@@ -1876,6 +1882,10 @@
      "gain": 16
     },
     {
+     "name": "The Fractured Archive",
+     "gain": 6
+    },
+    {
      "name": "Vardorvis",
      "gain": 5
     },
@@ -1885,10 +1895,6 @@
     },
     {
      "name": "Sarachnis",
-     "gain": 4
-    },
-    {
-     "name": "The Fractured Archive",
      "gain": 4
     },
     {
@@ -1974,7 +1980,8 @@
     "Zalcano (11)",
     "God Wars squad this week (\u260616, and helps Little \u26066/\u260619)",
     "Yama duos (\u26062, 18)",
-    "Quartz for the sceptre (19)"
+    "Quartz for the sceptre (19)",
+    "Up for a Hueycoatl team to help the Little Boys with a tome (Little 11)"
    ],
    "notes": "",
    "baseline_has_log": true,
@@ -2405,7 +2412,7 @@
      },
      {
       "player": "DemonWolfy",
-      "state": "can",
+      "state": "claimed",
       "why": ""
      },
      {
@@ -2427,7 +2434,7 @@
      },
      {
       "player": "Primal Sin",
-      "state": "can",
+      "state": "claimed",
       "why": ""
      },
      {
@@ -2464,7 +2471,7 @@
      },
      {
       "player": "Trobro12",
-      "state": "can",
+      "state": "claimed",
       "why": ""
      }
     ]
@@ -2734,7 +2741,7 @@
      },
      {
       "player": "Trobro12",
-      "state": "unknown",
+      "state": "claimed",
       "why": "check: Dragon Slayer II"
      }
     ]
@@ -3044,7 +3051,7 @@
     "cells": [
      {
       "player": "SSora",
-      "state": "can",
+      "state": "claimed",
       "why": ""
      },
      {
@@ -3429,14 +3436,14 @@
    "tile": 12,
    "little": "Big mean Greenie or Mr Mammal?",
    "big": "Purple Prison",
-   "little_state": "open",
+   "little_state": "claimed",
    "big_state": "claimed"
   },
   {
    "tile": 13,
    "little": "Hot Stuff",
    "big": "Speedy Boys",
-   "little_state": "open",
+   "little_state": "claimed",
    "big_state": "open"
   },
   {
@@ -3627,11 +3634,17 @@
      }
     ],
     "on_it_kills": [],
-    "state": "on",
+    "state": "done",
     "on_it": [
      "DemonWolfy"
     ],
-    "drops": [],
+    "drops": [
+     {
+      "player": "DemonWolfy",
+      "item": "Jewel of the Sun (ToA gem)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Uncomfortable Raider",
     "other_state": "on"
@@ -3648,9 +3661,9 @@
     "state": "none",
     "on_it": [],
     "drops": [],
-    "x2": false,
+    "x2": true,
     "other_title": "HOW RARE IS IT??",
-    "other_state": "none"
+    "other_state": "done"
    },
    {
     "tile": 6,
@@ -3697,9 +3710,15 @@
      "DemonWolfy",
      "Primal Sin"
     ],
-    "state": "on",
+    "state": "done",
     "on_it": [],
-    "drops": [],
+    "drops": [
+     {
+      "player": "Primal Sin",
+      "item": "3 x Hueycoatl hide",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Time to get Nexy",
     "other_state": "on"
@@ -3726,7 +3745,7 @@
     ],
     "x2": true,
     "other_title": "Nice Recolor!",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 9,
@@ -3750,11 +3769,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 30,
+    "kills": 31,
     "kills_by": [
      {
       "player": "Kitten Lissy",
-      "kills": 30
+      "kills": 31
      }
     ],
     "on_it_kills": [],
@@ -3802,12 +3821,12 @@
      }
     ],
     "on_it_kills": [
-     "DemonWolfy",
      "Primal Sin"
     ],
     "state": "on",
     "on_it": [
-     "Kitten Lissy"
+     "Kitten Lissy",
+     "DemonWolfy"
     ],
     "drops": [],
     "x2": true,
@@ -3820,11 +3839,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 150,
+    "kills": 167,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 149
+      "kills": 166
      },
      {
       "player": "DemonWolfy",
@@ -3832,11 +3851,12 @@
      }
     ],
     "on_it_kills": [
-     "Primal Sin",
      "DemonWolfy"
     ],
     "state": "on",
-    "on_it": [],
+    "on_it": [
+     "Primal Sin"
+    ],
     "drops": [],
     "x2": true,
     "other_title": "Purple Prison",
@@ -3847,7 +3867,7 @@
     "title": "Hot Stuff",
     "starred": false,
     "manual": true,
-    "progress": "",
+    "progress": "2 of 4 fire capes confirmed (Primal Sin, DemonWolfy); Trobro12 working on it",
     "kills": 1,
     "kills_by": [
      {
@@ -3859,17 +3879,24 @@
      "DemonWolfy"
     ],
     "state": "on",
-    "on_it": [],
+    "on_it": [
+     "Trobro12"
+    ],
     "drops": [
      {
       "player": "Primal Sin",
       "item": "Fire cape",
       "manual": true
+     },
+     {
+      "player": "DemonWolfy",
+      "item": "Fire cape",
+      "manual": true
      }
     ],
-    "x2": false,
+    "x2": true,
     "other_title": "Speedy Boys",
-    "other_state": "none"
+    "other_state": "on"
    },
    {
     "tile": 14,
@@ -3957,7 +3984,7 @@
     "title": "Dropping Defence Matters",
     "starred": false,
     "manual": false,
-    "progress": "",
+    "progress": "BGS from scratch: shard 3 in (Primal Sin); need shards 1 and 2 and a Bandos hilt",
     "kills": 257,
     "kills_by": [
      {
@@ -3974,7 +4001,13 @@
     ],
     "state": "on",
     "on_it": [],
-    "drops": [],
+    "drops": [
+     {
+      "player": "Primal Sin",
+      "item": "Godsword shard 3 (General Graardor)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "One man, One Jar",
     "other_state": "on"
@@ -4004,7 +4037,7 @@
     "drops": [],
     "x2": true,
     "other_title": "Contract Killer",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 19,
@@ -4051,7 +4084,7 @@
     "title": "Beefy Tile",
     "starred": false,
     "manual": false,
-    "progress": "3 of 4 pairs (official board)",
+    "progress": "4 of 4 pairs: done",
     "kills": 1243,
     "kills_by": [
      {
@@ -4078,7 +4111,7 @@
     "on_it_kills": [
      "Trobro12"
     ],
-    "state": "on",
+    "state": "done",
     "on_it": [
      "Kitten Lissy",
      "Primal Sin",
@@ -4093,11 +4126,16 @@
       "player": "DemonWolfy",
       "item": "Cow slippers",
       "manual": true
+     },
+     {
+      "player": "Trobro12",
+      "item": "Cow slippers (4th pair, tile complete)",
+      "manual": true
      }
     ],
     "x2": true,
     "other_title": "Unholy Cow!",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 22,
@@ -4120,7 +4158,7 @@
     "title": "Dragon Slayer",
     "starred": false,
     "manual": false,
-    "progress": "",
+    "progress": "1 of 10 Vorkath heads (Trobro12)",
     "kills": 59,
     "kills_by": [
      {
@@ -4128,14 +4166,19 @@
       "kills": 59
      }
     ],
-    "on_it_kills": [
-     "Trobro12"
-    ],
+    "on_it_kills": [],
     "state": "on",
     "on_it": [
-     "Primal Sin"
+     "Primal Sin",
+     "Trobro12"
     ],
-    "drops": [],
+    "drops": [
+     {
+      "player": "Trobro12",
+      "item": "Vorkath's head (1 of 10)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Kasper's Nightmare",
     "other_state": "on"
@@ -4160,7 +4203,7 @@
     ],
     "x2": true,
     "other_title": "Can I pet it?",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 25,
@@ -4171,14 +4214,20 @@
     "kills": 0,
     "kills_by": [],
     "on_it_kills": [],
-    "state": "on",
+    "state": "done",
     "on_it": [
      "DemonWolfy"
     ],
-    "drops": [],
-    "x2": false,
+    "drops": [
+     {
+      "player": "DemonWolfy",
+      "item": "Potion storage (Mixology)",
+      "manual": true
+     }
+    ],
+    "x2": true,
     "other_title": "You can't Be Tzharrious",
-    "other_state": "none"
+    "other_state": "done"
    }
   ],
   "Big": [
@@ -4285,7 +4334,7 @@
     "drops": [],
     "x2": true,
     "other_title": "ZE PANTY RAID",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 5,
@@ -4296,9 +4345,15 @@
     "kills": 0,
     "kills_by": [],
     "on_it_kills": [],
-    "state": "none",
+    "state": "done",
     "on_it": [],
-    "drops": [],
+    "drops": [
+     {
+      "player": "SSora",
+      "item": "Mist battlestaff (Greater abyssal demon)",
+      "manual": true
+     }
+    ],
     "x2": false,
     "other_title": "Guarding my face",
     "other_state": "none"
@@ -4358,7 +4413,7 @@
     "drops": [],
     "x2": true,
     "other_title": "Hueycoatl and the News",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 8,
@@ -4374,11 +4429,17 @@
      }
     ],
     "on_it_kills": [],
-    "state": "on",
+    "state": "done",
     "on_it": [
      "SSora"
     ],
-    "drops": [],
+    "drops": [
+     {
+      "player": "SSora",
+      "item": "Pete Kayer cape unlocked",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Daggan These Nuts",
     "other_state": "on"
@@ -4458,7 +4519,7 @@
     "title": "Purple Prison",
     "starred": false,
     "manual": false,
-    "progress": "",
+    "progress": "1 of 2 venator shards (SSora, 23 Nov)",
     "kills": 95,
     "kills_by": [
      {
@@ -4466,14 +4527,19 @@
       "kills": 95
      }
     ],
-    "on_it_kills": [
-     "SSora"
-    ],
+    "on_it_kills": [],
     "state": "on",
     "on_it": [
+     "SSora",
      "Caffeine Guy"
     ],
-    "drops": [],
+    "drops": [
+     {
+      "player": "SSora",
+      "item": "Venator shard (1 of 2)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Big mean Greenie or Mr Mammal?",
     "other_state": "on"
@@ -4483,13 +4549,19 @@
     "title": "Speedy Boys",
     "starred": false,
     "manual": true,
-    "progress": "",
+    "progress": "Seren killed in 3:19.80 (SSora); Galvek and Glough still to confirm",
     "kills": 0,
     "kills_by": [],
     "on_it_kills": [],
-    "state": "none",
+    "state": "on",
     "on_it": [],
-    "drops": [],
+    "drops": [
+     {
+      "player": "SSora",
+      "item": "Fragment of Seren in 3:19.80",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Hot Stuff",
     "other_state": "on"
@@ -4623,12 +4695,18 @@
      }
     ],
     "on_it_kills": [],
-    "state": "on",
+    "state": "done",
     "on_it": [
      "Lasrgatr",
      "Caffeine Guy"
     ],
-    "drops": [],
+    "drops": [
+     {
+      "player": "Caffeine Guy",
+      "item": "No Pressure grandmaster task (accepted in place of a Yama contract)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Getting the hang of this",
     "other_state": "on"
@@ -4638,7 +4716,7 @@
     "title": "Fancy Staff",
     "starred": false,
     "manual": false,
-    "progress": "",
+    "progress": "Ancient icon in (SSora); still need the ancient staff and a DT2 diamond",
     "kills": 108,
     "kills_by": [
      {
@@ -4657,7 +4735,13 @@
     "on_it": [
      "Lasrgatr"
     ],
-    "drops": [],
+    "drops": [
+     {
+      "player": "SSora",
+      "item": "Ancient icon (Phantom Muspah)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "You GODa be kidding me",
     "other_state": "on"
@@ -4710,17 +4794,22 @@
     "on_it_kills": [
      "SSora"
     ],
-    "state": "on",
+    "state": "done",
     "on_it": [],
     "drops": [
      {
       "player": "SSora",
       "item": "Cow slippers"
+     },
+     {
+      "player": "SSora",
+      "item": "Brutus slippers (Demonic Brutus, kill 1)",
+      "manual": true
      }
     ],
     "x2": true,
     "other_title": "Beefy Tile",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 22,
@@ -4782,12 +4871,17 @@
     "kills": 0,
     "kills_by": [],
     "on_it_kills": [],
-    "state": "on",
+    "state": "done",
     "on_it": [],
     "drops": [
      {
       "player": "SSora",
       "item": "Lil' Zik"
+     },
+     {
+      "player": "SSora",
+      "item": "Skotos (pet, from Skotizo)",
+      "manual": true
      }
     ],
     "x2": true,
@@ -4808,12 +4902,18 @@
      }
     ],
     "on_it_kills": [],
-    "state": "none",
+    "state": "done",
     "on_it": [],
-    "drops": [],
+    "drops": [
+     {
+      "player": "SSora",
+      "item": "TzHaar-Ket-Rak's Fifth Challenge completed",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "CHUG CHUG CHUG",
-    "other_state": "on"
+    "other_state": "done"
    }
   ]
  },
@@ -4894,11 +4994,11 @@
   },
   {
    "boss": "Obor",
-   "kills": 149,
+   "kills": 166,
    "by": [
     {
      "player": "Primal Sin",
-     "kills": 149
+     "kills": 166
     }
    ]
   },
@@ -4976,11 +5076,11 @@
   },
   {
    "boss": "Barrows Chests",
-   "kills": 30,
+   "kills": 31,
    "by": [
     {
      "player": "Kitten Lissy",
-     "kills": 30
+     "kills": 31
     }
    ]
   },
@@ -5005,6 +5105,16 @@
     {
      "player": "Lasrgatr",
      "kills": 4
+    }
+   ]
+  },
+  {
+   "boss": "The Fractured Archive",
+   "kills": 6,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 6
     }
    ]
   },
@@ -5044,16 +5154,6 @@
   },
   {
    "boss": "Duke Sucellus",
-   "kills": 4,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 4
-    }
-   ]
-  },
-  {
-   "boss": "The Fractured Archive",
    "kills": 4,
    "by": [
     {
@@ -5190,7 +5290,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 646,
+   "kills": 663,
    "top": [
     {
      "name": "General Graardor",
@@ -5198,7 +5298,7 @@
     },
     {
      "name": "Obor",
-     "gain": 149
+     "gain": 166
     },
     {
      "name": "Brutus",
@@ -5209,7 +5309,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 457,
+   "kills": 459,
    "top": [
     {
      "name": "Maggot King",
@@ -5247,7 +5347,7 @@
   {
    "player": "Kitten Lissy",
    "board": "Little",
-   "kills": 274,
+   "kills": 275,
    "top": [
     {
      "name": "Brutus",
@@ -5255,7 +5355,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 30
+     "gain": 31
     },
     {
      "name": "Tempoross",
