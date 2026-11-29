@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29 00:34 UTC",
+ "checked": "2026-11-29 08:42 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -238,12 +238,12 @@
      "gain": 255
     },
     {
-     "name": "Brutus",
-     "gain": 131
+     "name": "Obor",
+     "gain": 149
     },
     {
-     "name": "Obor",
-     "gain": 121
+     "name": "Brutus",
+     "gain": 131
     },
     {
      "name": "The Royal Titans",
@@ -264,12 +264,12 @@
      "gain": 255
     },
     {
-     "name": "Brutus",
-     "gain": 131
+     "name": "Obor",
+     "gain": 149
     },
     {
-     "name": "Obor",
-     "gain": 121
+     "name": "Brutus",
+     "gain": 131
     },
     {
      "name": "The Royal Titans",
@@ -436,13 +436,13 @@
     "Strength": 83,
     "Defence": 82,
     "Hitpoints": 86,
-    "Ranged": 82,
+    "Ranged": 83,
     "Magic": 81,
     "Prayer": 69,
     "Slayer": 74,
     "Agility": 66,
     "Herblore": 83,
-    "Overall": 1823
+    "Overall": 1824
    },
    "top_kc": [
     {
@@ -455,7 +455,7 @@
     },
     {
      "name": "Vorkath",
-     "kc": 48
+     "kc": 56
     },
     {
      "name": "Nightmare",
@@ -496,7 +496,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 48
+     "gain": 56
     },
     {
      "name": "Hespori",
@@ -514,7 +514,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 48
+     "gain": 56
     },
     {
      "name": "Hespori",
@@ -3804,11 +3804,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 122,
+    "kills": 150,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 121
+      "kills": 149
      },
      {
       "player": "DemonWolfy",
@@ -3861,11 +3861,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 48,
+    "kills": 56,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 48
+      "kills": 56
      }
     ],
     "on_it_kills": [
@@ -4099,11 +4099,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 48,
+    "kills": 56,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 48
+      "kills": 56
      }
     ],
     "on_it_kills": [
@@ -4867,22 +4867,22 @@
    ]
   },
   {
+   "boss": "Obor",
+   "kills": 149,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 149
+    }
+   ]
+  },
+  {
    "boss": "Zulrah",
    "kills": 135,
    "by": [
     {
      "player": "SSora",
      "kills": 135
-    }
-   ]
-  },
-  {
-   "boss": "Obor",
-   "kills": 121,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 121
     }
    ]
   },
@@ -4908,11 +4908,11 @@
   },
   {
    "boss": "Vorkath",
-   "kills": 48,
+   "kills": 56,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 48
+     "kills": 56
     }
    ]
   },
@@ -5150,19 +5150,19 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 618,
+   "kills": 646,
    "top": [
     {
      "name": "General Graardor",
      "gain": 255
     },
     {
-     "name": "Brutus",
-     "gain": 131
+     "name": "Obor",
+     "gain": 149
     },
     {
-     "name": "Obor",
-     "gain": 121
+     "name": "Brutus",
+     "gain": 131
     }
    ]
   },
@@ -5188,7 +5188,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 426,
+   "kills": 434,
    "top": [
     {
      "name": "Brutus",
@@ -5200,7 +5200,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 48
+     "gain": 56
     }
    ]
   },
