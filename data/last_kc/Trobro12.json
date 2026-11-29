@@ -19,7 +19,7 @@
  "Tombs of Amascut": 2,
  "Venenatis": 3,
  "Vet'ion": 16,
- "Vorkath": 40,
+ "Vorkath": 48,
  "Wintertodt": 8,
  "Zulrah": 1,
  "_skills": {
@@ -38,14 +38,14 @@
   "Hunter": 70,
   "Magic": 81,
   "Mining": 73,
-  "Overall": 1822,
+  "Overall": 1823,
   "Prayer": 69,
   "Ranged": 82,
   "Runecraft": 73,
   "Sailing": 45,
   "Slayer": 74,
   "Smithing": 76,
-  "Strength": 82,
+  "Strength": 83,
   "Thieving": 75,
   "Woodcutting": 71
  }
