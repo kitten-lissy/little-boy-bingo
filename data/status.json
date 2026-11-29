@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29 08:42 UTC",
+ "checked": "2026-11-29 17:46 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -306,7 +306,7 @@
     "Slayer": 75,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1918
+    "Overall": 1919
    },
    "top_kc": [
     {
@@ -319,7 +319,7 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 87
+     "kc": 91
     },
     {
      "name": "Deranged Archaeologist",
@@ -338,8 +338,8 @@
      "kc": 16
     },
     {
-     "name": "Tempoross",
-     "kc": 14
+     "name": "Sarachnis",
+     "kc": 15
     }
    ],
    "log_items": 136,
@@ -366,6 +366,14 @@
     {
      "name": "The Royal Titans",
      "gain": 19
+    },
+    {
+     "name": "Sarachnis",
+     "gain": 14
+    },
+    {
+     "name": "Wintertodt",
+     "gain": 4
     },
     {
      "name": "The Hueycoatl",
@@ -400,6 +408,14 @@
     {
      "name": "The Royal Titans",
      "gain": 19
+    },
+    {
+     "name": "Sarachnis",
+     "gain": 14
+    },
+    {
+     "name": "Wintertodt",
+     "gain": 4
     },
     {
      "name": "The Hueycoatl",
@@ -455,14 +471,14 @@
     },
     {
      "name": "Vorkath",
-     "kc": 56
-    },
-    {
-     "name": "Nightmare",
-     "kc": 48
+     "kc": 59
     },
     {
      "name": "Hespori",
+     "kc": 49
+    },
+    {
+     "name": "Nightmare",
      "kc": 48
     },
     {
@@ -496,11 +512,11 @@
     },
     {
      "name": "Vorkath",
-     "gain": 56
+     "gain": 59
     },
     {
      "name": "Hespori",
-     "gain": 3
+     "gain": 4
     }
    ],
    "kc_all": [
@@ -514,11 +530,11 @@
     },
     {
      "name": "Vorkath",
-     "gain": 56
+     "gain": 59
     },
     {
      "name": "Hespori",
-     "gain": 3
+     "gain": 4
     }
    ]
   },
@@ -3770,14 +3786,14 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 8,
+    "kills": 12,
     "kills_by": [
      {
-      "player": "Kitten Lissy",
-      "kills": 3
+      "player": "DemonWolfy",
+      "kills": 7
      },
      {
-      "player": "DemonWolfy",
+      "player": "Kitten Lissy",
       "kills": 3
      },
      {
@@ -3861,11 +3877,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 56,
+    "kills": 59,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 56
+      "kills": 59
      }
     ],
     "on_it_kills": [
@@ -3886,18 +3902,24 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 21,
+    "kills": 35,
     "kills_by": [
      {
       "player": "Caffeine Guy",
       "kills": 17
      },
      {
+      "player": "DemonWolfy",
+      "kills": 14
+     },
+     {
       "player": "SSora",
       "kills": 4
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "DemonWolfy"
+    ],
     "state": "on",
     "on_it": [
      "Primal Sin"
@@ -4099,11 +4121,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 56,
+    "kills": 59,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 56
+      "kills": 59
      }
     ],
     "on_it_kills": [
@@ -4561,7 +4583,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 218,
+    "kills": 232,
     "kills_by": [
      {
       "player": "SSora",
@@ -4570,6 +4592,10 @@
      {
       "player": "Caffeine Guy",
       "kills": 78
+     },
+     {
+      "player": "DemonWolfy",
+      "kills": 14
      }
     ],
     "on_it_kills": [],
@@ -4908,11 +4934,29 @@
   },
   {
    "boss": "Vorkath",
-   "kills": 56,
+   "kills": 59,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 56
+     "kills": 59
+    }
+   ]
+  },
+  {
+   "boss": "Sarachnis",
+   "kills": 35,
+   "by": [
+    {
+     "player": "Caffeine Guy",
+     "kills": 17
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 14
+    },
+    {
+     "player": "SSora",
+     "kills": 4
     }
    ]
   },
@@ -4951,20 +4995,6 @@
    ]
   },
   {
-   "boss": "Sarachnis",
-   "kills": 21,
-   "by": [
-    {
-     "player": "Caffeine Guy",
-     "kills": 17
-    },
-    {
-     "player": "SSora",
-     "kills": 4
-    }
-   ]
-  },
-  {
    "boss": "Vardorvis",
    "kills": 9,
    "by": [
@@ -4989,6 +5019,26 @@
     {
      "player": "Primal Sin",
      "kills": 2
+    }
+   ]
+  },
+  {
+   "boss": "Wintertodt",
+   "kills": 4,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 4
+    }
+   ]
+  },
+  {
+   "boss": "Hespori",
+   "kills": 4,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 4
     }
    ]
   },
@@ -5038,16 +5088,6 @@
    "by": [
     {
      "player": "DemonWolfy",
-     "kills": 3
-    }
-   ]
-  },
-  {
-   "boss": "Hespori",
-   "kills": 3,
-   "by": [
-    {
-     "player": "Trobro12",
      "kills": 3
     }
    ]
@@ -5131,7 +5171,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 930,
+   "kills": 948,
    "top": [
     {
      "name": "Brutus",
@@ -5188,7 +5228,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 434,
+   "kills": 438,
    "top": [
     {
      "name": "Brutus",
@@ -5200,7 +5240,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 56
+     "gain": 59
     }
    ]
   },
