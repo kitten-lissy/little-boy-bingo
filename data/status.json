@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30 08:11 UTC",
+ "checked": "2026-11-30 14:09 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -221,7 +221,8 @@
     "Yama any time",
     "Bandos for God Wars uniques (\u26066, \u260619)",
     "Obor for the club (12): 176 chests so far",
-    "Royal Titans for the ice crown (\u26062)"
+    "Royal Titans for the ice crown (\u26062)",
+    "Crazy Archaeologist for ward shards (20): 74 kills so far"
    ],
    "notes": "Prefers group content and tiles not logged yet. Slayer 99, so the only Little Boy who can do Krakens for tile 3 (1,227 Kraken kills). Very experienced at the Dagannoth Kings (400+ kills of each), so a good partner for tile \u26068.",
    "baseline_has_log": true,
@@ -307,7 +308,7 @@
    "combat": 113,
    "skills": {
     "Attack": 88,
-    "Strength": 89,
+    "Strength": 90,
     "Defence": 88,
     "Hitpoints": 95,
     "Ranged": 92,
@@ -316,7 +317,7 @@
     "Slayer": 75,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1919
+    "Overall": 1920
    },
    "top_kc": [
     {
@@ -325,7 +326,7 @@
     },
     {
      "name": "Mad Angel",
-     "kc": 251
+     "kc": 300
     },
     {
      "name": "Wintertodt",
@@ -372,7 +373,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 250
+     "gain": 299
     },
     {
      "name": "The Royal Titans",
@@ -414,7 +415,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 250
+     "gain": 299
     },
     {
      "name": "The Royal Titans",
@@ -622,7 +623,8 @@
     "CG speed CAs (15)",
     "Jars on slayer (17)",
     "Inferno help",
-    "Muspah for venator shards (12): 1 of 2"
+    "Muspah for venator shards (12): 1 of 2",
+    "Colosseum for Tonalztics or the pet (22): quiver already owned"
    ],
    "notes": "Team captain. Can teach most content. Skipping tiles where they already have the CA (13, 14). Ping for group content.",
    "baseline_has_log": true,
@@ -802,7 +804,8 @@
     "God Wars squad this week (\u260616, and helps Little \u26066/\u260619)",
     "Yama duos (\u26062, 18)",
     "Quartz for the sceptre (19)",
-    "Up for a Hueycoatl team to help the Little Boys with a tome (Little 11)"
+    "Up for a Hueycoatl team to help the Little Boys with a tome (Little 11)",
+    "Smoke devils for a jar (17): 118 kills so far"
    ],
    "notes": "",
    "baseline_has_log": true,
@@ -1479,7 +1482,7 @@
      },
      {
       "player": "Primal Sin",
-      "state": "can",
+      "state": "claimed",
       "why": ""
      },
      {
@@ -1995,7 +1998,7 @@
      },
      {
       "player": "Lasrgatr",
-      "state": "can",
+      "state": "claimed",
       "why": ""
      },
      {
@@ -2100,7 +2103,7 @@
     "cells": [
      {
       "player": "SSora",
-      "state": "can",
+      "state": "claimed",
       "why": ""
      },
      {
@@ -2321,7 +2324,7 @@
    "tile": 20,
    "little": "Warding off Evil",
    "big": "Void Gatherer",
-   "little_state": "open",
+   "little_state": "claimed",
    "big_state": "open"
   },
   {
@@ -2336,7 +2339,7 @@
    "little": "Pigeon Crusher",
    "big": "Showmanship",
    "little_state": "open",
-   "big_state": "open"
+   "big_state": "claimed"
   },
   {
    "tile": 23,
@@ -2368,11 +2371,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 250,
+    "kills": 299,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 250
+      "kills": 299
      }
     ],
     "on_it_kills": [],
@@ -2904,11 +2907,11 @@
       "kills": 74
      }
     ],
-    "on_it_kills": [
+    "on_it_kills": [],
+    "state": "on",
+    "on_it": [
      "Primal Sin"
     ],
-    "state": "on",
-    "on_it": [],
     "drops": [],
     "x2": false,
     "other_title": "Void Gatherer",
@@ -3491,12 +3494,11 @@
       "kills": 14
      }
     ],
-    "on_it_kills": [
-     "Lasrgatr"
-    ],
+    "on_it_kills": [],
     "state": "on",
     "on_it": [
      "SSora",
+     "Lasrgatr",
      "Caffeine Guy"
     ],
     "drops": [],
@@ -3643,11 +3645,11 @@
       "kills": 1
      }
     ],
-    "on_it_kills": [
+    "on_it_kills": [],
+    "state": "on",
+    "on_it": [
      "SSora"
     ],
-    "state": "on",
-    "on_it": [],
     "drops": [],
     "x2": false,
     "other_title": "Pigeon Crusher",
@@ -3767,6 +3769,16 @@
    ]
   },
   {
+   "boss": "Mad Angel",
+   "kills": 299,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 299
+    }
+   ]
+  },
+  {
    "boss": "General Graardor",
    "kills": 255,
    "by": [
@@ -3791,16 +3803,6 @@
     {
      "player": "DemonWolfy",
      "kills": 19
-    }
-   ]
-  },
-  {
-   "boss": "Mad Angel",
-   "kills": 250,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 250
     }
    ]
   },
@@ -4142,7 +4144,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 948,
+   "kills": 997,
    "top": [
     {
      "name": "Brutus",
@@ -4150,7 +4152,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 250
+     "gain": 299
     },
     {
      "name": "The Royal Titans",
