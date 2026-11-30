@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30 19:49 UTC",
+ "checked": "2026-11-30 21:24 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -45,7 +45,7 @@
     },
     {
      "name": "Barrows Chests",
-     "kc": 67
+     "kc": 69
     },
     {
      "name": "Hespori",
@@ -150,7 +150,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 45
+     "gain": 47
     },
     {
      "name": "Tempoross",
@@ -164,7 +164,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 45
+     "gain": 47
     },
     {
      "name": "Tempoross",
@@ -344,7 +344,7 @@
     },
     {
      "name": "Mad Angel",
-     "kc": 340
+     "kc": 355
     },
     {
      "name": "Wintertodt",
@@ -391,7 +391,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 339
+     "gain": 354
     },
     {
      "name": "The Royal Titans",
@@ -433,7 +433,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 339
+     "gain": 354
     },
     {
      "name": "The Royal Titans",
@@ -2397,11 +2397,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 339,
+    "kills": 354,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 339
+      "kills": 354
      }
     ],
     "on_it_kills": [],
@@ -2622,11 +2622,11 @@
     "starred": false,
     "manual": false,
     "progress": "Pooled toward Karil's: leatherskirt and leathertop in (Kitten Lissy); need coif and crossbow. Also Dharok's helm",
-    "kills": 45,
+    "kills": 47,
     "kills_by": [
      {
       "player": "Kitten Lissy",
-      "kills": 45
+      "kills": 47
      }
     ],
     "on_it_kills": [],
@@ -3826,11 +3826,11 @@
   },
   {
    "boss": "Mad Angel",
-   "kills": 339,
+   "kills": 354,
    "by": [
     {
      "player": "DemonWolfy",
-     "kills": 339
+     "kills": 354
     }
    ]
   },
@@ -3944,11 +3944,11 @@
   },
   {
    "boss": "Barrows Chests",
-   "kills": 45,
+   "kills": 47,
    "by": [
     {
      "player": "Kitten Lissy",
-     "kills": 45
+     "kills": 47
     }
    ]
   },
@@ -4200,7 +4200,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1037,
+   "kills": 1052,
    "top": [
     {
      "name": "Brutus",
@@ -4208,7 +4208,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 339
+     "gain": 354
     },
     {
      "name": "The Royal Titans",
@@ -4257,7 +4257,7 @@
   {
    "player": "Kitten Lissy",
    "board": "Little",
-   "kills": 289,
+   "kills": 291,
    "top": [
     {
      "name": "Brutus",
@@ -4265,7 +4265,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 45
+     "gain": 47
     },
     {
      "name": "Tempoross",
