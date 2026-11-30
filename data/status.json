@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30 00:07 UTC",
+ "checked": "2026-11-30 08:11 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -45,7 +45,7 @@
     },
     {
      "name": "Barrows Chests",
-     "kc": 53
+     "kc": 59
     },
     {
      "name": "Hespori",
@@ -132,7 +132,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 31
+     "gain": 37
     },
     {
      "name": "Tempoross",
@@ -146,7 +146,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 31
+     "gain": 37
     },
     {
      "name": "Tempoross",
@@ -241,7 +241,7 @@
     },
     {
      "name": "Obor",
-     "gain": 166
+     "gain": 196
     },
     {
      "name": "Brutus",
@@ -250,6 +250,10 @@
     {
      "name": "The Royal Titans",
      "gain": 79
+    },
+    {
+     "name": "Crazy Archaeologist",
+     "gain": 74
     },
     {
      "name": "Yama",
@@ -267,7 +271,7 @@
     },
     {
      "name": "Obor",
-     "gain": 166
+     "gain": 196
     },
     {
      "name": "Brutus",
@@ -276,6 +280,10 @@
     {
      "name": "The Royal Titans",
      "gain": 79
+    },
+    {
+     "name": "Crazy Archaeologist",
+     "gain": 74
     },
     {
      "name": "Yama",
@@ -453,7 +461,7 @@
    "skills": {
     "Attack": 83,
     "Strength": 83,
-    "Defence": 82,
+    "Defence": 83,
     "Hitpoints": 86,
     "Ranged": 83,
     "Magic": 81,
@@ -461,7 +469,7 @@
     "Slayer": 74,
     "Agility": 66,
     "Herblore": 84,
-    "Overall": 1825
+    "Overall": 1827
    },
    "top_kc": [
     {
@@ -571,7 +579,7 @@
    "top_kc": [
     {
      "name": "Colosseum Glory",
-     "kc": 38975
+     "kc": 45863
     },
     {
      "name": "Zulrah",
@@ -621,6 +629,10 @@
    "new_items": [],
    "kc_gains": [
     {
+     "name": "Colosseum Glory",
+     "gain": 6888
+    },
+    {
      "name": "Maggot King",
      "gain": 189
     },
@@ -641,6 +653,10 @@
      "gain": 8
     },
     {
+     "name": "Theatre of Blood",
+     "gain": 7
+    },
+    {
      "name": "Vardorvis",
      "gain": 5
     },
@@ -653,24 +669,20 @@
      "gain": 4
     },
     {
-     "name": "Theatre of Blood",
-     "gain": 2
-    },
-    {
      "name": "Alchemical Hydra",
      "gain": 1
     },
     {
      "name": "Brutus",
-     "gain": 1
-    },
-    {
-     "name": "Phosani's Nightmare",
      "gain": 1
     }
    ],
    "kc_all": [
     {
+     "name": "Colosseum Glory",
+     "gain": 6888
+    },
+    {
      "name": "Maggot King",
      "gain": 189
     },
@@ -691,6 +703,10 @@
      "gain": 8
     },
     {
+     "name": "Theatre of Blood",
+     "gain": 7
+    },
+    {
      "name": "Vardorvis",
      "gain": 5
     },
@@ -703,10 +719,6 @@
      "gain": 4
     },
     {
-     "name": "Theatre of Blood",
-     "gain": 2
-    },
-    {
      "name": "Alchemical Hydra",
      "gain": 1
     },
@@ -716,6 +728,10 @@
     },
     {
      "name": "Phosani's Nightmare",
+     "gain": 1
+    },
+    {
+     "name": "Sol Heredit",
      "gain": 1
     }
    ]
@@ -745,7 +761,7 @@
    "top_kc": [
     {
      "name": "Vardorvis",
-     "kc": 2163
+     "kc": 2187
     },
     {
      "name": "The Leviathan",
@@ -793,12 +809,16 @@
    "new_items": [],
    "kc_gains": [
     {
-     "name": "Skotizo",
-     "gain": 17
+     "name": "Thermonuclear Smoke Devil",
+     "gain": 118
     },
     {
      "name": "Vardorvis",
-     "gain": 15
+     "gain": 39
+    },
+    {
+     "name": "Skotizo",
+     "gain": 17
     },
     {
      "name": "The Corrupted Gauntlet",
@@ -807,12 +827,16 @@
    ],
    "kc_all": [
     {
-     "name": "Skotizo",
-     "gain": 17
+     "name": "Thermonuclear Smoke Devil",
+     "gain": 118
     },
     {
      "name": "Vardorvis",
-     "gain": 15
+     "gain": 39
+    },
+    {
+     "name": "Skotizo",
+     "gain": 17
     },
     {
      "name": "The Corrupted Gauntlet",
@@ -856,7 +880,7 @@
     },
     {
      "name": "Araxxor",
-     "kc": 1144
+     "kc": 1149
     },
     {
      "name": "Brutus",
@@ -893,7 +917,7 @@
    "kc_gains": [
     {
      "name": "Araxxor",
-     "gain": 70
+     "gain": 75
     },
     {
      "name": "Sarachnis",
@@ -911,7 +935,7 @@
    "kc_all": [
     {
      "name": "Araxxor",
-     "gain": 70
+     "gain": 75
     },
     {
      "name": "Sarachnis",
@@ -2428,15 +2452,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 7,
+    "kills": 12,
     "kills_by": [
+     {
+      "player": "SSora",
+      "kills": 7
+     },
      {
       "player": "DemonWolfy",
       "kills": 5
-     },
-     {
-      "player": "SSora",
-      "kills": 2
      }
     ],
     "on_it_kills": [],
@@ -2569,11 +2593,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 31,
+    "kills": 37,
     "kills_by": [
      {
       "player": "Kitten Lissy",
-      "kills": 31
+      "kills": 37
      }
     ],
     "on_it_kills": [],
@@ -2643,11 +2667,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 167,
+    "kills": 197,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 166
+      "kills": 196
      },
      {
       "player": "DemonWolfy",
@@ -2789,7 +2813,7 @@
     "starred": false,
     "manual": false,
     "progress": "BGS from scratch: shard 3 in (Primal Sin); need shards 1 and 2 and a Bandos hilt",
-    "kills": 257,
+    "kills": 262,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -2797,7 +2821,7 @@
      },
      {
       "player": "SSora",
-      "kills": 2
+      "kills": 7
      }
     ],
     "on_it_kills": [
@@ -2822,15 +2846,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 7,
+    "kills": 12,
     "kills_by": [
+     {
+      "player": "SSora",
+      "kills": 7
+     },
      {
       "player": "DemonWolfy",
       "kills": 5
-     },
-     {
-      "player": "SSora",
-      "kills": 2
      }
     ],
     "on_it_kills": [],
@@ -2873,10 +2897,17 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 0,
-    "kills_by": [],
-    "on_it_kills": [],
-    "state": "none",
+    "kills": 74,
+    "kills_by": [
+     {
+      "player": "Primal Sin",
+      "kills": 74
+     }
+    ],
+    "on_it_kills": [
+     "Primal Sin"
+    ],
+    "state": "on",
     "on_it": [],
     "drops": [],
     "x2": false,
@@ -2953,9 +2984,9 @@
     "state": "none",
     "on_it": [],
     "drops": [],
-    "x2": false,
+    "x2": true,
     "other_title": "Showmanship",
-    "other_state": "none"
+    "other_state": "on"
    },
    {
     "tile": 23,
@@ -3104,11 +3135,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 15,
+    "kills": 20,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 10
+      "kills": 15
      },
      {
       "player": "DemonWolfy",
@@ -3154,11 +3185,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 24,
+    "kills": 48,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 15
+      "kills": 39
      },
      {
       "player": "SSora",
@@ -3207,11 +3238,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 2,
+    "kills": 7,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 2
+      "kills": 7
      }
     ],
     "on_it_kills": [],
@@ -3252,15 +3283,15 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 7,
+    "kills": 12,
     "kills_by": [
+     {
+      "player": "SSora",
+      "kills": 7
+     },
      {
       "player": "DemonWolfy",
       "kills": 5
-     },
-     {
-      "player": "SSora",
-      "kills": 2
      }
     ],
     "on_it_kills": [],
@@ -3358,11 +3389,11 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 24,
+    "kills": 48,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 15
+      "kills": 39
      },
      {
       "player": "SSora",
@@ -3441,22 +3472,28 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 242,
+    "kills": 365,
     "kills_by": [
      {
       "player": "SSora",
       "kills": 140
      },
      {
+      "player": "Lasrgatr",
+      "kills": 118
+     },
+     {
       "player": "Caffeine Guy",
-      "kills": 88
+      "kills": 93
      },
      {
       "player": "DemonWolfy",
       "kills": 14
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "Lasrgatr"
+    ],
     "state": "on",
     "on_it": [
      "SSora",
@@ -3503,7 +3540,7 @@
     "starred": false,
     "manual": false,
     "progress": "Ancient icon in (SSora); still need the ancient staff and a DT2 diamond",
-    "kills": 119,
+    "kills": 143,
     "kills_by": [
      {
       "player": "SSora",
@@ -3511,7 +3548,7 @@
      },
      {
       "player": "Lasrgatr",
-      "kills": 15
+      "kills": 39
      }
     ],
     "on_it_kills": [
@@ -3544,9 +3581,9 @@
     "state": "none",
     "on_it": [],
     "drops": [],
-    "x2": false,
+    "x2": true,
     "other_title": "Warding off Evil",
-    "other_state": "none"
+    "other_state": "on"
    },
    {
     "tile": 21,
@@ -3599,10 +3636,17 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 0,
-    "kills_by": [],
-    "on_it_kills": [],
-    "state": "none",
+    "kills": 1,
+    "kills_by": [
+     {
+      "player": "SSora",
+      "kills": 1
+     }
+    ],
+    "on_it_kills": [
+     "SSora"
+    ],
+    "state": "on",
     "on_it": [],
     "drops": [],
     "x2": false,
@@ -3687,6 +3731,16 @@
  },
  "kills_by_boss": [
   {
+   "boss": "Colosseum Glory",
+   "kills": 6888,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 6888
+    }
+   ]
+  },
+  {
    "boss": "Brutus",
    "kills": 1243,
    "by": [
@@ -3751,6 +3805,16 @@
    ]
   },
   {
+   "boss": "Obor",
+   "kills": 196,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 196
+    }
+   ]
+  },
+  {
    "boss": "Maggot King",
    "kills": 189,
    "by": [
@@ -3761,22 +3825,22 @@
    ]
   },
   {
-   "boss": "Obor",
-   "kills": 166,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 166
-    }
-   ]
-  },
-  {
    "boss": "Zulrah",
    "kills": 135,
    "by": [
     {
      "player": "SSora",
      "kills": 135
+    }
+   ]
+  },
+  {
+   "boss": "Thermonuclear Smoke Devil",
+   "kills": 118,
+   "by": [
+    {
+     "player": "Lasrgatr",
+     "kills": 118
     }
    ]
   },
@@ -3792,11 +3856,21 @@
   },
   {
    "boss": "Araxxor",
-   "kills": 70,
+   "kills": 75,
    "by": [
     {
      "player": "Caffeine Guy",
-     "kills": 70
+     "kills": 75
+    }
+   ]
+  },
+  {
+   "boss": "Crazy Archaeologist",
+   "kills": 74,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 74
     }
    ]
   },
@@ -3807,6 +3881,30 @@
     {
      "player": "Trobro12",
      "kills": 62
+    }
+   ]
+  },
+  {
+   "boss": "Vardorvis",
+   "kills": 44,
+   "by": [
+    {
+     "player": "Lasrgatr",
+     "kills": 39
+    },
+    {
+     "player": "SSora",
+     "kills": 5
+    }
+   ]
+  },
+  {
+   "boss": "Barrows Chests",
+   "kills": 37,
+   "by": [
+    {
+     "player": "Kitten Lissy",
+     "kills": 37
     }
    ]
   },
@@ -3843,16 +3941,6 @@
    ]
   },
   {
-   "boss": "Barrows Chests",
-   "kills": 31,
-   "by": [
-    {
-     "player": "Kitten Lissy",
-     "kills": 31
-    }
-   ]
-  },
-  {
    "boss": "Yama",
    "kills": 30,
    "by": [
@@ -3863,26 +3951,22 @@
    ]
   },
   {
-   "boss": "Vardorvis",
-   "kills": 20,
-   "by": [
-    {
-     "player": "Lasrgatr",
-     "kills": 15
-    },
-    {
-     "player": "SSora",
-     "kills": 5
-    }
-   ]
-  },
-  {
    "boss": "The Fractured Archive",
    "kills": 8,
    "by": [
     {
      "player": "SSora",
      "kills": 8
+    }
+   ]
+  },
+  {
+   "boss": "Theatre of Blood",
+   "kills": 7,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 7
     }
    ]
   },
@@ -3971,16 +4055,6 @@
    ]
   },
   {
-   "boss": "Theatre of Blood",
-   "kills": 2,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 2
-    }
-   ]
-  },
-  {
    "boss": "Alchemical Hydra",
    "kills": 2,
    "by": [
@@ -4033,9 +4107,38 @@
      "kills": 1
     }
    ]
+  },
+  {
+   "boss": "Sol Heredit",
+   "kills": 1,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 1
+    }
+   ]
   }
  ],
  "leaderboard": [
+  {
+   "player": "SSora",
+   "board": "Big",
+   "kills": 7355,
+   "top": [
+    {
+     "name": "Colosseum Glory",
+     "gain": 6888
+    },
+    {
+     "name": "Maggot King",
+     "gain": 189
+    },
+    {
+     "name": "Zulrah",
+     "gain": 135
+    }
+   ]
+  },
   {
    "player": "DemonWolfy",
    "board": "Little",
@@ -4058,7 +4161,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 663,
+   "kills": 767,
    "top": [
     {
      "name": "General Graardor",
@@ -4066,30 +4169,11 @@
     },
     {
      "name": "Obor",
-     "gain": 166
+     "gain": 196
     },
     {
      "name": "Brutus",
      "gain": 131
-    }
-   ]
-  },
-  {
-   "player": "SSora",
-   "board": "Big",
-   "kills": 461,
-   "top": [
-    {
-     "name": "Maggot King",
-     "gain": 189
-    },
-    {
-     "name": "Zulrah",
-     "gain": 135
-    },
-    {
-     "name": "Phantom Muspah",
-     "gain": 95
     }
    ]
   },
@@ -4115,7 +4199,7 @@
   {
    "player": "Kitten Lissy",
    "board": "Little",
-   "kills": 275,
+   "kills": 281,
    "top": [
     {
      "name": "Brutus",
@@ -4123,7 +4207,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 31
+     "gain": 37
     },
     {
      "name": "Tempoross",
@@ -4132,13 +4216,32 @@
    ]
   },
   {
+   "player": "Lasrgatr",
+   "board": "Big",
+   "kills": 178,
+   "top": [
+    {
+     "name": "Thermonuclear Smoke Devil",
+     "gain": 118
+    },
+    {
+     "name": "Vardorvis",
+     "gain": 39
+    },
+    {
+     "name": "Skotizo",
+     "gain": 17
+    }
+   ]
+  },
+  {
    "player": "Caffeine Guy",
    "board": "Big",
-   "kills": 90,
+   "kills": 95,
    "top": [
     {
      "name": "Araxxor",
-     "gain": 70
+     "gain": 75
     },
     {
      "name": "Sarachnis",
@@ -4147,25 +4250,6 @@
     {
      "name": "The Gauntlet",
      "gain": 2
-    }
-   ]
-  },
-  {
-   "player": "Lasrgatr",
-   "board": "Big",
-   "kills": 36,
-   "top": [
-    {
-     "name": "Skotizo",
-     "gain": 17
-    },
-    {
-     "name": "Vardorvis",
-     "gain": 15
-    },
-    {
-     "name": "The Corrupted Gauntlet",
-     "gain": 4
     }
    ]
   }
