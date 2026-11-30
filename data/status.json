@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30 14:15 UTC",
+ "checked": "2026-11-30 19:47 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -45,7 +45,7 @@
     },
     {
      "name": "Barrows Chests",
-     "kc": 59
+     "kc": 67
     },
     {
      "name": "Hespori",
@@ -60,7 +60,7 @@
      "kc": 4
     }
    ],
-   "log_items": 322,
+   "log_items": 323,
    "has_baseline": true,
    "log_since": "",
    "going": [
@@ -94,6 +94,15 @@
      "name": "Cow slippers",
      "tiles": [
       21
+     ],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
+    },
+    {
+     "name": "Dharok's helm",
+     "tiles": [
+      10
      ],
      "starred": [],
      "other_board": "",
@@ -141,7 +150,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 37
+     "gain": 45
     },
     {
      "name": "Tempoross",
@@ -155,7 +164,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 37
+     "gain": 45
     },
     {
      "name": "Tempoross",
@@ -335,7 +344,7 @@
     },
     {
      "name": "Mad Angel",
-     "kc": 300
+     "kc": 340
     },
     {
      "name": "Wintertodt",
@@ -382,7 +391,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 299
+     "gain": 339
     },
     {
      "name": "The Royal Titans",
@@ -424,7 +433,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 299
+     "gain": 339
     },
     {
      "name": "The Royal Titans",
@@ -620,7 +629,7 @@
      "kc": 655
     }
    ],
-   "log_items": 633,
+   "log_items": 634,
    "has_baseline": true,
    "log_since": "2026-11-29 21:01 UTC",
    "going": [
@@ -637,7 +646,15 @@
    ],
    "notes": "Team captain. Can teach most content. Skipping tiles where they already have the CA (13, 14). Ping for group content.",
    "baseline_has_log": true,
-   "new_items": [],
+   "new_items": [
+    {
+     "name": "Fragment of burning fire",
+     "tiles": [],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
+    }
+   ],
    "kc_gains": [
     {
      "name": "Colosseum Glory",
@@ -822,7 +839,7 @@
    "kc_gains": [
     {
      "name": "Thermonuclear Smoke Devil",
-     "gain": 118
+     "gain": 141
     },
     {
      "name": "Vardorvis",
@@ -840,7 +857,7 @@
    "kc_all": [
     {
      "name": "Thermonuclear Smoke Devil",
-     "gain": 118
+     "gain": 141
     },
     {
      "name": "Vardorvis",
@@ -1217,7 +1234,7 @@
      {
       "player": "Kitten Lissy",
       "state": "progress",
-      "why": "Ahrim's robetop, Guthan's helm, Karil's leatherskirt, Karil's leathertop"
+      "why": "Ahrim's robetop, Dharok's helm, Guthan's helm, Karil's leatherskirt, Karil's leathertop"
      },
      {
       "player": "Primal Sin",
@@ -2380,11 +2397,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 299,
+    "kills": 339,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 299
+      "kills": 339
      }
     ],
     "on_it_kills": [],
@@ -2605,11 +2622,11 @@
     "starred": false,
     "manual": false,
     "progress": "Pooled toward Karil's: leatherskirt and leathertop in (Kitten Lissy); need coif and crossbow",
-    "kills": 37,
+    "kills": 45,
     "kills_by": [
      {
       "player": "Kitten Lissy",
-      "kills": 37
+      "kills": 45
      }
     ],
     "on_it_kills": [],
@@ -2621,6 +2638,10 @@
      {
       "player": "Kitten Lissy",
       "item": "Ahrim's robetop"
+     },
+     {
+      "player": "Kitten Lissy",
+      "item": "Dharok's helm"
      },
      {
       "player": "Kitten Lissy",
@@ -3494,15 +3515,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 365,
+    "kills": 388,
     "kills_by": [
+     {
+      "player": "Lasrgatr",
+      "kills": 141
+     },
      {
       "player": "SSora",
       "kills": 140
-     },
-     {
-      "player": "Lasrgatr",
-      "kills": 118
      },
      {
       "player": "Caffeine Guy",
@@ -3800,11 +3821,11 @@
   },
   {
    "boss": "Mad Angel",
-   "kills": 299,
+   "kills": 339,
    "by": [
     {
      "player": "DemonWolfy",
-     "kills": 299
+     "kills": 339
     }
    ]
   },
@@ -3857,22 +3878,22 @@
    ]
   },
   {
+   "boss": "Thermonuclear Smoke Devil",
+   "kills": 141,
+   "by": [
+    {
+     "player": "Lasrgatr",
+     "kills": 141
+    }
+   ]
+  },
+  {
    "boss": "Zulrah",
    "kills": 135,
    "by": [
     {
      "player": "SSora",
      "kills": 135
-    }
-   ]
-  },
-  {
-   "boss": "Thermonuclear Smoke Devil",
-   "kills": 118,
-   "by": [
-    {
-     "player": "Lasrgatr",
-     "kills": 118
     }
    ]
   },
@@ -3917,6 +3938,16 @@
    ]
   },
   {
+   "boss": "Barrows Chests",
+   "kills": 45,
+   "by": [
+    {
+     "player": "Kitten Lissy",
+     "kills": 45
+    }
+   ]
+  },
+  {
    "boss": "Vardorvis",
    "kills": 44,
    "by": [
@@ -3927,16 +3958,6 @@
     {
      "player": "SSora",
      "kills": 5
-    }
-   ]
-  },
-  {
-   "boss": "Barrows Chests",
-   "kills": 37,
-   "by": [
-    {
-     "player": "Kitten Lissy",
-     "kills": 37
     }
    ]
   },
@@ -4174,7 +4195,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 997,
+   "kills": 1037,
    "top": [
     {
      "name": "Brutus",
@@ -4182,7 +4203,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 299
+     "gain": 339
     },
     {
      "name": "The Royal Titans",
@@ -4231,7 +4252,7 @@
   {
    "player": "Kitten Lissy",
    "board": "Little",
-   "kills": 281,
+   "kills": 289,
    "top": [
     {
      "name": "Brutus",
@@ -4239,7 +4260,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 37
+     "gain": 45
     },
     {
      "name": "Tempoross",
@@ -4250,11 +4271,11 @@
   {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 178,
+   "kills": 201,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
-     "gain": 118
+     "gain": 141
     },
     {
      "name": "Vardorvis",
