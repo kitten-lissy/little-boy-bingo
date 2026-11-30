@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30 14:09 UTC",
+ "checked": "2026-11-30 14:12 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -60,7 +60,7 @@
      "kc": 4
     }
    ],
-   "log_items": 321,
+   "log_items": 322,
    "has_baseline": true,
    "log_since": "",
    "going": [
@@ -110,6 +110,15 @@
     },
     {
      "name": "Karil's leatherskirt",
+     "tiles": [
+      10
+     ],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
+    },
+    {
+     "name": "Karil's leathertop",
      "tiles": [
       10
      ],
@@ -1208,7 +1217,7 @@
      {
       "player": "Kitten Lissy",
       "state": "progress",
-      "why": "Ahrim's robetop, Guthan's helm, Karil's leatherskirt"
+      "why": "Ahrim's robetop, Guthan's helm, Karil's leatherskirt, Karil's leathertop"
      },
      {
       "player": "Primal Sin",
@@ -2620,6 +2629,10 @@
      {
       "player": "Kitten Lissy",
       "item": "Karil's leatherskirt"
+     },
+     {
+      "player": "Kitten Lissy",
+      "item": "Karil's leathertop"
      }
     ],
     "x2": true,
