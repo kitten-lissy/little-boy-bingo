@@ -154,6 +154,27 @@
    "tile": 17,
    "item": "Godsword shard 3 (General Graardor)",
    "when": "2026-11-21 16:06 UTC (screenshot, posted 22 Nov)"
+  },
+  {
+   "player": "SSora",
+   "board": "Big",
+   "tile": 14,
+   "item": "Awakened Duke Sucellus kill (kill 2)",
+   "when": "2026-11-30 (screenshot, password GTA)"
+  },
+  {
+   "player": "Lasrgatr",
+   "board": "Big",
+   "tile": 19,
+   "item": "Blood quartz (Vardorvis kill 2,187)",
+   "when": "2026-11-30 02:46 UTC (screenshot, password GTA)"
+  },
+  {
+   "player": "SSora",
+   "board": "Big",
+   "tile": 22,
+   "item": "2 x Echo crystal (Colosseum, wave 7 chest)",
+   "when": "2026-11-30 (screenshot, password GTA): accepted on Gabe's board"
   }
  ]
 }
