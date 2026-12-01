@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01 21:42 UTC",
+ "checked": "2026-12-01 21:46 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -243,11 +243,11 @@
    "log_since": "",
    "going": [
     "AFK Brutus for cow slippers (21)",
-    "Sarachnis (15)",
+    "Sarachnis (15): done, Sraracha pet on 30 Nov",
     "Vorkath for visage and dragonbone necklace (14, 23)",
     "Yama any time",
     "Bandos for God Wars uniques (\u26066, \u260619)",
-    "Obor for the club (12): 176 chests so far",
+    "Obor for the club (12): done, club on 30 Nov",
     "Royal Titans for the ice crown (\u26062)",
     "Crazy Archaeologist for ward shards (20): 74 kills so far"
    ],
@@ -400,7 +400,7 @@
    "has_baseline": true,
    "log_since": "",
    "going": [
-    "Mad Angel (1)",
+    "Mad Angel (1): done, Hallowfell on 1 Dec (with Primal Sin's)",
     "Mixology: chugging barrel or potion storage (25)",
     "ToA (4, 18)",
     "Brutus for cow slippers (21): ~500 kills, two Beef pets so far",
@@ -2452,11 +2452,22 @@
     "on_it_kills": [
      "Primal Sin"
     ],
-    "state": "on",
+    "state": "done",
     "on_it": [
      "DemonWolfy"
     ],
-    "drops": [],
+    "drops": [
+     {
+      "player": "Primal Sin",
+      "item": "Hallowfell (Mad Angel, 1 of 2)",
+      "manual": true
+     },
+     {
+      "player": "DemonWolfy",
+      "item": "Hallowfell (Mad Angel kill 395, 2 of 2)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Maggot Crusher",
     "other_state": "done"
@@ -2769,11 +2780,17 @@
     "on_it_kills": [
      "DemonWolfy"
     ],
-    "state": "on",
+    "state": "done",
     "on_it": [
      "Primal Sin"
     ],
-    "drops": [],
+    "drops": [
+     {
+      "player": "Primal Sin",
+      "item": "Hill giant club (Obor)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Purple Prison",
     "other_state": "done"
@@ -2867,11 +2884,17 @@
     "on_it_kills": [
      "DemonWolfy"
     ],
-    "state": "on",
+    "state": "done",
     "on_it": [
      "Primal Sin"
     ],
-    "drops": [],
+    "drops": [
+     {
+      "player": "Primal Sin",
+      "item": "Sraracha (pet, Sarachnis kill 408)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Big Mean Prison",
     "other_state": "on"
@@ -3080,9 +3103,15 @@
     "on_it_kills": [
      "DemonWolfy"
     ],
-    "state": "on",
+    "state": "done",
     "on_it": [],
-    "drops": [],
+    "drops": [
+     {
+      "player": "DemonWolfy",
+      "item": "Belle's folly (tarnished) (Shellbane Gryphon kill 2)",
+      "manual": true
+     }
+    ],
     "x2": true,
     "other_title": "Showmanship",
     "other_state": "done"
@@ -3092,7 +3121,7 @@
     "title": "Dragon Slayer",
     "starred": false,
     "manual": false,
-    "progress": "1 of 10 Vorkath heads (Trobro12)",
+    "progress": "2 of 10 Vorkath heads (Trobro12)",
     "kills": 63,
     "kills_by": [
      {
@@ -3110,6 +3139,11 @@
      {
       "player": "Trobro12",
       "item": "Vorkath's head (1 of 10)",
+      "manual": true
+     },
+     {
+      "player": "Trobro12",
+      "item": "Vorkath's head (2 of 10, Vorkath kill 63)",
       "manual": true
      }
     ],
@@ -3186,7 +3220,7 @@
     "drops": [],
     "x2": true,
     "other_title": "Whats your angel?",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 2,
@@ -3463,7 +3497,7 @@
     ],
     "x2": true,
     "other_title": "Big mean Greenie or Mr Mammal?",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 13,
@@ -3550,7 +3584,7 @@
     "drops": [],
     "x2": true,
     "other_title": "Big Ass Spider",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 16,
@@ -3786,7 +3820,7 @@
     ],
     "x2": true,
     "other_title": "Pigeon Crusher",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 23,
