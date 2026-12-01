@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01 21:46 UTC",
+ "checked": "2026-12-01 21:58 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -64,6 +64,7 @@
    "has_baseline": true,
    "log_since": "",
    "going": [
+    "Fire cape (13): going for it this weekend",
     "Brutus for cow slippers (21), alongside Primal Sin",
     "Barrows: full set of one brother (10)",
     "Dagannoth Kings: all four rings (\u26068)",
@@ -1355,7 +1356,7 @@
     "cells": [
      {
       "player": "Kitten Lissy",
-      "state": "can",
+      "state": "claimed",
       "why": ""
      },
      {
@@ -2800,7 +2801,7 @@
     "title": "Hot Stuff",
     "starred": false,
     "manual": true,
-    "progress": "2 of 4 fire capes confirmed (Primal Sin, DemonWolfy); Trobro12 working on it",
+    "progress": "2 of 4 fire capes confirmed (Primal Sin, DemonWolfy); Trobro12 working on it, Kitten Lissy going this weekend",
     "kills": 1,
     "kills_by": [
      {
@@ -2813,6 +2814,7 @@
     ],
     "state": "on",
     "on_it": [
+     "Kitten Lissy",
      "Trobro12"
     ],
     "drops": [
