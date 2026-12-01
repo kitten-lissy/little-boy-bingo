@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30 23:10 UTC",
+ "checked": "2026-12-01 10:51 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -260,11 +260,15 @@
     },
     {
      "name": "Obor",
-     "gain": 196
+     "gain": 240
     },
     {
      "name": "Brutus",
      "gain": 131
+    },
+    {
+     "name": "Sarachnis",
+     "gain": 98
     },
     {
      "name": "The Royal Titans",
@@ -277,6 +281,10 @@
     {
      "name": "Yama",
      "gain": 30
+    },
+    {
+     "name": "Mad Angel",
+     "gain": 15
     },
     {
      "name": "The Hueycoatl",
@@ -290,11 +298,15 @@
     },
     {
      "name": "Obor",
-     "gain": 196
+     "gain": 240
     },
     {
      "name": "Brutus",
      "gain": 131
+    },
+    {
+     "name": "Sarachnis",
+     "gain": 98
     },
     {
      "name": "The Royal Titans",
@@ -307,6 +319,10 @@
     {
      "name": "Yama",
      "gain": 30
+    },
+    {
+     "name": "Mad Angel",
+     "gain": 15
     },
     {
      "name": "The Hueycoatl",
@@ -501,7 +517,7 @@
     },
     {
      "name": "Vorkath",
-     "kc": 62
+     "kc": 63
     },
     {
      "name": "Hespori",
@@ -546,7 +562,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 62
+     "gain": 63
     },
     {
      "name": "Hespori",
@@ -564,7 +580,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 62
+     "gain": 63
     },
     {
      "name": "Hespori",
@@ -673,16 +689,20 @@
      "gain": 95
     },
     {
+     "name": "Nex",
+     "gain": 30
+    },
+    {
      "name": "Skotizo",
      "gain": 16
     },
     {
-     "name": "The Fractured Archive",
-     "gain": 8
+     "name": "Theatre of Blood",
+     "gain": 9
     },
     {
-     "name": "Theatre of Blood",
-     "gain": 7
+     "name": "The Fractured Archive",
+     "gain": 8
     },
     {
      "name": "Vardorvis",
@@ -698,10 +718,6 @@
     },
     {
      "name": "Alchemical Hydra",
-     "gain": 1
-    },
-    {
-     "name": "Brutus",
      "gain": 1
     }
    ],
@@ -723,16 +739,20 @@
      "gain": 95
     },
     {
+     "name": "Nex",
+     "gain": 30
+    },
+    {
      "name": "Skotizo",
      "gain": 16
     },
     {
-     "name": "The Fractured Archive",
-     "gain": 8
+     "name": "Theatre of Blood",
+     "gain": 9
     },
     {
-     "name": "Theatre of Blood",
-     "gain": 7
+     "name": "The Fractured Archive",
+     "gain": 8
     },
     {
      "name": "Vardorvis",
@@ -760,6 +780,10 @@
     },
     {
      "name": "Sol Heredit",
+     "gain": 1
+    },
+    {
+     "name": "Tombs of Amascut: Expert Mode",
      "gain": 1
     }
    ]
@@ -851,7 +875,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 4
+     "gain": 12
     }
    ],
    "kc_all": [
@@ -869,7 +893,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 4
+     "gain": 12
     }
    ]
   },
@@ -2397,14 +2421,20 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 372,
+    "kills": 387,
     "kills_by": [
      {
       "player": "DemonWolfy",
       "kills": 372
+     },
+     {
+      "player": "Primal Sin",
+      "kills": 15
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "Primal Sin"
+    ],
     "state": "on",
     "on_it": [
      "DemonWolfy"
@@ -2481,11 +2511,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 12,
+    "kills": 15,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 7
+      "kills": 10
      },
      {
       "player": "DemonWolfy",
@@ -2704,11 +2734,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 197,
+    "kills": 241,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 196
+      "kills": 240
      },
      {
       "player": "DemonWolfy",
@@ -2769,11 +2799,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 62,
+    "kills": 63,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 62
+      "kills": 63
      }
     ],
     "on_it_kills": [
@@ -2794,8 +2824,12 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 35,
+    "kills": 133,
     "kills_by": [
+     {
+      "player": "Primal Sin",
+      "kills": 98
+     },
      {
       "player": "Caffeine Guy",
       "kills": 17
@@ -2850,7 +2884,7 @@
     "starred": false,
     "manual": false,
     "progress": "BGS from scratch: shard 3 in (Primal Sin); need shards 1 and 2 and a Bandos hilt",
-    "kills": 262,
+    "kills": 264,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -2858,7 +2892,7 @@
      },
      {
       "player": "SSora",
-      "kills": 7
+      "kills": 9
      }
     ],
     "on_it_kills": [
@@ -2883,11 +2917,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 12,
+    "kills": 15,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 7
+      "kills": 10
      },
      {
       "player": "DemonWolfy",
@@ -3031,11 +3065,11 @@
     "starred": false,
     "manual": false,
     "progress": "1 of 10 Vorkath heads (Trobro12)",
-    "kills": 62,
+    "kills": 63,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 62
+      "kills": 63
      }
     ],
     "on_it_kills": [],
@@ -3172,11 +3206,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 20,
+    "kills": 23,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 15
+      "kills": 18
      },
      {
       "player": "DemonWolfy",
@@ -3257,8 +3291,13 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 0,
-    "kills_by": [],
+    "kills": 30,
+    "kills_by": [
+     {
+      "player": "SSora",
+      "kills": 30
+     }
+    ],
     "on_it_kills": [],
     "state": "on",
     "on_it": [
@@ -3275,11 +3314,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 7,
+    "kills": 9,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 7
+      "kills": 9
      }
     ],
     "on_it_kills": [],
@@ -3320,11 +3359,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 12,
+    "kills": 15,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 7
+      "kills": 10
      },
      {
       "player": "DemonWolfy",
@@ -3461,11 +3500,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 6,
+    "kills": 14,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 4
+      "kills": 12
      },
      {
       "player": "Caffeine Guy",
@@ -3491,14 +3530,20 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 255,
+    "kills": 285,
     "kills_by": [
      {
       "player": "Primal Sin",
       "kills": 255
+     },
+     {
+      "player": "SSora",
+      "kills": 30
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "SSora"
+    ],
     "state": "on",
     "on_it": [
      "Lasrgatr",
@@ -3515,7 +3560,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 388,
+    "kills": 486,
     "kills_by": [
      {
       "player": "Lasrgatr",
@@ -3524,6 +3569,10 @@
      {
       "player": "SSora",
       "kills": 140
+     },
+     {
+      "player": "Primal Sin",
+      "kills": 98
      },
      {
       "player": "Caffeine Guy",
@@ -3826,11 +3875,15 @@
   },
   {
    "boss": "Mad Angel",
-   "kills": 372,
+   "kills": 387,
    "by": [
     {
      "player": "DemonWolfy",
      "kills": 372
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 15
     }
    ]
   },
@@ -3864,11 +3917,11 @@
   },
   {
    "boss": "Obor",
-   "kills": 196,
+   "kills": 240,
    "by": [
     {
      "player": "Primal Sin",
-     "kills": 196
+     "kills": 240
     }
    ]
   },
@@ -3899,6 +3952,28 @@
     {
      "player": "SSora",
      "kills": 135
+    }
+   ]
+  },
+  {
+   "boss": "Sarachnis",
+   "kills": 133,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 98
+    },
+    {
+     "player": "Caffeine Guy",
+     "kills": 17
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 14
+    },
+    {
+     "player": "SSora",
+     "kills": 4
     }
    ]
   },
@@ -3934,11 +4009,11 @@
   },
   {
    "boss": "Vorkath",
-   "kills": 62,
+   "kills": 63,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 62
+     "kills": 63
     }
    ]
   },
@@ -3967,24 +4042,6 @@
    ]
   },
   {
-   "boss": "Sarachnis",
-   "kills": 35,
-   "by": [
-    {
-     "player": "Caffeine Guy",
-     "kills": 17
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 14
-    },
-    {
-     "player": "SSora",
-     "kills": 4
-    }
-   ]
-  },
-  {
    "boss": "Skotizo",
    "kills": 33,
    "by": [
@@ -4009,22 +4066,42 @@
    ]
   },
   {
+   "boss": "Nex",
+   "kills": 30,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 30
+    }
+   ]
+  },
+  {
+   "boss": "The Corrupted Gauntlet",
+   "kills": 12,
+   "by": [
+    {
+     "player": "Lasrgatr",
+     "kills": 12
+    }
+   ]
+  },
+  {
+   "boss": "Theatre of Blood",
+   "kills": 9,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 9
+    }
+   ]
+  },
+  {
    "boss": "The Fractured Archive",
    "kills": 8,
    "by": [
     {
      "player": "SSora",
      "kills": 8
-    }
-   ]
-  },
-  {
-   "boss": "Theatre of Blood",
-   "kills": 7,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 7
     }
    ]
   },
@@ -4073,16 +4150,6 @@
    ]
   },
   {
-   "boss": "The Corrupted Gauntlet",
-   "kills": 4,
-   "by": [
-    {
-     "player": "Lasrgatr",
-     "kills": 4
-    }
-   ]
-  },
-  {
    "boss": "Tempoross",
    "kills": 3,
    "by": [
@@ -4104,11 +4171,15 @@
   },
   {
    "boss": "Tombs of Amascut: Expert Mode",
-   "kills": 2,
+   "kills": 3,
    "by": [
     {
      "player": "DemonWolfy",
      "kills": 2
+    },
+    {
+     "player": "SSora",
+     "kills": 1
     }
    ]
   },
@@ -4181,7 +4252,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7355,
+   "kills": 7388,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4219,7 +4290,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 767,
+   "kills": 924,
    "top": [
     {
      "name": "General Graardor",
@@ -4227,7 +4298,7 @@
     },
     {
      "name": "Obor",
-     "gain": 196
+     "gain": 240
     },
     {
      "name": "Brutus",
@@ -4238,7 +4309,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 441,
+   "kills": 442,
    "top": [
     {
      "name": "Brutus",
@@ -4250,7 +4321,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 62
+     "gain": 63
     }
    ]
   },
@@ -4276,7 +4347,7 @@
   {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 201,
+   "kills": 209,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
