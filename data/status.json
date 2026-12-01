@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01 10:51 UTC",
+ "checked": "2026-12-01 21:42 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -45,7 +45,7 @@
     },
     {
      "name": "Barrows Chests",
-     "kc": 69
+     "kc": 78
     },
     {
      "name": "Hespori",
@@ -60,7 +60,7 @@
      "kc": 4
     }
    ],
-   "log_items": 323,
+   "log_items": 324,
    "has_baseline": true,
    "log_since": "",
    "going": [
@@ -118,6 +118,15 @@
      "other_tiles": []
     },
     {
+     "name": "Karil's crossbow",
+     "tiles": [
+      10
+     ],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
+    },
+    {
      "name": "Karil's leatherskirt",
      "tiles": [
       10
@@ -150,7 +159,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 47
+     "gain": 56
     },
     {
      "name": "Tempoross",
@@ -164,7 +173,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 47
+     "gain": 56
     },
     {
      "name": "Tempoross",
@@ -348,10 +357,10 @@
     "Ranged": 92,
     "Magic": 94,
     "Prayer": 81,
-    "Slayer": 75,
+    "Slayer": 76,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1920
+    "Overall": 1921
    },
    "top_kc": [
     {
@@ -360,7 +369,7 @@
     },
     {
      "name": "Mad Angel",
-     "kc": 373
+     "kc": 400
     },
     {
      "name": "Wintertodt",
@@ -407,7 +416,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 372
+     "gain": 399
     },
     {
      "name": "The Royal Titans",
@@ -428,6 +437,10 @@
     {
      "name": "Tombs of Amascut",
      "gain": 3
+    },
+    {
+     "name": "Shellbane Gryphon",
+     "gain": 2
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
@@ -449,7 +462,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 372
+     "gain": 399
     },
     {
      "name": "The Royal Titans",
@@ -470,6 +483,10 @@
     {
      "name": "Tombs of Amascut",
      "gain": 3
+    },
+    {
+     "name": "Shellbane Gryphon",
+     "gain": 2
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
@@ -1079,7 +1096,7 @@
      {
       "player": "DemonWolfy",
       "state": "cant",
-      "why": "Slayer 87 (has 75)"
+      "why": "Slayer 87 (has 76)"
      },
      {
       "player": "Trobro12",
@@ -1258,7 +1275,7 @@
      {
       "player": "Kitten Lissy",
       "state": "progress",
-      "why": "Ahrim's robetop, Dharok's helm, Guthan's helm, Karil's leatherskirt, Karil's leathertop"
+      "why": "Ahrim's robetop, Dharok's helm, Guthan's helm, Karil's crossbow, Karil's leatherskirt, Karil's leathertop"
      },
      {
       "player": "Primal Sin",
@@ -2421,11 +2438,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 387,
+    "kills": 414,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 372
+      "kills": 399
      },
      {
       "player": "Primal Sin",
@@ -2651,12 +2668,12 @@
     "title": "Can i Barrow some of your time?",
     "starred": false,
     "manual": false,
-    "progress": "Pooled toward Karil's: leatherskirt and leathertop in (Kitten Lissy); need coif and crossbow. Also Dharok's helm",
-    "kills": 47,
+    "progress": "Karil's: leathertop, leatherskirt and crossbow in (Kitten Lissy); just need the coif. Also Dharok's helm",
+    "kills": 56,
     "kills_by": [
      {
       "player": "Kitten Lissy",
-      "kills": 47
+      "kills": 56
      }
     ],
     "on_it_kills": [],
@@ -2676,6 +2693,10 @@
      {
       "player": "Kitten Lissy",
       "item": "Guthan's helm"
+     },
+     {
+      "player": "Kitten Lissy",
+      "item": "Karil's crossbow"
      },
      {
       "player": "Kitten Lissy",
@@ -3049,10 +3070,17 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 0,
-    "kills_by": [],
-    "on_it_kills": [],
-    "state": "none",
+    "kills": 2,
+    "kills_by": [
+     {
+      "player": "DemonWolfy",
+      "kills": 2
+     }
+    ],
+    "on_it_kills": [
+     "DemonWolfy"
+    ],
+    "state": "on",
     "on_it": [],
     "drops": [],
     "x2": true,
@@ -3756,9 +3784,9 @@
       "manual": true
      }
     ],
-    "x2": false,
+    "x2": true,
     "other_title": "Pigeon Crusher",
-    "other_state": "none"
+    "other_state": "on"
    },
    {
     "tile": 23,
@@ -3875,11 +3903,11 @@
   },
   {
    "boss": "Mad Angel",
-   "kills": 387,
+   "kills": 414,
    "by": [
     {
      "player": "DemonWolfy",
-     "kills": 372
+     "kills": 399
     },
     {
      "player": "Primal Sin",
@@ -4019,11 +4047,11 @@
   },
   {
    "boss": "Barrows Chests",
-   "kills": 47,
+   "kills": 56,
    "by": [
     {
      "player": "Kitten Lissy",
-     "kills": 47
+     "kills": 56
     }
    ]
   },
@@ -4184,6 +4212,16 @@
    ]
   },
   {
+   "boss": "Shellbane Gryphon",
+   "kills": 2,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 2
+    }
+   ]
+  },
+  {
    "boss": "Alchemical Hydra",
    "kills": 2,
    "by": [
@@ -4271,7 +4309,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1070,
+   "kills": 1099,
    "top": [
     {
      "name": "Brutus",
@@ -4279,7 +4317,7 @@
     },
     {
      "name": "Mad Angel",
-     "gain": 372
+     "gain": 399
     },
     {
      "name": "The Royal Titans",
@@ -4328,7 +4366,7 @@
   {
    "player": "Kitten Lissy",
    "board": "Little",
-   "kills": 291,
+   "kills": 300,
    "top": [
     {
      "name": "Brutus",
@@ -4336,7 +4374,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 47
+     "gain": 56
     },
     {
      "name": "Tempoross",
