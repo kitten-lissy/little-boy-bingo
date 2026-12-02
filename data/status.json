@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02 08:58 UTC",
+ "checked": "2026-12-02 12:08 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -562,8 +562,7 @@
    "has_baseline": true,
    "log_since": "",
    "going": [
-    "Fire cape (13)",
-    "Vorkath heads (23): 1 of 10",
+    "Vorkath heads (23): 2 of 10",
     "Royal Titans for the ice crown (\u26062): fire crown already in, 150+ kills since the start"
    ],
    "notes": "Mobile only, first bingo: no RuneLite plugins. Proof is a screenshot with the event password typed in chat. Good fit for tile 12 (Obor or Bryophyta): already has Bryophyta 43 and Obor 11 kills, and it works on mobile. The club or essence is 1/118 per boss kill.",
@@ -2817,7 +2816,7 @@
     "title": "Hot Stuff",
     "starred": false,
     "manual": true,
-    "progress": "2 of 4 fire capes confirmed (Primal Sin, DemonWolfy); Trobro12 working on it, Kitten Lissy going this weekend",
+    "progress": "3 of 4 fire capes confirmed (Primal Sin, DemonWolfy, Trobro12); Kitten Lissy going this weekend",
     "kills": 2,
     "kills_by": [
      {
@@ -2846,6 +2845,11 @@
      {
       "player": "DemonWolfy",
       "item": "Fire cape",
+      "manual": true
+     },
+     {
+      "player": "Trobro12",
+      "item": "Fire cape (3 of 4)",
       "manual": true
      }
     ],
