@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02 00:51 UTC",
+ "checked": "2026-12-02 08:58 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -535,7 +535,7 @@
     },
     {
      "name": "Vorkath",
-     "kc": 63
+     "kc": 66
     },
     {
      "name": "Hespori",
@@ -580,11 +580,15 @@
     },
     {
      "name": "Vorkath",
-     "gain": 63
+     "gain": 66
     },
     {
      "name": "Hespori",
      "gain": 4
+    },
+    {
+     "name": "TzTok-Jad",
+     "gain": 1
     }
    ],
    "kc_all": [
@@ -598,11 +602,15 @@
     },
     {
      "name": "Vorkath",
-     "gain": 63
+     "gain": 66
     },
     {
      "name": "Hespori",
      "gain": 4
+    },
+    {
+     "name": "TzTok-Jad",
+     "gain": 1
     }
    ]
   },
@@ -888,12 +896,16 @@
      "gain": 39
     },
     {
+     "name": "The Corrupted Gauntlet",
+     "gain": 22
+    },
+    {
      "name": "Skotizo",
      "gain": 17
     },
     {
-     "name": "The Corrupted Gauntlet",
-     "gain": 12
+     "name": "Vet'ion",
+     "gain": 4
     }
    ],
    "kc_all": [
@@ -906,12 +918,16 @@
      "gain": 39
     },
     {
+     "name": "The Corrupted Gauntlet",
+     "gain": 22
+    },
+    {
      "name": "Skotizo",
      "gain": 17
     },
     {
-     "name": "The Corrupted Gauntlet",
-     "gain": 12
+     "name": "Vet'ion",
+     "gain": 4
     }
    ]
   },
@@ -2802,10 +2818,14 @@
     "starred": false,
     "manual": true,
     "progress": "2 of 4 fire capes confirmed (Primal Sin, DemonWolfy); Trobro12 working on it, Kitten Lissy going this weekend",
-    "kills": 1,
+    "kills": 2,
     "kills_by": [
      {
       "player": "DemonWolfy",
+      "kills": 1
+     },
+     {
+      "player": "Trobro12",
       "kills": 1
      }
     ],
@@ -2839,11 +2859,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 63,
+    "kills": 66,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 63
+      "kills": 66
      }
     ],
     "on_it_kills": [
@@ -3027,9 +3047,9 @@
      "Primal Sin"
     ],
     "drops": [],
-    "x2": false,
+    "x2": true,
     "other_title": "Void Gatherer",
-    "other_state": "none"
+    "other_state": "on"
    },
    {
     "tile": 21,
@@ -3124,11 +3144,11 @@
     "starred": false,
     "manual": false,
     "progress": "2 of 10 Vorkath heads (Trobro12)",
-    "kills": 63,
+    "kills": 66,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 63
+      "kills": 66
      }
     ],
     "on_it_kills": [],
@@ -3564,11 +3584,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 14,
+    "kills": 24,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 12
+      "kills": 22
      },
      {
       "player": "Caffeine Guy",
@@ -3740,10 +3760,17 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 0,
-    "kills_by": [],
-    "on_it_kills": [],
-    "state": "none",
+    "kills": 4,
+    "kills_by": [
+     {
+      "player": "Lasrgatr",
+      "kills": 4
+     }
+    ],
+    "on_it_kills": [
+     "Lasrgatr"
+    ],
+    "state": "on",
     "on_it": [],
     "drops": [],
     "x2": true,
@@ -3877,10 +3904,14 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 1,
+    "kills": 2,
     "kills_by": [
      {
       "player": "DemonWolfy",
+      "kills": 1
+     },
+     {
+      "player": "Trobro12",
       "kills": 1
      }
     ],
@@ -4073,11 +4104,11 @@
   },
   {
    "boss": "Vorkath",
-   "kills": 63,
+   "kills": 66,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 63
+     "kills": 66
     }
    ]
   },
@@ -4141,11 +4172,11 @@
   },
   {
    "boss": "The Corrupted Gauntlet",
-   "kills": 12,
+   "kills": 22,
    "by": [
     {
      "player": "Lasrgatr",
-     "kills": 12
+     "kills": 22
     }
    ]
   },
@@ -4214,6 +4245,16 @@
    ]
   },
   {
+   "boss": "Vet'ion",
+   "kills": 4,
+   "by": [
+    {
+     "player": "Lasrgatr",
+     "kills": 4
+    }
+   ]
+  },
+  {
    "boss": "Tempoross",
    "kills": 3,
    "by": [
@@ -4258,6 +4299,20 @@
    ]
   },
   {
+   "boss": "TzTok-Jad",
+   "kills": 2,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 1
+    },
+    {
+     "player": "Trobro12",
+     "kills": 1
+    }
+   ]
+  },
+  {
    "boss": "Alchemical Hydra",
    "kills": 2,
    "by": [
@@ -4283,16 +4338,6 @@
   },
   {
    "boss": "Bryophyta",
-   "kills": 1,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 1
-    }
-   ]
-  },
-  {
-   "boss": "TzTok-Jad",
    "kills": 1,
    "by": [
     {
@@ -4383,7 +4428,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 442,
+   "kills": 446,
    "top": [
     {
      "name": "Brutus",
@@ -4395,7 +4440,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 63
+     "gain": 66
     }
    ]
   },
@@ -4421,7 +4466,7 @@
   {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 209,
+   "kills": 223,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
@@ -4432,8 +4477,8 @@
      "gain": 39
     },
     {
-     "name": "Skotizo",
-     "gain": 17
+     "name": "The Corrupted Gauntlet",
+     "gain": 22
     }
    ]
   },
