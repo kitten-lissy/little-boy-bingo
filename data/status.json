@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02 12:08 UTC",
+ "checked": "2026-12-03 11:29 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -289,6 +289,18 @@
      "gain": 74
     },
     {
+     "name": "Dagannoth Supreme",
+     "gain": 51
+    },
+    {
+     "name": "Dagannoth Rex",
+     "gain": 50
+    },
+    {
+     "name": "Dagannoth Prime",
+     "gain": 49
+    },
+    {
      "name": "Yama",
      "gain": 30
     },
@@ -297,8 +309,8 @@
      "gain": 15
     },
     {
-     "name": "The Hueycoatl",
-     "gain": 2
+     "name": "Vorkath",
+     "gain": 14
     }
    ],
    "kc_all": [
@@ -327,12 +339,28 @@
      "gain": 74
     },
     {
+     "name": "Dagannoth Supreme",
+     "gain": 51
+    },
+    {
+     "name": "Dagannoth Rex",
+     "gain": 50
+    },
+    {
+     "name": "Dagannoth Prime",
+     "gain": 49
+    },
+    {
      "name": "Yama",
      "gain": 30
     },
     {
      "name": "Mad Angel",
      "gain": 15
+    },
+    {
+     "name": "Vorkath",
+     "gain": 14
     },
     {
      "name": "The Hueycoatl",
@@ -358,10 +386,10 @@
     "Ranged": 92,
     "Magic": 94,
     "Prayer": 81,
-    "Slayer": 76,
+    "Slayer": 77,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1921
+    "Overall": 1922
    },
    "top_kc": [
     {
@@ -535,7 +563,7 @@
     },
     {
      "name": "Vorkath",
-     "kc": 66
+     "kc": 67
     },
     {
      "name": "Hespori",
@@ -579,11 +607,15 @@
     },
     {
      "name": "Vorkath",
-     "gain": 66
+     "gain": 67
     },
     {
      "name": "Hespori",
      "gain": 4
+    },
+    {
+     "name": "Lunar Chests",
+     "gain": 3
     },
     {
      "name": "TzTok-Jad",
@@ -601,11 +633,15 @@
     },
     {
      "name": "Vorkath",
-     "gain": 66
+     "gain": 67
     },
     {
      "name": "Hespori",
      "gain": 4
+    },
+    {
+     "name": "Lunar Chests",
+     "gain": 3
     },
     {
      "name": "TzTok-Jad",
@@ -800,6 +836,10 @@
      "gain": 1
     },
     {
+     "name": "Doom of Mokhaiotl",
+     "gain": 1
+    },
+    {
      "name": "Phosani's Nightmare",
      "gain": 1
     },
@@ -896,7 +936,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 22
+     "gain": 35
     },
     {
      "name": "Skotizo",
@@ -918,7 +958,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 22
+     "gain": 35
     },
     {
      "name": "Skotizo",
@@ -966,7 +1006,7 @@
     },
     {
      "name": "Araxxor",
-     "kc": 1149
+     "kc": 1168
     },
     {
      "name": "Brutus",
@@ -1002,12 +1042,12 @@
    "new_items": [],
    "kc_gains": [
     {
-     "name": "Araxxor",
-     "gain": 75
+     "name": "Sarachnis",
+     "gain": 101
     },
     {
-     "name": "Sarachnis",
-     "gain": 17
+     "name": "Araxxor",
+     "gain": 94
     },
     {
      "name": "The Gauntlet",
@@ -1020,12 +1060,12 @@
    ],
    "kc_all": [
     {
-     "name": "Araxxor",
-     "gain": 75
+     "name": "Sarachnis",
+     "gain": 101
     },
     {
-     "name": "Sarachnis",
-     "gain": 17
+     "name": "Araxxor",
+     "gain": 94
     },
     {
      "name": "The Gauntlet",
@@ -1112,7 +1152,7 @@
      {
       "player": "DemonWolfy",
       "state": "cant",
-      "why": "Slayer 87 (has 76)"
+      "why": "Slayer 87 (has 77)"
      },
      {
       "player": "Trobro12",
@@ -2545,9 +2585,9 @@
     "state": "none",
     "on_it": [],
     "drops": [],
-    "x2": false,
+    "x2": true,
     "other_title": "Dinner with the bug",
-    "other_state": "none"
+    "other_state": "on"
    },
    {
     "tile": 4,
@@ -2662,9 +2702,16 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 0,
-    "kills_by": [],
-    "on_it_kills": [],
+    "kills": 150,
+    "kills_by": [
+     {
+      "player": "Primal Sin",
+      "kills": 150
+     }
+    ],
+    "on_it_kills": [
+     "Primal Sin"
+    ],
     "state": "on",
     "on_it": [
      "Kitten Lissy"
@@ -2680,10 +2727,17 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 0,
-    "kills_by": [],
-    "on_it_kills": [],
-    "state": "none",
+    "kills": 3,
+    "kills_by": [
+     {
+      "player": "Trobro12",
+      "kills": 3
+     }
+    ],
+    "on_it_kills": [
+     "Trobro12"
+    ],
+    "state": "on",
     "on_it": [],
     "drops": [],
     "x2": false,
@@ -2863,11 +2917,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 66,
+    "kills": 81,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 66
+      "kills": 67
+     },
+     {
+      "player": "Primal Sin",
+      "kills": 14
      }
     ],
     "on_it_kills": [
@@ -2888,15 +2946,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 133,
+    "kills": 217,
     "kills_by": [
+     {
+      "player": "Caffeine Guy",
+      "kills": 101
+     },
      {
       "player": "Primal Sin",
       "kills": 98
-     },
-     {
-      "player": "Caffeine Guy",
-      "kills": 17
      },
      {
       "player": "DemonWolfy",
@@ -3148,11 +3206,15 @@
     "starred": false,
     "manual": false,
     "progress": "2 of 10 Vorkath heads (Trobro12)",
-    "kills": 66,
+    "kills": 81,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 66
+      "kills": 67
+     },
+     {
+      "player": "Primal Sin",
+      "kills": 14
      }
     ],
     "on_it_kills": [],
@@ -3278,10 +3340,17 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 0,
-    "kills_by": [],
-    "on_it_kills": [],
-    "state": "none",
+    "kills": 1,
+    "kills_by": [
+     {
+      "player": "SSora",
+      "kills": 1
+     }
+    ],
+    "on_it_kills": [
+     "SSora"
+    ],
+    "state": "on",
     "on_it": [],
     "drops": [],
     "x2": false,
@@ -3437,9 +3506,9 @@
     "state": "none",
     "on_it": [],
     "drops": [],
-    "x2": false,
+    "x2": true,
     "other_title": "Perilous Times",
-    "other_state": "none"
+    "other_state": "on"
    },
    {
     "tile": 10,
@@ -3588,11 +3657,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 24,
+    "kills": 37,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 22
+      "kills": 35
      },
      {
       "player": "Caffeine Guy",
@@ -3648,8 +3717,12 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 486,
+    "kills": 589,
     "kills_by": [
+     {
+      "player": "Caffeine Guy",
+      "kills": 196
+     },
      {
       "player": "Lasrgatr",
       "kills": 141
@@ -3661,10 +3734,6 @@
      {
       "player": "Primal Sin",
       "kills": 98
-     },
-     {
-      "player": "Caffeine Guy",
-      "kills": 93
      },
      {
       "player": "DemonWolfy",
@@ -4025,6 +4094,28 @@
    ]
   },
   {
+   "boss": "Sarachnis",
+   "kills": 217,
+   "by": [
+    {
+     "player": "Caffeine Guy",
+     "kills": 101
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 98
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 14
+    },
+    {
+     "player": "SSora",
+     "kills": 4
+    }
+   ]
+  },
+  {
    "boss": "Maggot King",
    "kills": 189,
    "by": [
@@ -4055,28 +4146,6 @@
    ]
   },
   {
-   "boss": "Sarachnis",
-   "kills": 133,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 98
-    },
-    {
-     "player": "Caffeine Guy",
-     "kills": 17
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 14
-    },
-    {
-     "player": "SSora",
-     "kills": 4
-    }
-   ]
-  },
-  {
    "boss": "Phantom Muspah",
    "kills": 95,
    "by": [
@@ -4088,11 +4157,25 @@
   },
   {
    "boss": "Araxxor",
-   "kills": 75,
+   "kills": 94,
    "by": [
     {
      "player": "Caffeine Guy",
-     "kills": 75
+     "kills": 94
+    }
+   ]
+  },
+  {
+   "boss": "Vorkath",
+   "kills": 81,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 67
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 14
     }
    ]
   },
@@ -4107,22 +4190,42 @@
    ]
   },
   {
-   "boss": "Vorkath",
-   "kills": 66,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 66
-    }
-   ]
-  },
-  {
    "boss": "Barrows Chests",
    "kills": 61,
    "by": [
     {
      "player": "Kitten Lissy",
      "kills": 61
+    }
+   ]
+  },
+  {
+   "boss": "Dagannoth Supreme",
+   "kills": 51,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 51
+    }
+   ]
+  },
+  {
+   "boss": "Dagannoth Rex",
+   "kills": 50,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 50
+    }
+   ]
+  },
+  {
+   "boss": "Dagannoth Prime",
+   "kills": 49,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 49
     }
    ]
   },
@@ -4137,6 +4240,16 @@
     {
      "player": "SSora",
      "kills": 5
+    }
+   ]
+  },
+  {
+   "boss": "The Corrupted Gauntlet",
+   "kills": 35,
+   "by": [
+    {
+     "player": "Lasrgatr",
+     "kills": 35
     }
    ]
   },
@@ -4171,16 +4284,6 @@
     {
      "player": "SSora",
      "kills": 30
-    }
-   ]
-  },
-  {
-   "boss": "The Corrupted Gauntlet",
-   "kills": 22,
-   "by": [
-    {
-     "player": "Lasrgatr",
-     "kills": 22
     }
    ]
   },
@@ -4293,6 +4396,16 @@
    ]
   },
   {
+   "boss": "Lunar Chests",
+   "kills": 3,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 3
+    }
+   ]
+  },
+  {
    "boss": "Shellbane Gryphon",
    "kills": 2,
    "by": [
@@ -4351,6 +4464,16 @@
    ]
   },
   {
+   "boss": "Doom of Mokhaiotl",
+   "kills": 1,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 1
+    }
+   ]
+  },
+  {
    "boss": "Phosani's Nightmare",
    "kills": 1,
    "by": [
@@ -4375,7 +4498,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7388,
+   "kills": 7389,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4413,7 +4536,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 924,
+   "kills": 1088,
    "top": [
     {
      "name": "General Graardor",
@@ -4432,7 +4555,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 446,
+   "kills": 450,
    "top": [
     {
      "name": "Brutus",
@@ -4444,7 +4567,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 66
+     "gain": 67
     }
    ]
   },
@@ -4470,7 +4593,7 @@
   {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 223,
+   "kills": 236,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
@@ -4482,22 +4605,22 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 22
+     "gain": 35
     }
    ]
   },
   {
    "player": "Caffeine Guy",
    "board": "Big",
-   "kills": 95,
+   "kills": 198,
    "top": [
     {
-     "name": "Araxxor",
-     "gain": 75
+     "name": "Sarachnis",
+     "gain": 101
     },
     {
-     "name": "Sarachnis",
-     "gain": 17
+     "name": "Araxxor",
+     "gain": 94
     },
     {
      "name": "The Gauntlet",
