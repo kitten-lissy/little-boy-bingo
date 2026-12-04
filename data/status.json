@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03 11:29 UTC",
+ "checked": "2026-12-04 07:52 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -277,28 +277,28 @@
      "gain": 131
     },
     {
+     "name": "Crazy Archaeologist",
+     "gain": 129
+    },
+    {
      "name": "Sarachnis",
      "gain": 98
     },
     {
-     "name": "The Royal Titans",
-     "gain": 79
-    },
-    {
-     "name": "Crazy Archaeologist",
-     "gain": 74
-    },
-    {
      "name": "Dagannoth Supreme",
-     "gain": 51
+     "gain": 85
     },
     {
      "name": "Dagannoth Rex",
-     "gain": 50
+     "gain": 83
     },
     {
      "name": "Dagannoth Prime",
-     "gain": 49
+     "gain": 82
+    },
+    {
+     "name": "The Royal Titans",
+     "gain": 79
     },
     {
      "name": "Yama",
@@ -327,28 +327,28 @@
      "gain": 131
     },
     {
+     "name": "Crazy Archaeologist",
+     "gain": 129
+    },
+    {
      "name": "Sarachnis",
      "gain": 98
     },
     {
-     "name": "The Royal Titans",
-     "gain": 79
-    },
-    {
-     "name": "Crazy Archaeologist",
-     "gain": 74
-    },
-    {
      "name": "Dagannoth Supreme",
-     "gain": 51
+     "gain": 85
     },
     {
      "name": "Dagannoth Rex",
-     "gain": 50
+     "gain": 83
     },
     {
      "name": "Dagannoth Prime",
-     "gain": 49
+     "gain": 82
+    },
+    {
+     "name": "The Royal Titans",
+     "gain": 79
     },
     {
      "name": "Yama",
@@ -361,6 +361,10 @@
     {
      "name": "Vorkath",
      "gain": 14
+    },
+    {
+     "name": "Chaos Fanatic",
+     "gain": 10
     },
     {
      "name": "The Hueycoatl",
@@ -377,19 +381,19 @@
     "Temple",
     "Hiscores"
    ],
-   "combat": 113,
+   "combat": 114,
    "skills": {
-    "Attack": 88,
-    "Strength": 90,
+    "Attack": 89,
+    "Strength": 91,
     "Defence": 88,
     "Hitpoints": 95,
     "Ranged": 92,
     "Magic": 94,
     "Prayer": 81,
-    "Slayer": 77,
+    "Slayer": 78,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1922
+    "Overall": 1925
    },
    "top_kc": [
     {
@@ -542,7 +546,7 @@
    "skills": {
     "Attack": 83,
     "Strength": 83,
-    "Defence": 83,
+    "Defence": 84,
     "Hitpoints": 86,
     "Ranged": 83,
     "Magic": 81,
@@ -550,7 +554,7 @@
     "Slayer": 74,
     "Agility": 66,
     "Herblore": 84,
-    "Overall": 1827
+    "Overall": 1829
    },
    "top_kc": [
     {
@@ -563,11 +567,11 @@
     },
     {
      "name": "Vorkath",
-     "kc": 67
+     "kc": 69
     },
     {
      "name": "Hespori",
-     "kc": 49
+     "kc": 50
     },
     {
      "name": "Nightmare",
@@ -579,7 +583,7 @@
     },
     {
      "name": "Dagannoth Rex",
-     "kc": 35
+     "kc": 38
     },
     {
      "name": "Chambers of Xeric",
@@ -607,15 +611,27 @@
     },
     {
      "name": "Vorkath",
-     "gain": 67
+     "gain": 69
     },
     {
      "name": "Hespori",
-     "gain": 4
+     "gain": 5
+    },
+    {
+     "name": "Dagannoth Rex",
+     "gain": 3
     },
     {
      "name": "Lunar Chests",
      "gain": 3
+    },
+    {
+     "name": "Dagannoth Prime",
+     "gain": 1
+    },
+    {
+     "name": "Dagannoth Supreme",
+     "gain": 1
     },
     {
      "name": "TzTok-Jad",
@@ -633,15 +649,27 @@
     },
     {
      "name": "Vorkath",
-     "gain": 67
+     "gain": 69
     },
     {
      "name": "Hespori",
-     "gain": 4
+     "gain": 5
+    },
+    {
+     "name": "Dagannoth Rex",
+     "gain": 3
     },
     {
      "name": "Lunar Chests",
      "gain": 3
+    },
+    {
+     "name": "Dagannoth Prime",
+     "gain": 1
+    },
+    {
+     "name": "Dagannoth Supreme",
+     "gain": 1
     },
     {
      "name": "TzTok-Jad",
@@ -1152,7 +1180,7 @@
      {
       "player": "DemonWolfy",
       "state": "cant",
-      "why": "Slayer 87 (has 77)"
+      "why": "Slayer 87 (has 78)"
      },
      {
       "player": "Trobro12",
@@ -2702,15 +2730,20 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 150,
+    "kills": 255,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 150
+      "kills": 250
+     },
+     {
+      "player": "Trobro12",
+      "kills": 5
      }
     ],
     "on_it_kills": [
-     "Primal Sin"
+     "Primal Sin",
+     "Trobro12"
     ],
     "state": "on",
     "on_it": [
@@ -2917,11 +2950,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 81,
+    "kills": 83,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 67
+      "kills": 69
      },
      {
       "player": "Primal Sin",
@@ -3096,11 +3129,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 74,
+    "kills": 139,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 74
+      "kills": 139
      }
     ],
     "on_it_kills": [],
@@ -3206,11 +3239,11 @@
     "starred": false,
     "manual": false,
     "progress": "2 of 10 Vorkath heads (Trobro12)",
-    "kills": 81,
+    "kills": 83,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 67
+      "kills": 69
      },
      {
       "player": "Primal Sin",
@@ -4146,6 +4179,16 @@
    ]
   },
   {
+   "boss": "Crazy Archaeologist",
+   "kills": 129,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 129
+    }
+   ]
+  },
+  {
    "boss": "Phantom Muspah",
    "kills": 95,
    "by": [
@@ -4166,26 +4209,58 @@
    ]
   },
   {
-   "boss": "Vorkath",
-   "kills": 81,
+   "boss": "Dagannoth Supreme",
+   "kills": 86,
    "by": [
     {
-     "player": "Trobro12",
-     "kills": 67
+     "player": "Primal Sin",
+     "kills": 85
     },
     {
-     "player": "Primal Sin",
-     "kills": 14
+     "player": "Trobro12",
+     "kills": 1
     }
    ]
   },
   {
-   "boss": "Crazy Archaeologist",
-   "kills": 74,
+   "boss": "Dagannoth Rex",
+   "kills": 86,
    "by": [
     {
      "player": "Primal Sin",
-     "kills": 74
+     "kills": 83
+    },
+    {
+     "player": "Trobro12",
+     "kills": 3
+    }
+   ]
+  },
+  {
+   "boss": "Dagannoth Prime",
+   "kills": 83,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 82
+    },
+    {
+     "player": "Trobro12",
+     "kills": 1
+    }
+   ]
+  },
+  {
+   "boss": "Vorkath",
+   "kills": 83,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 69
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 14
     }
    ]
   },
@@ -4196,36 +4271,6 @@
     {
      "player": "Kitten Lissy",
      "kills": 61
-    }
-   ]
-  },
-  {
-   "boss": "Dagannoth Supreme",
-   "kills": 51,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 51
-    }
-   ]
-  },
-  {
-   "boss": "Dagannoth Rex",
-   "kills": 50,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 50
-    }
-   ]
-  },
-  {
-   "boss": "Dagannoth Prime",
-   "kills": 49,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 49
     }
    ]
   },
@@ -4288,6 +4333,16 @@
    ]
   },
   {
+   "boss": "Chaos Fanatic",
+   "kills": 10,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 10
+    }
+   ]
+  },
+  {
    "boss": "Theatre of Blood",
    "kills": 9,
    "by": [
@@ -4322,21 +4377,21 @@
    ]
   },
   {
+   "boss": "Hespori",
+   "kills": 5,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 5
+    }
+   ]
+  },
+  {
    "boss": "Wintertodt",
    "kills": 4,
    "by": [
     {
      "player": "DemonWolfy",
-     "kills": 4
-    }
-   ]
-  },
-  {
-   "boss": "Hespori",
-   "kills": 4,
-   "by": [
-    {
-     "player": "Trobro12",
      "kills": 4
     }
    ]
@@ -4515,6 +4570,25 @@
    ]
   },
   {
+   "player": "Primal Sin",
+   "board": "Little",
+   "kills": 1253,
+   "top": [
+    {
+     "name": "General Graardor",
+     "gain": 255
+    },
+    {
+     "name": "Obor",
+     "gain": 240
+    },
+    {
+     "name": "Brutus",
+     "gain": 131
+    }
+   ]
+  },
+  {
    "player": "DemonWolfy",
    "board": "Little",
    "kills": 1099,
@@ -4534,28 +4608,9 @@
    ]
   },
   {
-   "player": "Primal Sin",
-   "board": "Little",
-   "kills": 1088,
-   "top": [
-    {
-     "name": "General Graardor",
-     "gain": 255
-    },
-    {
-     "name": "Obor",
-     "gain": 240
-    },
-    {
-     "name": "Brutus",
-     "gain": 131
-    }
-   ]
-  },
-  {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 450,
+   "kills": 458,
    "top": [
     {
      "name": "Brutus",
@@ -4567,7 +4622,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 67
+     "gain": 69
     }
    ]
   },
