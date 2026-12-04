@@ -231,6 +231,41 @@
    "tile": 13,
    "item": "Fire cape (3 of 4)",
    "when": "2026-12-02 05:00 on Trobro12's phone (screenshot, password GTA typed)"
+  },
+  {
+   "player": "Primal Sin",
+   "board": "Little",
+   "tile": 8,
+   "item": "Berserker ring (Dagannoth Rex)",
+   "when": "2026-12-03 05:02 UTC (screenshot, password GTA)"
+  },
+  {
+   "player": "Primal Sin",
+   "board": "Little",
+   "tile": 8,
+   "item": "Seers ring (Dagannoth Prime)",
+   "when": "2026-12-04 01:32 UTC (screenshot)"
+  },
+  {
+   "player": "Primal Sin",
+   "board": "Little",
+   "tile": 8,
+   "item": "Warrior ring (Dagannoth Rex)",
+   "when": "2026-12-04 02:04 UTC (screenshot)"
+  },
+  {
+   "player": "Primal Sin",
+   "board": "Little",
+   "tile": 8,
+   "item": "Archers ring (Dagannoth Supreme), all four rings, tile complete",
+   "when": "2026-12-04 02:28 UTC (screenshot)"
+  },
+  {
+   "player": "Primal Sin",
+   "board": "Little",
+   "tile": 20,
+   "item": "Odium shard 2 (Crazy archaeologist)",
+   "when": "2026-12-04 04:42 UTC (screenshot, password GTA)"
   }
  ]
 }
