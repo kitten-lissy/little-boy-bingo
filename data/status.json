@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04 18:22 UTC",
+ "checked": "2026-12-04 23:29 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -64,7 +64,6 @@
    "has_baseline": true,
    "log_since": "",
    "going": [
-    "Fire cape (13): going for it this weekend",
     "Brutus for cow slippers (21), alongside Primal Sin",
     "Barrows: full set of one brother (10)",
     "Bandos duo with Primal Sin: God Wars uniques for \u26066 and \u260619, plus hilt and shards for 17",
@@ -164,6 +163,10 @@
     {
      "name": "Tempoross",
      "gain": 3
+    },
+    {
+     "name": "TzTok-Jad",
+     "gain": 1
     }
    ],
    "kc_all": [
@@ -178,6 +181,10 @@
     {
      "name": "Tempoross",
      "gain": 3
+    },
+    {
+     "name": "TzTok-Jad",
+     "gain": 1
     }
    ]
   },
@@ -409,16 +416,16 @@
      "kc": 91
     },
     {
+     "name": "Vorkath",
+     "kc": 25
+    },
+    {
      "name": "Deranged Archaeologist",
      "kc": 25
     },
     {
      "name": "Chaos Fanatic",
      "kc": 25
-    },
-    {
-     "name": "Vorkath",
-     "kc": 20
     },
     {
      "name": "The Royal Titans",
@@ -464,6 +471,10 @@
      "gain": 14
     },
     {
+     "name": "Vorkath",
+     "gain": 5
+    },
+    {
      "name": "Wintertodt",
      "gain": 4
     },
@@ -485,10 +496,6 @@
     },
     {
      "name": "Bryophyta",
-     "gain": 1
-    },
-    {
-     "name": "TzTok-Jad",
      "gain": 1
     }
    ],
@@ -512,6 +519,10 @@
     {
      "name": "Sarachnis",
      "gain": 14
+    },
+    {
+     "name": "Vorkath",
+     "gain": 5
     },
     {
      "name": "Wintertodt",
@@ -560,9 +571,9 @@
     "Magic": 81,
     "Prayer": 69,
     "Slayer": 74,
-    "Agility": 66,
+    "Agility": 67,
     "Herblore": 84,
-    "Overall": 1829
+    "Overall": 1830
    },
    "top_kc": [
     {
@@ -1042,7 +1053,7 @@
     },
     {
      "name": "Araxxor",
-     "kc": 1168
+     "kc": 1184
     },
     {
      "name": "Brutus",
@@ -1079,11 +1090,11 @@
    "kc_gains": [
     {
      "name": "Sarachnis",
-     "gain": 101
+     "gain": 143
     },
     {
      "name": "Araxxor",
-     "gain": 94
+     "gain": 110
     },
     {
      "name": "The Gauntlet",
@@ -1097,11 +1108,11 @@
    "kc_all": [
     {
      "name": "Sarachnis",
-     "gain": 101
+     "gain": 143
     },
     {
      "name": "Araxxor",
-     "gain": 94
+     "gain": 110
     },
     {
      "name": "The Gauntlet",
@@ -2932,9 +2943,13 @@
     "title": "Hot Stuff",
     "starred": false,
     "manual": true,
-    "progress": "3 of 4 fire capes confirmed (Primal Sin, DemonWolfy, Trobro12); Kitten Lissy going this weekend",
-    "kills": 2,
+    "progress": "4 of 4 fire capes: done (Primal Sin, DemonWolfy, Trobro12, Kitten Lissy)",
+    "kills": 3,
     "kills_by": [
+     {
+      "player": "Kitten Lissy",
+      "kills": 1
+     },
      {
       "player": "DemonWolfy",
       "kills": 1
@@ -2947,7 +2962,7 @@
     "on_it_kills": [
      "DemonWolfy"
     ],
-    "state": "on",
+    "state": "done",
     "on_it": [
      "Kitten Lissy",
      "Trobro12"
@@ -2967,6 +2982,11 @@
       "player": "Trobro12",
       "item": "Fire cape (3 of 4)",
       "manual": true
+     },
+     {
+      "player": "Kitten Lissy",
+      "item": "Fire cape (4 of 4), tile complete",
+      "manual": true
      }
     ],
     "x2": true,
@@ -2979,7 +2999,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 83,
+    "kills": 88,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -2988,10 +3008,15 @@
      {
       "player": "Primal Sin",
       "kills": 14
+     },
+     {
+      "player": "DemonWolfy",
+      "kills": 5
      }
     ],
     "on_it_kills": [
-     "Trobro12"
+     "Trobro12",
+     "DemonWolfy"
     ],
     "state": "on",
     "on_it": [
@@ -3008,11 +3033,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 217,
+    "kills": 259,
     "kills_by": [
      {
       "player": "Caffeine Guy",
-      "kills": 101
+      "kills": 143
      },
      {
       "player": "Primal Sin",
@@ -3280,7 +3305,7 @@
     "starred": false,
     "manual": false,
     "progress": "2 of 10 Vorkath heads (Trobro12)",
-    "kills": 83,
+    "kills": 88,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3289,9 +3314,15 @@
      {
       "player": "Primal Sin",
       "kills": 14
+     },
+     {
+      "player": "DemonWolfy",
+      "kills": 5
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "DemonWolfy"
+    ],
     "state": "on",
     "on_it": [
      "Primal Sin",
@@ -3688,7 +3719,7 @@
     ],
     "x2": true,
     "other_title": "Hot Stuff",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 14,
@@ -3791,11 +3822,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 589,
+    "kills": 647,
     "kills_by": [
      {
       "player": "Caffeine Guy",
-      "kills": 196
+      "kills": 254
      },
      {
       "player": "Lasrgatr",
@@ -4051,8 +4082,12 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 2,
+    "kills": 3,
     "kills_by": [
+     {
+      "player": "Kitten Lissy",
+      "kills": 1
+     },
      {
       "player": "DemonWolfy",
       "kills": 1
@@ -4130,6 +4165,28 @@
    ]
   },
   {
+   "boss": "Sarachnis",
+   "kills": 259,
+   "by": [
+    {
+     "player": "Caffeine Guy",
+     "kills": 143
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 98
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 14
+    },
+    {
+     "player": "SSora",
+     "kills": 4
+    }
+   ]
+  },
+  {
    "boss": "General Graardor",
    "kills": 255,
    "by": [
@@ -4164,28 +4221,6 @@
     {
      "player": "Primal Sin",
      "kills": 240
-    }
-   ]
-  },
-  {
-   "boss": "Sarachnis",
-   "kills": 217,
-   "by": [
-    {
-     "player": "Caffeine Guy",
-     "kills": 101
-    },
-    {
-     "player": "Primal Sin",
-     "kills": 98
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 14
-    },
-    {
-     "player": "SSora",
-     "kills": 4
     }
    ]
   },
@@ -4230,6 +4265,16 @@
    ]
   },
   {
+   "boss": "Araxxor",
+   "kills": 110,
+   "by": [
+    {
+     "player": "Caffeine Guy",
+     "kills": 110
+    }
+   ]
+  },
+  {
    "boss": "Phantom Muspah",
    "kills": 95,
    "by": [
@@ -4240,12 +4285,20 @@
    ]
   },
   {
-   "boss": "Araxxor",
-   "kills": 94,
+   "boss": "Vorkath",
+   "kills": 88,
    "by": [
     {
-     "player": "Caffeine Guy",
-     "kills": 94
+     "player": "Trobro12",
+     "kills": 69
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 14
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 5
     }
    ]
   },
@@ -4288,20 +4341,6 @@
     {
      "player": "Trobro12",
      "kills": 1
-    }
-   ]
-  },
-  {
-   "boss": "Vorkath",
-   "kills": 83,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 69
-    },
-    {
-     "player": "Primal Sin",
-     "kills": 14
     }
    ]
   },
@@ -4472,6 +4511,24 @@
    ]
   },
   {
+   "boss": "TzTok-Jad",
+   "kills": 3,
+   "by": [
+    {
+     "player": "Kitten Lissy",
+     "kills": 1
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 1
+    },
+    {
+     "player": "Trobro12",
+     "kills": 1
+    }
+   ]
+  },
+  {
    "boss": "Tombs of Amascut",
    "kills": 3,
    "by": [
@@ -4512,20 +4569,6 @@
     {
      "player": "DemonWolfy",
      "kills": 2
-    }
-   ]
-  },
-  {
-   "boss": "TzTok-Jad",
-   "kills": 2,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 1
-    },
-    {
-     "player": "Trobro12",
-     "kills": 1
     }
    ]
   },
@@ -4636,7 +4679,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1124,
+   "kills": 1129,
    "top": [
     {
      "name": "Brutus",
@@ -4674,7 +4717,7 @@
   {
    "player": "Kitten Lissy",
    "board": "Little",
-   "kills": 305,
+   "kills": 306,
    "top": [
     {
      "name": "Brutus",
@@ -4687,6 +4730,25 @@
     {
      "name": "Tempoross",
      "gain": 3
+    }
+   ]
+  },
+  {
+   "player": "Caffeine Guy",
+   "board": "Big",
+   "kills": 256,
+   "top": [
+    {
+     "name": "Sarachnis",
+     "gain": 143
+    },
+    {
+     "name": "Araxxor",
+     "gain": 110
+    },
+    {
+     "name": "The Gauntlet",
+     "gain": 2
     }
    ]
   },
@@ -4706,25 +4768,6 @@
     {
      "name": "The Corrupted Gauntlet",
      "gain": 35
-    }
-   ]
-  },
-  {
-   "player": "Caffeine Guy",
-   "board": "Big",
-   "kills": 198,
-   "top": [
-    {
-     "name": "Sarachnis",
-     "gain": 101
-    },
-    {
-     "name": "Araxxor",
-     "gain": 94
-    },
-    {
-     "name": "The Gauntlet",
-     "gain": 2
     }
    ]
   }
