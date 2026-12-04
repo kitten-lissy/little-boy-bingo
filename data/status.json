@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04 07:52 UTC",
+ "checked": "2026-12-04 16:57 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -413,6 +413,10 @@
      "kc": 25
     },
     {
+     "name": "Chaos Fanatic",
+     "kc": 25
+    },
+    {
      "name": "Vorkath",
      "kc": 20
     },
@@ -423,10 +427,6 @@
     {
      "name": "Tombs of Amascut",
      "kc": 16
-    },
-    {
-     "name": "Sarachnis",
-     "kc": 15
     }
    ],
    "log_items": 136,
@@ -450,6 +450,10 @@
     {
      "name": "Mad Angel",
      "gain": 399
+    },
+    {
+     "name": "Chaos Fanatic",
+     "gain": 25
     },
     {
      "name": "The Royal Titans",
@@ -496,6 +500,10 @@
     {
      "name": "Mad Angel",
      "gain": 399
+    },
+    {
+     "name": "Chaos Fanatic",
+     "gain": 25
     },
     {
      "name": "The Royal Titans",
@@ -3129,14 +3137,20 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 139,
+    "kills": 164,
     "kills_by": [
      {
       "player": "Primal Sin",
       "kills": 139
+     },
+     {
+      "player": "DemonWolfy",
+      "kills": 25
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "DemonWolfy"
+    ],
     "state": "on",
     "on_it": [
      "Primal Sin"
@@ -4289,6 +4303,20 @@
    ]
   },
   {
+   "boss": "Chaos Fanatic",
+   "kills": 35,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 25
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 10
+    }
+   ]
+  },
+  {
    "boss": "The Corrupted Gauntlet",
    "kills": 35,
    "by": [
@@ -4329,16 +4357,6 @@
     {
      "player": "SSora",
      "kills": 30
-    }
-   ]
-  },
-  {
-   "boss": "Chaos Fanatic",
-   "kills": 10,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 10
     }
    ]
   },
@@ -4591,7 +4609,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1099,
+   "kills": 1124,
    "top": [
     {
      "name": "Brutus",
@@ -4602,8 +4620,8 @@
      "gain": 399
     },
     {
-     "name": "The Royal Titans",
-     "gain": 19
+     "name": "Chaos Fanatic",
+     "gain": 25
     }
    ]
   },
