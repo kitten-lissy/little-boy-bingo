@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04 23:53 UTC",
+ "checked": "2026-12-05 07:39 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -288,6 +288,10 @@
      "gain": 129
     },
     {
+     "name": "Chaos Fanatic",
+     "gain": 112
+    },
+    {
      "name": "Sarachnis",
      "gain": 98
     },
@@ -314,10 +318,6 @@
     {
      "name": "Mad Angel",
      "gain": 15
-    },
-    {
-     "name": "Vorkath",
-     "gain": 14
     }
    ],
    "kc_all": [
@@ -338,6 +338,10 @@
      "gain": 129
     },
     {
+     "name": "Chaos Fanatic",
+     "gain": 112
+    },
+    {
      "name": "Sarachnis",
      "gain": 98
     },
@@ -368,10 +372,6 @@
     {
      "name": "Vorkath",
      "gain": 14
-    },
-    {
-     "name": "Chaos Fanatic",
-     "gain": 10
     },
     {
      "name": "The Hueycoatl",
@@ -417,7 +417,7 @@
     },
     {
      "name": "Vorkath",
-     "kc": 25
+     "kc": 29
     },
     {
      "name": "Deranged Archaeologist",
@@ -472,7 +472,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 5
+     "gain": 9
     },
     {
      "name": "Wintertodt",
@@ -522,7 +522,7 @@
     },
     {
      "name": "Vorkath",
-     "gain": 5
+     "gain": 9
     },
     {
      "name": "Wintertodt",
@@ -573,7 +573,7 @@
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1830
+    "Overall": 1831
    },
    "top_kc": [
     {
@@ -806,7 +806,7 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 9
+     "gain": 12
     },
     {
      "name": "The Fractured Archive",
@@ -817,16 +817,16 @@
      "gain": 5
     },
     {
+     "name": "Doom of Mokhaiotl",
+     "gain": 4
+    },
+    {
      "name": "Duke Sucellus",
      "gain": 4
     },
     {
      "name": "Sarachnis",
      "gain": 4
-    },
-    {
-     "name": "Alchemical Hydra",
-     "gain": 1
     }
    ],
    "kc_all": [
@@ -856,7 +856,7 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 9
+     "gain": 12
     },
     {
      "name": "The Fractured Archive",
@@ -865,6 +865,10 @@
     {
      "name": "Vardorvis",
      "gain": 5
+    },
+    {
+     "name": "Doom of Mokhaiotl",
+     "gain": 4
     },
     {
      "name": "Duke Sucellus",
@@ -880,10 +884,6 @@
     },
     {
      "name": "Brutus",
-     "gain": 1
-    },
-    {
-     "name": "Doom of Mokhaiotl",
      "gain": 1
     },
     {
@@ -1053,7 +1053,7 @@
     },
     {
      "name": "Araxxor",
-     "kc": 1189
+     "kc": 1196
     },
     {
      "name": "Brutus",
@@ -1094,7 +1094,7 @@
     },
     {
      "name": "Araxxor",
-     "gain": 115
+     "gain": 122
     },
     {
      "name": "The Gauntlet",
@@ -1112,7 +1112,7 @@
     },
     {
      "name": "Araxxor",
-     "gain": 115
+     "gain": 122
     },
     {
      "name": "The Gauntlet",
@@ -2642,11 +2642,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 15,
+    "kills": 18,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 10
+      "kills": 13
      },
      {
       "player": "DemonWolfy",
@@ -2999,7 +2999,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 88,
+    "kills": 92,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3011,7 +3011,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 5
+      "kills": 9
      }
     ],
     "on_it_kills": [
@@ -3099,7 +3099,7 @@
     "starred": false,
     "manual": false,
     "progress": "BGS from scratch: shard 3 in (Primal Sin); need shards 1 and 2 and a Bandos hilt",
-    "kills": 264,
+    "kills": 267,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3107,7 +3107,7 @@
      },
      {
       "player": "SSora",
-      "kills": 9
+      "kills": 12
      }
     ],
     "on_it_kills": [
@@ -3132,11 +3132,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 15,
+    "kills": 18,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 10
+      "kills": 13
      },
      {
       "player": "DemonWolfy",
@@ -3183,11 +3183,11 @@
     "starred": false,
     "manual": false,
     "progress": "Odium shard 2 in (Primal Sin); need shards 1 and 3",
-    "kills": 164,
+    "kills": 266,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 139
+      "kills": 241
      },
      {
       "player": "DemonWolfy",
@@ -3305,7 +3305,7 @@
     "starred": false,
     "manual": false,
     "progress": "2 of 10 Vorkath heads (Trobro12)",
-    "kills": 88,
+    "kills": 92,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3317,7 +3317,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 5
+      "kills": 9
      }
     ],
     "on_it_kills": [
@@ -3445,11 +3445,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 1,
+    "kills": 4,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 1
+      "kills": 4
      }
     ],
     "on_it_kills": [
@@ -3468,11 +3468,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 23,
+    "kills": 26,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 18
+      "kills": 21
      },
      {
       "player": "DemonWolfy",
@@ -3576,11 +3576,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 9,
+    "kills": 12,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 9
+      "kills": 12
      }
     ],
     "on_it_kills": [],
@@ -3621,11 +3621,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 15,
+    "kills": 18,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 10
+      "kills": 13
      },
      {
       "player": "DemonWolfy",
@@ -3822,11 +3822,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 652,
+    "kills": 659,
     "kills_by": [
      {
       "player": "Caffeine Guy",
-      "kills": 259
+      "kills": 266
      },
      {
       "player": "Lasrgatr",
@@ -4245,6 +4245,20 @@
    ]
   },
   {
+   "boss": "Chaos Fanatic",
+   "kills": 137,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 112
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 25
+    }
+   ]
+  },
+  {
    "boss": "Zulrah",
    "kills": 135,
    "by": [
@@ -4266,11 +4280,11 @@
   },
   {
    "boss": "Araxxor",
-   "kills": 115,
+   "kills": 122,
    "by": [
     {
      "player": "Caffeine Guy",
-     "kills": 115
+     "kills": 122
     }
    ]
   },
@@ -4286,7 +4300,7 @@
   },
   {
    "boss": "Vorkath",
-   "kills": 88,
+   "kills": 92,
    "by": [
     {
      "player": "Trobro12",
@@ -4298,7 +4312,7 @@
     },
     {
      "player": "DemonWolfy",
-     "kills": 5
+     "kills": 9
     }
    ]
   },
@@ -4369,20 +4383,6 @@
    ]
   },
   {
-   "boss": "Chaos Fanatic",
-   "kills": 35,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 25
-    },
-    {
-     "player": "Primal Sin",
-     "kills": 10
-    }
-   ]
-  },
-  {
    "boss": "The Corrupted Gauntlet",
    "kills": 35,
    "by": [
@@ -4428,11 +4428,11 @@
   },
   {
    "boss": "Theatre of Blood",
-   "kills": 9,
+   "kills": 12,
    "by": [
     {
      "player": "SSora",
-     "kills": 9
+     "kills": 12
     }
    ]
   },
@@ -4476,6 +4476,16 @@
    "by": [
     {
      "player": "DemonWolfy",
+     "kills": 4
+    }
+   ]
+  },
+  {
+   "boss": "Doom of Mokhaiotl",
+   "kills": 4,
+   "by": [
+    {
+     "player": "SSora",
      "kills": 4
     }
    ]
@@ -4607,16 +4617,6 @@
    ]
   },
   {
-   "boss": "Doom of Mokhaiotl",
-   "kills": 1,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 1
-    }
-   ]
-  },
-  {
    "boss": "Phosani's Nightmare",
    "kills": 1,
    "by": [
@@ -4641,7 +4641,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7389,
+   "kills": 7395,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4660,7 +4660,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1253,
+   "kills": 1355,
    "top": [
     {
      "name": "General Graardor",
@@ -4679,7 +4679,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1129,
+   "kills": 1133,
    "top": [
     {
      "name": "Brutus",
@@ -4736,7 +4736,7 @@
   {
    "player": "Caffeine Guy",
    "board": "Big",
-   "kills": 261,
+   "kills": 268,
    "top": [
     {
      "name": "Sarachnis",
@@ -4744,7 +4744,7 @@
     },
     {
      "name": "Araxxor",
-     "gain": 115
+     "gain": 122
     },
     {
      "name": "The Gauntlet",
