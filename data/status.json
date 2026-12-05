@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05 07:39 UTC",
+ "checked": "2026-12-05 23:14 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -45,7 +45,7 @@
     },
     {
      "name": "Barrows Chests",
-     "kc": 83
+     "kc": 96
     },
     {
      "name": "Hespori",
@@ -158,7 +158,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 61
+     "gain": 74
     },
     {
      "name": "Tempoross",
@@ -176,7 +176,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 61
+     "gain": 74
     },
     {
      "name": "Tempoross",
@@ -393,14 +393,14 @@
     "Attack": 89,
     "Strength": 91,
     "Defence": 88,
-    "Hitpoints": 95,
+    "Hitpoints": 96,
     "Ranged": 92,
     "Magic": 94,
     "Prayer": 81,
     "Slayer": 78,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1925
+    "Overall": 1926
    },
    "top_kc": [
     {
@@ -2823,11 +2823,11 @@
     "starred": false,
     "manual": false,
     "progress": "Karil's: leathertop, leatherskirt and crossbow in (Kitten Lissy); just need the coif. Also Dharok's helm",
-    "kills": 61,
+    "kills": 74,
     "kills_by": [
      {
       "player": "Kitten Lissy",
-      "kills": 61
+      "kills": 74
      }
     ],
     "on_it_kills": [],
@@ -4360,11 +4360,11 @@
   },
   {
    "boss": "Barrows Chests",
-   "kills": 61,
+   "kills": 74,
    "by": [
     {
      "player": "Kitten Lissy",
-     "kills": 61
+     "kills": 74
     }
    ]
   },
@@ -4717,7 +4717,7 @@
   {
    "player": "Kitten Lissy",
    "board": "Little",
-   "kills": 306,
+   "kills": 319,
    "top": [
     {
      "name": "Brutus",
@@ -4725,7 +4725,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 61
+     "gain": 74
     },
     {
      "name": "Tempoross",
