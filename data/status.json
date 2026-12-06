@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06 13:25 UTC",
+ "checked": "2026-12-06 21:50 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -45,7 +45,7 @@
     },
     {
      "name": "Barrows Chests",
-     "kc": 96
+     "kc": 101
     },
     {
      "name": "Hespori",
@@ -60,7 +60,7 @@
      "kc": 4
     }
    ],
-   "log_items": 324,
+   "log_items": 325,
    "has_baseline": true,
    "log_since": "",
    "going": [
@@ -73,6 +73,15 @@
    "notes": "Needs DKs and all four GWD generals for the Fremennik Elite. On European time until mid-December (usually offline by 8\u20139 pm EST), then on North American time.",
    "baseline_has_log": true,
    "new_items": [
+    {
+     "name": "Ahrim's robeskirt",
+     "tiles": [
+      10
+     ],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
+    },
     {
      "name": "Ahrim's robetop",
      "tiles": [
@@ -158,7 +167,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 74
+     "gain": 79
     },
     {
      "name": "Tempoross",
@@ -176,7 +185,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 74
+     "gain": 79
     },
     {
      "name": "Tempoross",
@@ -573,7 +582,7 @@
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1837
+    "Overall": 1838
    },
    "top_kc": [
     {
@@ -590,7 +599,7 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 52
+     "kc": 55
     },
     {
      "name": "Hespori",
@@ -634,7 +643,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 44
+     "gain": 47
     },
     {
      "name": "Hespori",
@@ -676,7 +685,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 44
+     "gain": 47
     },
     {
      "name": "Hespori",
@@ -821,12 +830,12 @@
      "gain": 8
     },
     {
-     "name": "Vardorvis",
-     "gain": 5
+     "name": "Doom of Mokhaiotl",
+     "gain": 6
     },
     {
-     "name": "Doom of Mokhaiotl",
-     "gain": 4
+     "name": "Vardorvis",
+     "gain": 5
     },
     {
      "name": "Duke Sucellus",
@@ -871,12 +880,12 @@
      "gain": 8
     },
     {
-     "name": "Vardorvis",
-     "gain": 5
+     "name": "Doom of Mokhaiotl",
+     "gain": 6
     },
     {
-     "name": "Doom of Mokhaiotl",
-     "gain": 4
+     "name": "Vardorvis",
+     "gain": 5
     },
     {
      "name": "Duke Sucellus",
@@ -1386,7 +1395,7 @@
      {
       "player": "Kitten Lissy",
       "state": "progress",
-      "why": "Ahrim's robetop, Dharok's helm, Guthan's helm, Karil's crossbow, Karil's leatherskirt, Karil's leathertop"
+      "why": "Ahrim's robeskirt, Ahrim's robetop, Dharok's helm, Guthan's helm, Karil's crossbow, Karil's leatherskirt, Karil's leathertop"
      },
      {
       "player": "Primal Sin",
@@ -2831,11 +2840,11 @@
     "starred": false,
     "manual": false,
     "progress": "Karil's: leathertop, leatherskirt and crossbow in (Kitten Lissy); just need the coif. Also Dharok's helm",
-    "kills": 74,
+    "kills": 79,
     "kills_by": [
      {
       "player": "Kitten Lissy",
-      "kills": 74
+      "kills": 79
      }
     ],
     "on_it_kills": [],
@@ -2844,6 +2853,10 @@
      "Kitten Lissy"
     ],
     "drops": [
+     {
+      "player": "Kitten Lissy",
+      "item": "Ahrim's robeskirt"
+     },
      {
       "player": "Kitten Lissy",
       "item": "Ahrim's robetop"
@@ -2879,11 +2892,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 64,
+    "kills": 67,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 44
+      "kills": 47
      },
      {
       "player": "SSora",
@@ -3458,11 +3471,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 4,
+    "kills": 6,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 4
+      "kills": 6
      }
     ],
     "on_it_kills": [
@@ -4373,21 +4386,21 @@
   },
   {
    "boss": "Barrows Chests",
-   "kills": 74,
+   "kills": 79,
    "by": [
     {
      "player": "Kitten Lissy",
-     "kills": 74
+     "kills": 79
     }
    ]
   },
   {
    "boss": "Wintertodt",
-   "kills": 48,
+   "kills": 51,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 44
+     "kills": 47
     },
     {
      "player": "DemonWolfy",
@@ -4474,6 +4487,16 @@
    ]
   },
   {
+   "boss": "Doom of Mokhaiotl",
+   "kills": 6,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 6
+    }
+   ]
+  },
+  {
    "boss": "The Hueycoatl",
    "kills": 5,
    "by": [
@@ -4494,16 +4517,6 @@
     {
      "player": "Trobro12",
      "kills": 5
-    }
-   ]
-  },
-  {
-   "boss": "Doom of Mokhaiotl",
-   "kills": 4,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 4
     }
    ]
   },
@@ -4658,7 +4671,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7398,
+   "kills": 7400,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4715,7 +4728,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 502,
+   "kills": 505,
    "top": [
     {
      "name": "Brutus",
@@ -4734,7 +4747,7 @@
   {
    "player": "Kitten Lissy",
    "board": "Little",
-   "kills": 319,
+   "kills": 324,
    "top": [
     {
      "name": "Brutus",
@@ -4742,7 +4755,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 74
+     "gain": 79
     },
     {
      "name": "Tempoross",
