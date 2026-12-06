@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06 03:57 UTC",
+ "checked": "2026-12-06 13:25 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -397,10 +397,10 @@
     "Ranged": 92,
     "Magic": 94,
     "Prayer": 81,
-    "Slayer": 78,
+    "Slayer": 79,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1926
+    "Overall": 1927
    },
    "top_kc": [
     {
@@ -573,7 +573,7 @@
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1835
+    "Overall": 1837
    },
    "top_kc": [
     {
@@ -589,6 +589,10 @@
      "kc": 69
     },
     {
+     "name": "Wintertodt",
+     "kc": 52
+    },
+    {
      "name": "Hespori",
      "kc": 50
     },
@@ -599,10 +603,6 @@
     {
      "name": "Bryophyta",
      "kc": 43
-    },
-    {
-     "name": "Wintertodt",
-     "kc": 41
     },
     {
      "name": "Dagannoth Rex",
@@ -634,7 +634,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 33
+     "gain": 44
     },
     {
      "name": "Hespori",
@@ -676,7 +676,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 33
+     "gain": 44
     },
     {
      "name": "Hespori",
@@ -814,7 +814,7 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 14
+     "gain": 15
     },
     {
      "name": "The Fractured Archive",
@@ -864,7 +864,7 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 14
+     "gain": 15
     },
     {
      "name": "The Fractured Archive",
@@ -986,12 +986,12 @@
      "gain": 141
     },
     {
-     "name": "Vardorvis",
-     "gain": 39
+     "name": "The Corrupted Gauntlet",
+     "gain": 47
     },
     {
-     "name": "The Corrupted Gauntlet",
-     "gain": 35
+     "name": "Vardorvis",
+     "gain": 39
     },
     {
      "name": "Skotizo",
@@ -1008,12 +1008,12 @@
      "gain": 141
     },
     {
-     "name": "Vardorvis",
-     "gain": 39
+     "name": "The Corrupted Gauntlet",
+     "gain": 47
     },
     {
-     "name": "The Corrupted Gauntlet",
-     "gain": 35
+     "name": "Vardorvis",
+     "gain": 39
     },
     {
      "name": "Skotizo",
@@ -1207,7 +1207,7 @@
      {
       "player": "DemonWolfy",
       "state": "cant",
-      "why": "Slayer 87 (has 78)"
+      "why": "Slayer 87 (has 79)"
      },
      {
       "player": "Trobro12",
@@ -2650,11 +2650,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 20,
+    "kills": 21,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 15
+      "kills": 16
      },
      {
       "player": "DemonWolfy",
@@ -2879,11 +2879,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 53,
+    "kills": 64,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 33
+      "kills": 44
      },
      {
       "player": "SSora",
@@ -3112,7 +3112,7 @@
     "starred": false,
     "manual": false,
     "progress": "BGS from scratch: shard 3 in (Primal Sin); need shards 1 and 2 and a Bandos hilt",
-    "kills": 269,
+    "kills": 270,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3120,7 +3120,7 @@
      },
      {
       "player": "SSora",
-      "kills": 14
+      "kills": 15
      }
     ],
     "on_it_kills": [
@@ -3145,11 +3145,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 20,
+    "kills": 21,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 15
+      "kills": 16
      },
      {
       "player": "DemonWolfy",
@@ -3481,11 +3481,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 28,
+    "kills": 29,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 23
+      "kills": 24
      },
      {
       "player": "DemonWolfy",
@@ -3589,11 +3589,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 14,
+    "kills": 15,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 14
+      "kills": 15
      }
     ],
     "on_it_kills": [],
@@ -3634,11 +3634,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 20,
+    "kills": 21,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 15
+      "kills": 16
      },
      {
       "player": "DemonWolfy",
@@ -3775,11 +3775,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 37,
+    "kills": 49,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 35
+      "kills": 47
      },
      {
       "player": "Caffeine Guy",
@@ -4382,6 +4382,30 @@
    ]
   },
   {
+   "boss": "Wintertodt",
+   "kills": 48,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 44
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 4
+    }
+   ]
+  },
+  {
+   "boss": "The Corrupted Gauntlet",
+   "kills": 47,
+   "by": [
+    {
+     "player": "Lasrgatr",
+     "kills": 47
+    }
+   ]
+  },
+  {
    "boss": "Vardorvis",
    "kills": 44,
    "by": [
@@ -4392,30 +4416,6 @@
     {
      "player": "SSora",
      "kills": 5
-    }
-   ]
-  },
-  {
-   "boss": "Wintertodt",
-   "kills": 37,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 33
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 4
-    }
-   ]
-  },
-  {
-   "boss": "The Corrupted Gauntlet",
-   "kills": 35,
-   "by": [
-    {
-     "player": "Lasrgatr",
-     "kills": 35
     }
    ]
   },
@@ -4455,11 +4455,11 @@
   },
   {
    "boss": "Theatre of Blood",
-   "kills": 14,
+   "kills": 15,
    "by": [
     {
      "player": "SSora",
-     "kills": 14
+     "kills": 15
     }
    ]
   },
@@ -4658,7 +4658,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7397,
+   "kills": 7398,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4715,7 +4715,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 491,
+   "kills": 502,
    "top": [
     {
      "name": "Brutus",
@@ -4772,19 +4772,19 @@
   {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 236,
+   "kills": 248,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
      "gain": 141
     },
     {
-     "name": "Vardorvis",
-     "gain": 39
+     "name": "The Corrupted Gauntlet",
+     "gain": 47
     },
     {
-     "name": "The Corrupted Gauntlet",
-     "gain": 35
+     "name": "Vardorvis",
+     "gain": 39
     }
    ]
   }
