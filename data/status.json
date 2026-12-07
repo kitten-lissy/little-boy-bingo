@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06 21:50 UTC",
+ "checked": "2026-12-07 03:26 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -576,13 +576,13 @@
     "Strength": 83,
     "Defence": 84,
     "Hitpoints": 86,
-    "Ranged": 83,
+    "Ranged": 84,
     "Magic": 81,
     "Prayer": 69,
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1838
+    "Overall": 1840
    },
    "top_kc": [
     {
@@ -594,16 +594,16 @@
      "kc": 222
     },
     {
+     "name": "Wintertodt",
+     "kc": 70
+    },
+    {
      "name": "Vorkath",
      "kc": 69
     },
     {
-     "name": "Wintertodt",
-     "kc": 55
-    },
-    {
      "name": "Hespori",
-     "kc": 50
+     "kc": 51
     },
     {
      "name": "Nightmare",
@@ -643,11 +643,11 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 47
+     "gain": 62
     },
     {
      "name": "Hespori",
-     "gain": 5
+     "gain": 6
     },
     {
      "name": "Dagannoth Rex",
@@ -685,11 +685,11 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 47
+     "gain": 62
     },
     {
      "name": "Hespori",
-     "gain": 5
+     "gain": 6
     },
     {
      "name": "Dagannoth Rex",
@@ -827,7 +827,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 8
+     "gain": 11
     },
     {
      "name": "Doom of Mokhaiotl",
@@ -877,7 +877,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 8
+     "gain": 11
     },
     {
      "name": "Doom of Mokhaiotl",
@@ -1070,7 +1070,7 @@
     },
     {
      "name": "Araxxor",
-     "kc": 1196
+     "kc": 1222
     },
     {
      "name": "Brutus",
@@ -1106,12 +1106,12 @@
    "new_items": [],
    "kc_gains": [
     {
-     "name": "Sarachnis",
-     "gain": 143
+     "name": "Araxxor",
+     "gain": 148
     },
     {
-     "name": "Araxxor",
-     "gain": 122
+     "name": "Sarachnis",
+     "gain": 143
     },
     {
      "name": "The Gauntlet",
@@ -1124,12 +1124,12 @@
    ],
    "kc_all": [
     {
-     "name": "Sarachnis",
-     "gain": 143
+     "name": "Araxxor",
+     "gain": 148
     },
     {
-     "name": "Araxxor",
-     "gain": 122
+     "name": "Sarachnis",
+     "gain": 143
     },
     {
      "name": "The Gauntlet",
@@ -2892,15 +2892,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 67,
+    "kills": 85,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 47
+      "kills": 62
      },
      {
       "player": "SSora",
-      "kills": 8
+      "kills": 11
      },
      {
       "player": "DemonWolfy",
@@ -3494,11 +3494,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 29,
+    "kills": 32,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 24
+      "kills": 27
      },
      {
       "player": "DemonWolfy",
@@ -3848,11 +3848,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 659,
+    "kills": 685,
     "kills_by": [
      {
       "player": "Caffeine Guy",
-      "kills": 266
+      "kills": 292
      },
      {
       "player": "Lasrgatr",
@@ -4261,6 +4261,16 @@
    ]
   },
   {
+   "boss": "Araxxor",
+   "kills": 148,
+   "by": [
+    {
+     "player": "Caffeine Guy",
+     "kills": 148
+    }
+   ]
+  },
+  {
    "boss": "Thermonuclear Smoke Devil",
    "kills": 141,
    "by": [
@@ -4301,16 +4311,6 @@
     {
      "player": "Primal Sin",
      "kills": 129
-    }
-   ]
-  },
-  {
-   "boss": "Araxxor",
-   "kills": 122,
-   "by": [
-    {
-     "player": "Caffeine Guy",
-     "kills": 122
     }
    ]
   },
@@ -4396,11 +4396,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 51,
+   "kills": 66,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 47
+     "kills": 62
     },
     {
      "player": "DemonWolfy",
@@ -4478,11 +4478,21 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 8,
+   "kills": 11,
    "by": [
     {
      "player": "SSora",
-     "kills": 8
+     "kills": 11
+    }
+   ]
+  },
+  {
+   "boss": "Hespori",
+   "kills": 6,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 6
     }
    ]
   },
@@ -4507,16 +4517,6 @@
     {
      "player": "Primal Sin",
      "kills": 2
-    }
-   ]
-  },
-  {
-   "boss": "Hespori",
-   "kills": 5,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 5
     }
    ]
   },
@@ -4671,7 +4671,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7400,
+   "kills": 7403,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4728,7 +4728,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 505,
+   "kills": 521,
    "top": [
     {
      "name": "Brutus",
@@ -4766,15 +4766,15 @@
   {
    "player": "Caffeine Guy",
    "board": "Big",
-   "kills": 268,
+   "kills": 294,
    "top": [
+    {
+     "name": "Araxxor",
+     "gain": 148
+    },
     {
      "name": "Sarachnis",
      "gain": 143
-    },
-    {
-     "name": "Araxxor",
-     "gain": 122
     },
     {
      "name": "The Gauntlet",
