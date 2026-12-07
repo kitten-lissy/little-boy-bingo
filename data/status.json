@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07 03:26 UTC",
+ "checked": "2026-12-07 09:50 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -289,16 +289,16 @@
      "gain": 240
     },
     {
+     "name": "Chaos Fanatic",
+     "gain": 150
+    },
+    {
      "name": "Brutus",
      "gain": 131
     },
     {
      "name": "Crazy Archaeologist",
      "gain": 129
-    },
-    {
-     "name": "Chaos Fanatic",
-     "gain": 112
     },
     {
      "name": "Sarachnis",
@@ -339,16 +339,16 @@
      "gain": 240
     },
     {
+     "name": "Chaos Fanatic",
+     "gain": 150
+    },
+    {
      "name": "Brutus",
      "gain": 131
     },
     {
      "name": "Crazy Archaeologist",
      "gain": 129
-    },
-    {
-     "name": "Chaos Fanatic",
-     "gain": 112
     },
     {
      "name": "Sarachnis",
@@ -582,7 +582,7 @@
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1840
+    "Overall": 1842
    },
    "top_kc": [
     {
@@ -770,7 +770,7 @@
      "kc": 655
     }
    ],
-   "log_items": 634,
+   "log_items": 636,
    "has_baseline": true,
    "log_since": "2026-11-29 21:01 UTC",
    "going": [
@@ -788,6 +788,22 @@
    "notes": "Team captain. Can teach most content. Skipping tiles where they already have the CA (13, 14). Ping for group content.",
    "baseline_has_log": true,
    "new_items": [
+    {
+     "name": "Archivist's folio (inert)",
+     "tiles": [],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
+    },
+    {
+     "name": "Avernic treads",
+     "tiles": [
+      3
+     ],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
+    },
     {
      "name": "Fragment of burning fire",
      "tiles": [],
@@ -818,16 +834,16 @@
      "gain": 30
     },
     {
+     "name": "The Fractured Archive",
+     "gain": 20
+    },
+    {
      "name": "Skotizo",
      "gain": 16
     },
     {
      "name": "Theatre of Blood",
      "gain": 15
-    },
-    {
-     "name": "The Fractured Archive",
-     "gain": 11
     },
     {
      "name": "Doom of Mokhaiotl",
@@ -868,16 +884,16 @@
      "gain": 30
     },
     {
+     "name": "The Fractured Archive",
+     "gain": 20
+    },
+    {
      "name": "Skotizo",
      "gain": 16
     },
     {
      "name": "Theatre of Blood",
      "gain": 15
-    },
-    {
-     "name": "The Fractured Archive",
-     "gain": 11
     },
     {
      "name": "Doom of Mokhaiotl",
@@ -1872,8 +1888,8 @@
     "cells": [
      {
       "player": "SSora",
-      "state": "can",
-      "why": ""
+      "state": "progress",
+      "why": "Avernic treads"
      },
      {
       "player": "Lasrgatr",
@@ -2393,7 +2409,7 @@
    "little": "Tried and Dented",
    "big": "Dinner with the bug",
    "little_state": "open",
-   "big_state": "open"
+   "big_state": "progress"
   },
   {
    "tile": 4,
@@ -2651,7 +2667,7 @@
     "drops": [],
     "x2": true,
     "other_title": "Dinner with the bug",
-    "other_state": "on"
+    "other_state": "done"
    },
    {
     "tile": 4,
@@ -2892,7 +2908,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 85,
+    "kills": 94,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -2900,7 +2916,7 @@
      },
      {
       "player": "SSora",
-      "kills": 11
+      "kills": 20
      },
      {
       "player": "DemonWolfy",
@@ -3209,11 +3225,11 @@
     "starred": false,
     "manual": false,
     "progress": "Odium shard 2 in (Primal Sin); need shards 1 and 3",
-    "kills": 266,
+    "kills": 304,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 241
+      "kills": 279
      },
      {
       "player": "DemonWolfy",
@@ -3470,7 +3486,7 @@
     "title": "Dinner with the bug",
     "starred": false,
     "manual": false,
-    "progress": "",
+    "progress": "Avernic treads: done (SSora)",
     "kills": 6,
     "kills_by": [
      {
@@ -3481,9 +3497,19 @@
     "on_it_kills": [
      "SSora"
     ],
-    "state": "on",
+    "state": "done",
     "on_it": [],
-    "drops": [],
+    "drops": [
+     {
+      "player": "SSora",
+      "item": "Avernic treads"
+     },
+     {
+      "player": "SSora",
+      "item": "Avernic treads (Doom of Mokhaiotl, delve 7), tile complete",
+      "manual": true
+     }
+    ],
     "x2": false,
     "other_title": "Tried and Dented",
     "other_state": "none"
@@ -3494,11 +3520,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 32,
+    "kills": 41,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 27
+      "kills": 36
      },
      {
       "player": "DemonWolfy",
@@ -4261,6 +4287,20 @@
    ]
   },
   {
+   "boss": "Chaos Fanatic",
+   "kills": 175,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 150
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 25
+    }
+   ]
+  },
+  {
    "boss": "Araxxor",
    "kills": 148,
    "by": [
@@ -4277,20 +4317,6 @@
     {
      "player": "Lasrgatr",
      "kills": 141
-    }
-   ]
-  },
-  {
-   "boss": "Chaos Fanatic",
-   "kills": 137,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 112
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 25
     }
    ]
   },
@@ -4467,22 +4493,22 @@
    ]
   },
   {
+   "boss": "The Fractured Archive",
+   "kills": 20,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 20
+    }
+   ]
+  },
+  {
    "boss": "Theatre of Blood",
    "kills": 15,
    "by": [
     {
      "player": "SSora",
      "kills": 15
-    }
-   ]
-  },
-  {
-   "boss": "The Fractured Archive",
-   "kills": 11,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 11
     }
    ]
   },
@@ -4671,7 +4697,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7403,
+   "kills": 7412,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4690,7 +4716,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1355,
+   "kills": 1393,
    "top": [
     {
      "name": "General Graardor",
@@ -4701,8 +4727,8 @@
      "gain": 240
     },
     {
-     "name": "Brutus",
-     "gain": 131
+     "name": "Chaos Fanatic",
+     "gain": 150
     }
    ]
   },
