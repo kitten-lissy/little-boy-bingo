@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08 04:20 UTC",
+ "checked": "2026-12-08 16:39 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -290,7 +290,7 @@
     },
     {
      "name": "Chaos Fanatic",
-     "gain": 169
+     "gain": 179
     },
     {
      "name": "Brutus",
@@ -340,7 +340,7 @@
     },
     {
      "name": "Chaos Fanatic",
-     "gain": 169
+     "gain": 179
     },
     {
      "name": "Brutus",
@@ -409,7 +409,7 @@
     "Slayer": 79,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1928
+    "Overall": 1931
    },
    "top_kc": [
     {
@@ -595,7 +595,7 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 79
+     "kc": 84
     },
     {
      "name": "Vorkath",
@@ -639,7 +639,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 71
+     "gain": 76
     },
     {
      "name": "Vorkath",
@@ -681,7 +681,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 71
+     "gain": 76
     },
     {
      "name": "Vorkath",
@@ -2935,11 +2935,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 106,
+    "kills": 111,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 71
+      "kills": 76
      },
      {
       "player": "SSora",
@@ -3256,11 +3256,11 @@
     "starred": false,
     "manual": false,
     "progress": "Odium shard 2 in (Primal Sin); need shards 1 and 3",
-    "kills": 323,
+    "kills": 333,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 298
+      "kills": 308
      },
      {
       "player": "DemonWolfy",
@@ -4329,11 +4329,11 @@
   },
   {
    "boss": "Chaos Fanatic",
-   "kills": 194,
+   "kills": 204,
    "by": [
     {
      "player": "Primal Sin",
-     "kills": 169
+     "kills": 179
     },
     {
      "player": "DemonWolfy",
@@ -4473,11 +4473,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 75,
+   "kills": 80,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 71
+     "kills": 76
     },
     {
      "player": "DemonWolfy",
@@ -4775,7 +4775,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1412,
+   "kills": 1422,
    "top": [
     {
      "name": "General Graardor",
@@ -4787,7 +4787,7 @@
     },
     {
      "name": "Chaos Fanatic",
-     "gain": 169
+     "gain": 179
     }
    ]
   },
@@ -4813,7 +4813,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 530,
+   "kills": 535,
    "top": [
     {
      "name": "Brutus",
@@ -4825,7 +4825,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 71
+     "gain": 76
     }
    ]
   },
