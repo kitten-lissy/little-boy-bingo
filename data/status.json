@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07 15:12 UTC",
+ "checked": "2026-12-08 04:20 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -290,7 +290,7 @@
     },
     {
      "name": "Chaos Fanatic",
-     "gain": 150
+     "gain": 169
     },
     {
      "name": "Brutus",
@@ -340,7 +340,7 @@
     },
     {
      "name": "Chaos Fanatic",
-     "gain": 150
+     "gain": 169
     },
     {
      "name": "Brutus",
@@ -403,13 +403,13 @@
     "Strength": 91,
     "Defence": 88,
     "Hitpoints": 96,
-    "Ranged": 92,
+    "Ranged": 93,
     "Magic": 94,
     "Prayer": 81,
     "Slayer": 79,
     "Agility": 74,
     "Herblore": 81,
-    "Overall": 1927
+    "Overall": 1928
    },
    "top_kc": [
     {
@@ -582,7 +582,7 @@
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1842
+    "Overall": 1844
    },
    "top_kc": [
     {
@@ -595,7 +595,7 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 70
+     "kc": 79
     },
     {
      "name": "Vorkath",
@@ -638,12 +638,12 @@
      "gain": 156
     },
     {
-     "name": "Vorkath",
-     "gain": 69
+     "name": "Wintertodt",
+     "gain": 71
     },
     {
-     "name": "Wintertodt",
-     "gain": 62
+     "name": "Vorkath",
+     "gain": 69
     },
     {
      "name": "Hespori",
@@ -680,12 +680,12 @@
      "gain": 156
     },
     {
-     "name": "Vorkath",
-     "gain": 69
+     "name": "Wintertodt",
+     "gain": 71
     },
     {
-     "name": "Wintertodt",
-     "gain": 62
+     "name": "Vorkath",
+     "gain": 69
     },
     {
      "name": "Hespori",
@@ -770,7 +770,7 @@
      "kc": 655
     }
    ],
-   "log_items": 636,
+   "log_items": 637,
    "has_baseline": true,
    "log_since": "2026-11-29 21:01 UTC",
    "going": [
@@ -810,12 +810,23 @@
      "starred": [],
      "other_board": "",
      "other_tiles": []
+    },
+    {
+     "name": "Pristine spider silk",
+     "tiles": [],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
     }
    ],
    "kc_gains": [
     {
      "name": "Colosseum Glory",
      "gain": 6888
+    },
+    {
+     "name": "Sarachnis",
+     "gain": 268
     },
     {
      "name": "Maggot King",
@@ -835,7 +846,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 20
+     "gain": 23
     },
     {
      "name": "Skotizo",
@@ -855,10 +866,6 @@
     },
     {
      "name": "Duke Sucellus",
-     "gain": 4
-    },
-    {
-     "name": "Sarachnis",
      "gain": 4
     }
    ],
@@ -868,6 +875,10 @@
      "gain": 6888
     },
     {
+     "name": "Sarachnis",
+     "gain": 268
+    },
+    {
      "name": "Maggot King",
      "gain": 189
     },
@@ -885,7 +896,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 20
+     "gain": 23
     },
     {
      "name": "Skotizo",
@@ -908,8 +919,8 @@
      "gain": 4
     },
     {
-     "name": "Sarachnis",
-     "gain": 4
+     "name": "Phosani's Nightmare",
+     "gain": 2
     },
     {
      "name": "Alchemical Hydra",
@@ -917,10 +928,6 @@
     },
     {
      "name": "Brutus",
-     "gain": 1
-    },
-    {
-     "name": "Phosani's Nightmare",
      "gain": 1
     },
     {
@@ -1012,7 +1019,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 47
+     "gain": 56
     },
     {
      "name": "Vardorvis",
@@ -1034,7 +1041,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 47
+     "gain": 56
     },
     {
      "name": "Vardorvis",
@@ -1086,7 +1093,7 @@
     },
     {
      "name": "Araxxor",
-     "kc": 1222
+     "kc": 1231
     },
     {
      "name": "Brutus",
@@ -1123,11 +1130,15 @@
    "kc_gains": [
     {
      "name": "Araxxor",
-     "gain": 148
+     "gain": 157
     },
     {
      "name": "Sarachnis",
      "gain": 143
+    },
+    {
+     "name": "Nex",
+     "gain": 29
     },
     {
      "name": "The Gauntlet",
@@ -1136,16 +1147,24 @@
     {
      "name": "Alchemical Hydra",
      "gain": 1
+    },
+    {
+     "name": "Tombs of Amascut: Expert Mode",
+     "gain": 1
     }
    ],
    "kc_all": [
     {
      "name": "Araxxor",
-     "gain": 148
+     "gain": 157
     },
     {
      "name": "Sarachnis",
      "gain": 143
+    },
+    {
+     "name": "Nex",
+     "gain": 29
     },
     {
      "name": "The Gauntlet",
@@ -1153,6 +1172,10 @@
     },
     {
      "name": "Alchemical Hydra",
+     "gain": 1
+    },
+    {
+     "name": "Tombs of Amascut: Expert Mode",
      "gain": 1
     }
    ]
@@ -2675,7 +2698,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 21,
+    "kills": 22,
     "kills_by": [
      {
       "player": "SSora",
@@ -2684,6 +2707,10 @@
      {
       "player": "DemonWolfy",
       "kills": 5
+     },
+     {
+      "player": "Caffeine Guy",
+      "kills": 1
      }
     ],
     "on_it_kills": [],
@@ -2908,15 +2935,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 94,
+    "kills": 106,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 62
+      "kills": 71
      },
      {
       "player": "SSora",
-      "kills": 20
+      "kills": 23
      },
      {
       "player": "DemonWolfy",
@@ -3075,8 +3102,12 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 259,
+    "kills": 523,
     "kills_by": [
+     {
+      "player": "SSora",
+      "kills": 268
+     },
      {
       "player": "Caffeine Guy",
       "kills": 143
@@ -3088,10 +3119,6 @@
      {
       "player": "DemonWolfy",
       "kills": 14
-     },
-     {
-      "player": "SSora",
-      "kills": 4
      }
     ],
     "on_it_kills": [
@@ -3174,7 +3201,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 21,
+    "kills": 22,
     "kills_by": [
      {
       "player": "SSora",
@@ -3183,6 +3210,10 @@
      {
       "player": "DemonWolfy",
       "kills": 5
+     },
+     {
+      "player": "Caffeine Guy",
+      "kills": 1
      }
     ],
     "on_it_kills": [],
@@ -3225,11 +3256,11 @@
     "starred": false,
     "manual": false,
     "progress": "Odium shard 2 in (Primal Sin); need shards 1 and 3",
-    "kills": 304,
+    "kills": 323,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 279
+      "kills": 298
      },
      {
       "player": "DemonWolfy",
@@ -3520,18 +3551,24 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 41,
+    "kills": 45,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 36
+      "kills": 39
      },
      {
       "player": "DemonWolfy",
       "kills": 5
+     },
+     {
+      "player": "Caffeine Guy",
+      "kills": 1
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "Caffeine Guy"
+    ],
     "state": "on",
     "on_it": [
      "SSora",
@@ -3605,14 +3642,20 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 30,
+    "kills": 59,
     "kills_by": [
      {
       "player": "SSora",
       "kills": 30
+     },
+     {
+      "player": "Caffeine Guy",
+      "kills": 29
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "Caffeine Guy"
+    ],
     "state": "on",
     "on_it": [
      "SSora"
@@ -3673,7 +3716,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 21,
+    "kills": 22,
     "kills_by": [
      {
       "player": "SSora",
@@ -3682,6 +3725,10 @@
      {
       "player": "DemonWolfy",
       "kills": 5
+     },
+     {
+      "player": "Caffeine Guy",
+      "kills": 1
      }
     ],
     "on_it_kills": [],
@@ -3814,11 +3861,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 49,
+    "kills": 58,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 47
+      "kills": 56
      },
      {
       "player": "Caffeine Guy",
@@ -3844,7 +3891,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 285,
+    "kills": 314,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3853,6 +3900,10 @@
      {
       "player": "SSora",
       "kills": 30
+     },
+     {
+      "player": "Caffeine Guy",
+      "kills": 29
      }
     ],
     "on_it_kills": [
@@ -3874,19 +3925,19 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 685,
+    "kills": 958,
     "kills_by": [
      {
+      "player": "SSora",
+      "kills": 404
+     },
+     {
       "player": "Caffeine Guy",
-      "kills": 292
+      "kills": 301
      },
      {
       "player": "Lasrgatr",
       "kills": 141
-     },
-     {
-      "player": "SSora",
-      "kills": 140
      },
      {
       "player": "Primal Sin",
@@ -4087,11 +4138,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 1,
+    "kills": 2,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 1
+      "kills": 2
      }
     ],
     "on_it_kills": [
@@ -4203,23 +4254,13 @@
    ]
   },
   {
-   "boss": "Mad Angel",
-   "kills": 414,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 399
-    },
-    {
-     "player": "Primal Sin",
-     "kills": 15
-    }
-   ]
-  },
-  {
    "boss": "Sarachnis",
-   "kills": 259,
+   "kills": 523,
    "by": [
+    {
+     "player": "SSora",
+     "kills": 268
+    },
     {
      "player": "Caffeine Guy",
      "kills": 143
@@ -4231,10 +4272,20 @@
     {
      "player": "DemonWolfy",
      "kills": 14
+    }
+   ]
+  },
+  {
+   "boss": "Mad Angel",
+   "kills": 414,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 399
     },
     {
-     "player": "SSora",
-     "kills": 4
+     "player": "Primal Sin",
+     "kills": 15
     }
    ]
   },
@@ -4277,6 +4328,20 @@
    ]
   },
   {
+   "boss": "Chaos Fanatic",
+   "kills": 194,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 169
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 25
+    }
+   ]
+  },
+  {
    "boss": "Maggot King",
    "kills": 189,
    "by": [
@@ -4287,26 +4352,12 @@
    ]
   },
   {
-   "boss": "Chaos Fanatic",
-   "kills": 175,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 150
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 25
-    }
-   ]
-  },
-  {
    "boss": "Araxxor",
-   "kills": 148,
+   "kills": 157,
    "by": [
     {
      "player": "Caffeine Guy",
-     "kills": 148
+     "kills": 157
     }
    ]
   },
@@ -4422,11 +4473,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 66,
+   "kills": 75,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 62
+     "kills": 71
     },
     {
      "player": "DemonWolfy",
@@ -4435,12 +4486,26 @@
    ]
   },
   {
+   "boss": "Nex",
+   "kills": 59,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 30
+    },
+    {
+     "player": "Caffeine Guy",
+     "kills": 29
+    }
+   ]
+  },
+  {
    "boss": "The Corrupted Gauntlet",
-   "kills": 47,
+   "kills": 56,
    "by": [
     {
      "player": "Lasrgatr",
-     "kills": 47
+     "kills": 56
     }
    ]
   },
@@ -4483,22 +4548,12 @@
    ]
   },
   {
-   "boss": "Nex",
-   "kills": 30,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 30
-    }
-   ]
-  },
-  {
    "boss": "The Fractured Archive",
-   "kills": 20,
+   "kills": 23,
    "by": [
     {
      "player": "SSora",
-     "kills": 20
+     "kills": 23
     }
    ]
   },
@@ -4543,6 +4598,24 @@
     {
      "player": "Primal Sin",
      "kills": 2
+    }
+   ]
+  },
+  {
+   "boss": "Tombs of Amascut: Expert Mode",
+   "kills": 4,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 2
+    },
+    {
+     "player": "SSora",
+     "kills": 1
+    },
+    {
+     "player": "Caffeine Guy",
+     "kills": 1
     }
    ]
   },
@@ -4605,20 +4678,6 @@
    ]
   },
   {
-   "boss": "Tombs of Amascut: Expert Mode",
-   "kills": 3,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 2
-    },
-    {
-     "player": "SSora",
-     "kills": 1
-    }
-   ]
-  },
-  {
    "boss": "Lunar Chests",
    "kills": 3,
    "by": [
@@ -4634,6 +4693,16 @@
    "by": [
     {
      "player": "DemonWolfy",
+     "kills": 2
+    }
+   ]
+  },
+  {
+   "boss": "Phosani's Nightmare",
+   "kills": 2,
+   "by": [
+    {
+     "player": "SSora",
      "kills": 2
     }
    ]
@@ -4673,16 +4742,6 @@
    ]
   },
   {
-   "boss": "Phosani's Nightmare",
-   "kills": 1,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 1
-    }
-   ]
-  },
-  {
    "boss": "Sol Heredit",
    "kills": 1,
    "by": [
@@ -4697,26 +4756,26 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7412,
+   "kills": 7680,
    "top": [
     {
      "name": "Colosseum Glory",
      "gain": 6888
     },
     {
-     "name": "Maggot King",
-     "gain": 189
+     "name": "Sarachnis",
+     "gain": 268
     },
     {
-     "name": "Zulrah",
-     "gain": 135
+     "name": "Maggot King",
+     "gain": 189
     }
    ]
   },
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1393,
+   "kills": 1412,
    "top": [
     {
      "name": "General Graardor",
@@ -4728,7 +4787,7 @@
     },
     {
      "name": "Chaos Fanatic",
-     "gain": 150
+     "gain": 169
     }
    ]
   },
@@ -4754,7 +4813,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 521,
+   "kills": 530,
    "top": [
     {
      "name": "Brutus",
@@ -4765,8 +4824,27 @@
      "gain": 156
     },
     {
-     "name": "Vorkath",
-     "gain": 69
+     "name": "Wintertodt",
+     "gain": 71
+    }
+   ]
+  },
+  {
+   "player": "Caffeine Guy",
+   "board": "Big",
+   "kills": 333,
+   "top": [
+    {
+     "name": "Araxxor",
+     "gain": 157
+    },
+    {
+     "name": "Sarachnis",
+     "gain": 143
+    },
+    {
+     "name": "Nex",
+     "gain": 29
     }
    ]
   },
@@ -4790,28 +4868,9 @@
    ]
   },
   {
-   "player": "Caffeine Guy",
-   "board": "Big",
-   "kills": 294,
-   "top": [
-    {
-     "name": "Araxxor",
-     "gain": 148
-    },
-    {
-     "name": "Sarachnis",
-     "gain": 143
-    },
-    {
-     "name": "The Gauntlet",
-     "gain": 2
-    }
-   ]
-  },
-  {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 248,
+   "kills": 257,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
@@ -4819,7 +4878,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 47
+     "gain": 56
     },
     {
      "name": "Vardorvis",
