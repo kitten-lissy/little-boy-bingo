@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08 16:39 UTC",
+ "checked": "2026-12-09 02:34 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -395,7 +395,7 @@
    "sources": [
     "WikiSync",
     "Temple",
-    "Hiscores"
+    "Hiscores (last known)"
    ],
    "combat": 114,
    "skills": {
@@ -603,7 +603,7 @@
     },
     {
      "name": "Hespori",
-     "kc": 51
+     "kc": 52
     },
     {
      "name": "Nightmare",
@@ -647,7 +647,7 @@
     },
     {
      "name": "Hespori",
-     "gain": 6
+     "gain": 7
     },
     {
      "name": "Dagannoth Rex",
@@ -689,7 +689,7 @@
     },
     {
      "name": "Hespori",
-     "gain": 6
+     "gain": 7
     },
     {
      "name": "Dagannoth Rex",
@@ -770,7 +770,7 @@
      "kc": 655
     }
    ],
-   "log_items": 637,
+   "log_items": 638,
    "has_baseline": true,
    "log_since": "2026-11-29 21:01 UTC",
    "going": [
@@ -812,6 +812,13 @@
      "other_tiles": []
     },
     {
+     "name": "Fragment of deep water",
+     "tiles": [],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
+    },
+    {
      "name": "Pristine spider silk",
      "tiles": [],
      "starred": [],
@@ -841,12 +848,12 @@
      "gain": 95
     },
     {
-     "name": "Nex",
-     "gain": 30
+     "name": "The Fractured Archive",
+     "gain": 33
     },
     {
-     "name": "The Fractured Archive",
-     "gain": 23
+     "name": "Nex",
+     "gain": 30
     },
     {
      "name": "Skotizo",
@@ -854,7 +861,7 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 15
+     "gain": 16
     },
     {
      "name": "Doom of Mokhaiotl",
@@ -891,12 +898,12 @@
      "gain": 95
     },
     {
-     "name": "Nex",
-     "gain": 30
+     "name": "The Fractured Archive",
+     "gain": 33
     },
     {
-     "name": "The Fractured Archive",
-     "gain": 23
+     "name": "Nex",
+     "gain": 30
     },
     {
      "name": "Skotizo",
@@ -904,7 +911,7 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 15
+     "gain": 16
     },
     {
      "name": "Doom of Mokhaiotl",
@@ -2698,11 +2705,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 22,
+    "kills": 23,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 16
+      "kills": 17
      },
      {
       "player": "DemonWolfy",
@@ -2935,7 +2942,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 111,
+    "kills": 121,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -2943,7 +2950,7 @@
      },
      {
       "player": "SSora",
-      "kills": 23
+      "kills": 33
      },
      {
       "player": "DemonWolfy",
@@ -3168,7 +3175,7 @@
     "starred": false,
     "manual": false,
     "progress": "BGS from scratch: shard 3 in (Primal Sin); need shards 1 and 2 and a Bandos hilt",
-    "kills": 270,
+    "kills": 271,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3176,7 +3183,7 @@
      },
      {
       "player": "SSora",
-      "kills": 15
+      "kills": 16
      }
     ],
     "on_it_kills": [
@@ -3201,11 +3208,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 22,
+    "kills": 23,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 16
+      "kills": 17
      },
      {
       "player": "DemonWolfy",
@@ -3551,11 +3558,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 45,
+    "kills": 56,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 39
+      "kills": 50
      },
      {
       "player": "DemonWolfy",
@@ -3671,11 +3678,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 15,
+    "kills": 16,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 15
+      "kills": 16
      }
     ],
     "on_it_kills": [],
@@ -3716,11 +3723,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 22,
+    "kills": 23,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 16
+      "kills": 17
      },
      {
       "player": "DemonWolfy",
@@ -4524,6 +4531,16 @@
    ]
   },
   {
+   "boss": "The Fractured Archive",
+   "kills": 33,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 33
+    }
+   ]
+  },
+  {
    "boss": "Skotizo",
    "kills": 33,
    "by": [
@@ -4548,32 +4565,22 @@
    ]
   },
   {
-   "boss": "The Fractured Archive",
-   "kills": 23,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 23
-    }
-   ]
-  },
-  {
    "boss": "Theatre of Blood",
-   "kills": 15,
+   "kills": 16,
    "by": [
     {
      "player": "SSora",
-     "kills": 15
+     "kills": 16
     }
    ]
   },
   {
    "boss": "Hespori",
-   "kills": 6,
+   "kills": 7,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 6
+     "kills": 7
     }
    ]
   },
@@ -4756,7 +4763,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7680,
+   "kills": 7691,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4813,7 +4820,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 535,
+   "kills": 536,
    "top": [
     {
      "name": "Brutus",
