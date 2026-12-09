@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09 02:34 UTC",
+ "checked": "2026-12-09 16:33 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -281,6 +281,10 @@
    ],
    "kc_gains": [
     {
+     "name": "Crazy Archaeologist",
+     "gain": 304
+    },
+    {
      "name": "General Graardor",
      "gain": 255
     },
@@ -295,10 +299,6 @@
     {
      "name": "Brutus",
      "gain": 131
-    },
-    {
-     "name": "Crazy Archaeologist",
-     "gain": 129
     },
     {
      "name": "Sarachnis",
@@ -331,6 +331,10 @@
    ],
    "kc_all": [
     {
+     "name": "Crazy Archaeologist",
+     "gain": 304
+    },
+    {
      "name": "General Graardor",
      "gain": 255
     },
@@ -345,10 +349,6 @@
     {
      "name": "Brutus",
      "gain": 131
-    },
-    {
-     "name": "Crazy Archaeologist",
-     "gain": 129
     },
     {
      "name": "Sarachnis",
@@ -383,6 +383,10 @@
      "gain": 14
     },
     {
+     "name": "Scorpia",
+     "gain": 2
+    },
+    {
      "name": "The Hueycoatl",
      "gain": 2
     }
@@ -395,7 +399,7 @@
    "sources": [
     "WikiSync",
     "Temple",
-    "Hiscores (last known)"
+    "Hiscores"
    ],
    "combat": 114,
    "skills": {
@@ -407,9 +411,9 @@
     "Magic": 94,
     "Prayer": 81,
     "Slayer": 79,
-    "Agility": 74,
+    "Agility": 75,
     "Herblore": 81,
-    "Overall": 1931
+    "Overall": 1933
    },
    "top_kc": [
     {
@@ -422,11 +426,15 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 91
+     "kc": 93
     },
     {
      "name": "Vorkath",
-     "kc": 29
+     "kc": 52
+    },
+    {
+     "name": "Crazy Archaeologist",
+     "kc": 35
     },
     {
      "name": "Deranged Archaeologist",
@@ -439,10 +447,6 @@
     {
      "name": "The Royal Titans",
      "kc": 20
-    },
-    {
-     "name": "Tombs of Amascut",
-     "kc": 16
     }
    ],
    "log_items": 136,
@@ -468,6 +472,14 @@
      "gain": 399
     },
     {
+     "name": "Crazy Archaeologist",
+     "gain": 35
+    },
+    {
+     "name": "Vorkath",
+     "gain": 32
+    },
+    {
      "name": "Chaos Fanatic",
      "gain": 25
     },
@@ -480,12 +492,8 @@
      "gain": 14
     },
     {
-     "name": "Vorkath",
-     "gain": 9
-    },
-    {
      "name": "Wintertodt",
-     "gain": 4
+     "gain": 6
     },
     {
      "name": "The Hueycoatl",
@@ -502,10 +510,6 @@
     {
      "name": "Tombs of Amascut: Expert Mode",
      "gain": 2
-    },
-    {
-     "name": "Bryophyta",
-     "gain": 1
     }
    ],
    "kc_all": [
@@ -516,6 +520,14 @@
     {
      "name": "Mad Angel",
      "gain": 399
+    },
+    {
+     "name": "Crazy Archaeologist",
+     "gain": 35
+    },
+    {
+     "name": "Vorkath",
+     "gain": 32
     },
     {
      "name": "Chaos Fanatic",
@@ -530,12 +542,8 @@
      "gain": 14
     },
     {
-     "name": "Vorkath",
-     "gain": 9
-    },
-    {
      "name": "Wintertodt",
-     "gain": 4
+     "gain": 6
     },
     {
      "name": "The Hueycoatl",
@@ -582,7 +590,7 @@
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1844
+    "Overall": 1846
    },
    "top_kc": [
     {
@@ -595,7 +603,7 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 84
+     "kc": 107
     },
     {
      "name": "Vorkath",
@@ -639,7 +647,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 76
+     "gain": 99
     },
     {
      "name": "Vorkath",
@@ -681,7 +689,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 76
+     "gain": 99
     },
     {
      "name": "Vorkath",
@@ -849,18 +857,18 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 33
+     "gain": 36
     },
     {
      "name": "Nex",
      "gain": 30
     },
     {
-     "name": "Skotizo",
-     "gain": 16
+     "name": "Theatre of Blood",
+     "gain": 18
     },
     {
-     "name": "Theatre of Blood",
+     "name": "Skotizo",
      "gain": 16
     },
     {
@@ -899,18 +907,18 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 33
+     "gain": 36
     },
     {
      "name": "Nex",
      "gain": 30
     },
     {
-     "name": "Skotizo",
-     "gain": 16
+     "name": "Theatre of Blood",
+     "gain": 18
     },
     {
-     "name": "Theatre of Blood",
+     "name": "Skotizo",
      "gain": 16
     },
     {
@@ -935,6 +943,10 @@
     },
     {
      "name": "Brutus",
+     "gain": 1
+    },
+    {
+     "name": "Chambers of Xeric",
      "gain": 1
     },
     {
@@ -2705,11 +2717,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 23,
+    "kills": 26,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 17
+      "kills": 20
      },
      {
       "player": "DemonWolfy",
@@ -2942,19 +2954,19 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 121,
+    "kills": 149,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 76
+      "kills": 99
      },
      {
       "player": "SSora",
-      "kills": 33
+      "kills": 36
      },
      {
       "player": "DemonWolfy",
-      "kills": 7
+      "kills": 9
      },
      {
       "player": "Kitten Lissy",
@@ -3075,19 +3087,19 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 92,
+    "kills": 115,
     "kills_by": [
      {
       "player": "Trobro12",
       "kills": 69
      },
      {
-      "player": "Primal Sin",
-      "kills": 14
+      "player": "DemonWolfy",
+      "kills": 32
      },
      {
-      "player": "DemonWolfy",
-      "kills": 9
+      "player": "Primal Sin",
+      "kills": 14
      }
     ],
     "on_it_kills": [
@@ -3175,7 +3187,7 @@
     "starred": false,
     "manual": false,
     "progress": "BGS from scratch: shard 3 in (Primal Sin); need shards 1 and 2 and a Bandos hilt",
-    "kills": 271,
+    "kills": 273,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3183,7 +3195,7 @@
      },
      {
       "player": "SSora",
-      "kills": 16
+      "kills": 18
      }
     ],
     "on_it_kills": [
@@ -3208,11 +3220,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 23,
+    "kills": 26,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 17
+      "kills": 20
      },
      {
       "player": "DemonWolfy",
@@ -3263,15 +3275,15 @@
     "starred": false,
     "manual": false,
     "progress": "Odium shard 2 in (Primal Sin); need shards 1 and 3",
-    "kills": 333,
+    "kills": 545,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 308
+      "kills": 485
      },
      {
       "player": "DemonWolfy",
-      "kills": 25
+      "kills": 60
      }
     ],
     "on_it_kills": [
@@ -3385,19 +3397,19 @@
     "starred": false,
     "manual": false,
     "progress": "2 of 10 Vorkath heads (Trobro12)",
-    "kills": 92,
+    "kills": 115,
     "kills_by": [
      {
       "player": "Trobro12",
       "kills": 69
      },
      {
-      "player": "Primal Sin",
-      "kills": 14
+      "player": "DemonWolfy",
+      "kills": 32
      },
      {
-      "player": "DemonWolfy",
-      "kills": 9
+      "player": "Primal Sin",
+      "kills": 14
      }
     ],
     "on_it_kills": [
@@ -3558,11 +3570,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 56,
+    "kills": 61,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 50
+      "kills": 55
      },
      {
       "player": "DemonWolfy",
@@ -3678,11 +3690,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 16,
+    "kills": 19,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 16
+      "kills": 19
      }
     ],
     "on_it_kills": [],
@@ -3723,11 +3735,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 23,
+    "kills": 26,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 17
+      "kills": 20
      },
      {
       "player": "DemonWolfy",
@@ -4297,6 +4309,20 @@
    ]
   },
   {
+   "boss": "Crazy Archaeologist",
+   "kills": 339,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 304
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 35
+    }
+   ]
+  },
+  {
    "boss": "General Graardor",
    "kills": 255,
    "by": [
@@ -4389,12 +4415,34 @@
    ]
   },
   {
-   "boss": "Crazy Archaeologist",
-   "kills": 129,
+   "boss": "Vorkath",
+   "kills": 115,
    "by": [
     {
+     "player": "Trobro12",
+     "kills": 69
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 32
+    },
+    {
      "player": "Primal Sin",
-     "kills": 129
+     "kills": 14
+    }
+   ]
+  },
+  {
+   "boss": "Wintertodt",
+   "kills": 105,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 99
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 6
     }
    ]
   },
@@ -4405,24 +4453,6 @@
     {
      "player": "SSora",
      "kills": 95
-    }
-   ]
-  },
-  {
-   "boss": "Vorkath",
-   "kills": 92,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 69
-    },
-    {
-     "player": "Primal Sin",
-     "kills": 14
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 9
     }
    ]
   },
@@ -4479,20 +4509,6 @@
    ]
   },
   {
-   "boss": "Wintertodt",
-   "kills": 80,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 76
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 4
-    }
-   ]
-  },
-  {
    "boss": "Nex",
    "kills": 59,
    "by": [
@@ -4532,11 +4548,11 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 33,
+   "kills": 36,
    "by": [
     {
      "player": "SSora",
-     "kills": 33
+     "kills": 36
     }
    ]
   },
@@ -4566,11 +4582,11 @@
   },
   {
    "boss": "Theatre of Blood",
-   "kills": 16,
+   "kills": 18,
    "by": [
     {
      "player": "SSora",
-     "kills": 16
+     "kills": 18
     }
    ]
   },
@@ -4695,6 +4711,16 @@
    ]
   },
   {
+   "boss": "Scorpia",
+   "kills": 2,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 2
+    }
+   ]
+  },
+  {
    "boss": "Shellbane Gryphon",
    "kills": 2,
    "by": [
@@ -4749,6 +4775,16 @@
    ]
   },
   {
+   "boss": "Chambers of Xeric",
+   "kills": 1,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 1
+    }
+   ]
+  },
+  {
    "boss": "Sol Heredit",
    "kills": 1,
    "by": [
@@ -4763,7 +4799,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7691,
+   "kills": 7697,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4782,8 +4818,12 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1422,
+   "kills": 1599,
    "top": [
+    {
+     "name": "Crazy Archaeologist",
+     "gain": 304
+    },
     {
      "name": "General Graardor",
      "gain": 255
@@ -4791,17 +4831,13 @@
     {
      "name": "Obor",
      "gain": 240
-    },
-    {
-     "name": "Chaos Fanatic",
-     "gain": 179
     }
    ]
   },
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1133,
+   "kills": 1193,
    "top": [
     {
      "name": "Brutus",
@@ -4812,15 +4848,15 @@
      "gain": 399
     },
     {
-     "name": "Chaos Fanatic",
-     "gain": 25
+     "name": "Crazy Archaeologist",
+     "gain": 35
     }
    ]
   },
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 536,
+   "kills": 559,
    "top": [
     {
      "name": "Brutus",
@@ -4832,7 +4868,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 76
+     "gain": 99
     }
    ]
   },
