@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09 16:33 UTC",
+ "checked": "2026-12-10 06:50 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -282,7 +282,7 @@
    "kc_gains": [
     {
      "name": "Crazy Archaeologist",
-     "gain": 304
+     "gain": 447
     },
     {
      "name": "General Graardor",
@@ -332,7 +332,7 @@
    "kc_all": [
     {
      "name": "Crazy Archaeologist",
-     "gain": 304
+     "gain": 447
     },
     {
      "name": "General Graardor",
@@ -381,6 +381,10 @@
     {
      "name": "Vorkath",
      "gain": 14
+    },
+    {
+     "name": "Grotesque Guardians",
+     "gain": 9
     },
     {
      "name": "Scorpia",
@@ -590,7 +594,7 @@
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1846
+    "Overall": 1848
    },
    "top_kc": [
     {
@@ -603,7 +607,7 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 107
+     "kc": 131
     },
     {
      "name": "Vorkath",
@@ -647,7 +651,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 99
+     "gain": 123
     },
     {
      "name": "Vorkath",
@@ -689,7 +693,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 99
+     "gain": 123
     },
     {
      "name": "Vorkath",
@@ -857,7 +861,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 36
+     "gain": 39
     },
     {
      "name": "Nex",
@@ -865,7 +869,7 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 18
+     "gain": 21
     },
     {
      "name": "Skotizo",
@@ -907,7 +911,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 36
+     "gain": 39
     },
     {
      "name": "Nex",
@@ -915,7 +919,7 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 18
+     "gain": 21
     },
     {
      "name": "Skotizo",
@@ -938,6 +942,10 @@
      "gain": 2
     },
     {
+     "name": "Tombs of Amascut: Expert Mode",
+     "gain": 2
+    },
+    {
      "name": "Alchemical Hydra",
      "gain": 1
     },
@@ -951,10 +959,6 @@
     },
     {
      "name": "Sol Heredit",
-     "gain": 1
-    },
-    {
-     "name": "Tombs of Amascut: Expert Mode",
      "gain": 1
     }
    ]
@@ -2616,7 +2620,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 414,
+    "kills": 423,
     "kills_by": [
      {
       "player": "DemonWolfy",
@@ -2624,7 +2628,7 @@
      },
      {
       "player": "Primal Sin",
-      "kills": 15
+      "kills": 24
      }
     ],
     "on_it_kills": [
@@ -2717,11 +2721,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 26,
+    "kills": 30,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 20
+      "kills": 24
      },
      {
       "player": "DemonWolfy",
@@ -2954,15 +2958,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 149,
+    "kills": 176,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 99
+      "kills": 123
      },
      {
       "player": "SSora",
-      "kills": 36
+      "kills": 39
      },
      {
       "player": "DemonWolfy",
@@ -3164,11 +3168,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 255,
+    "kills": 264,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 255
+      "kills": 264
      }
     ],
     "on_it_kills": [
@@ -3187,7 +3191,7 @@
     "starred": false,
     "manual": false,
     "progress": "BGS from scratch: shard 3 in (Primal Sin); need shards 1 and 2 and a Bandos hilt",
-    "kills": 273,
+    "kills": 276,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3195,7 +3199,7 @@
      },
      {
       "player": "SSora",
-      "kills": 18
+      "kills": 21
      }
     ],
     "on_it_kills": [
@@ -3220,11 +3224,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 26,
+    "kills": 30,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 20
+      "kills": 24
      },
      {
       "player": "DemonWolfy",
@@ -3275,11 +3279,11 @@
     "starred": false,
     "manual": false,
     "progress": "Odium shard 2 in (Primal Sin); need shards 1 and 3",
-    "kills": 545,
+    "kills": 688,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 485
+      "kills": 628
      },
      {
       "player": "DemonWolfy",
@@ -3570,11 +3574,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 61,
+    "kills": 68,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 55
+      "kills": 62
      },
      {
       "player": "DemonWolfy",
@@ -3690,11 +3694,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 19,
+    "kills": 22,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 19
+      "kills": 22
      }
     ],
     "on_it_kills": [],
@@ -3735,11 +3739,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 26,
+    "kills": 30,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 20
+      "kills": 24
      },
      {
       "player": "DemonWolfy",
@@ -3944,7 +3948,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 958,
+    "kills": 967,
     "kills_by": [
      {
       "player": "SSora",
@@ -3960,7 +3964,7 @@
      },
      {
       "player": "Primal Sin",
-      "kills": 98
+      "kills": 107
      },
      {
       "player": "DemonWolfy",
@@ -4295,6 +4299,20 @@
    ]
   },
   {
+   "boss": "Crazy Archaeologist",
+   "kills": 482,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 447
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 35
+    }
+   ]
+  },
+  {
    "boss": "Mad Angel",
    "kills": 414,
    "by": [
@@ -4305,20 +4323,6 @@
     {
      "player": "Primal Sin",
      "kills": 15
-    }
-   ]
-  },
-  {
-   "boss": "Crazy Archaeologist",
-   "kills": 339,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 304
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 35
     }
    ]
   },
@@ -4415,6 +4419,20 @@
    ]
   },
   {
+   "boss": "Wintertodt",
+   "kills": 129,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 123
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 6
+    }
+   ]
+  },
+  {
    "boss": "Vorkath",
    "kills": 115,
    "by": [
@@ -4429,20 +4447,6 @@
     {
      "player": "Primal Sin",
      "kills": 14
-    }
-   ]
-  },
-  {
-   "boss": "Wintertodt",
-   "kills": 105,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 99
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 6
     }
    ]
   },
@@ -4548,11 +4552,11 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 36,
+   "kills": 39,
    "by": [
     {
      "player": "SSora",
-     "kills": 36
+     "kills": 39
     }
    ]
   },
@@ -4582,11 +4586,21 @@
   },
   {
    "boss": "Theatre of Blood",
-   "kills": 18,
+   "kills": 21,
    "by": [
     {
      "player": "SSora",
-     "kills": 18
+     "kills": 21
+    }
+   ]
+  },
+  {
+   "boss": "Grotesque Guardians",
+   "kills": 9,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 9
     }
    ]
   },
@@ -4626,7 +4640,7 @@
   },
   {
    "boss": "Tombs of Amascut: Expert Mode",
-   "kills": 4,
+   "kills": 5,
    "by": [
     {
      "player": "DemonWolfy",
@@ -4634,7 +4648,7 @@
     },
     {
      "player": "SSora",
-     "kills": 1
+     "kills": 2
     },
     {
      "player": "Caffeine Guy",
@@ -4799,7 +4813,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7697,
+   "kills": 7704,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4818,11 +4832,11 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1599,
+   "kills": 1751,
    "top": [
     {
      "name": "Crazy Archaeologist",
-     "gain": 304
+     "gain": 447
     },
     {
      "name": "General Graardor",
@@ -4856,7 +4870,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 559,
+   "kills": 583,
    "top": [
     {
      "name": "Brutus",
@@ -4868,7 +4882,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 99
+     "gain": 123
     }
    ]
   },

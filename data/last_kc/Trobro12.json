@@ -5,7 +5,7 @@
  "Chambers of Xeric": 22,
  "Clue Scrolls (all)": 287,
  "Clue Scrolls (beginner)": 287,
- "Collections Logged": 145,
+ "Collections Logged": 146,
  "Dagannoth Prime": 13,
  "Dagannoth Rex": 38,
  "Dagannoth Supreme": 2,
@@ -21,7 +21,7 @@
  "Venenatis": 3,
  "Vet'ion": 16,
  "Vorkath": 69,
- "Wintertodt": 107,
+ "Wintertodt": 131,
  "Zulrah": 1,
  "_skills": {
   "Agility": 67,
@@ -31,7 +31,7 @@
   "Crafting": 77,
   "Defence": 84,
   "Farming": 96,
-  "Firemaking": 84,
+  "Firemaking": 85,
   "Fishing": 72,
   "Fletching": 72,
   "Herblore": 84,
@@ -39,7 +39,7 @@
   "Hunter": 72,
   "Magic": 81,
   "Mining": 73,
-  "Overall": 1846,
+  "Overall": 1848,
   "Prayer": 69,
   "Ranged": 84,
   "Runecraft": 73,
@@ -48,6 +48,6 @@
   "Smithing": 76,
   "Strength": 83,
   "Thieving": 75,
-  "Woodcutting": 72
+  "Woodcutting": 73
  }
 }
