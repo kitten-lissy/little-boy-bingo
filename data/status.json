@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10 06:50 UTC",
+ "checked": "2026-12-11 00:05 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -594,7 +594,7 @@
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1848
+    "Overall": 1850
    },
    "top_kc": [
     {
@@ -607,7 +607,7 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 131
+     "kc": 143
     },
     {
      "name": "Vorkath",
@@ -651,7 +651,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 123
+     "gain": 135
     },
     {
      "name": "Vorkath",
@@ -693,7 +693,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 123
+     "gain": 135
     },
     {
      "name": "Vorkath",
@@ -2958,11 +2958,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 176,
+    "kills": 188,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 123
+      "kills": 135
      },
      {
       "player": "SSora",
@@ -4399,6 +4399,20 @@
    ]
   },
   {
+   "boss": "Wintertodt",
+   "kills": 141,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 135
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 6
+    }
+   ]
+  },
+  {
    "boss": "Thermonuclear Smoke Devil",
    "kills": 141,
    "by": [
@@ -4415,20 +4429,6 @@
     {
      "player": "SSora",
      "kills": 135
-    }
-   ]
-  },
-  {
-   "boss": "Wintertodt",
-   "kills": 129,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 123
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 6
     }
    ]
   },
@@ -4870,7 +4870,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 583,
+   "kills": 595,
    "top": [
     {
      "name": "Brutus",
@@ -4882,7 +4882,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 123
+     "gain": 135
     }
    ]
   },
