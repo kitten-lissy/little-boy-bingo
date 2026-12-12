@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11 14:58 UTC",
+ "checked": "2026-12-12 07:41 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -594,7 +594,7 @@
     "Slayer": 74,
     "Agility": 67,
     "Herblore": 84,
-    "Overall": 1851
+    "Overall": 1853
    },
    "top_kc": [
     {
@@ -607,7 +607,7 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 169
+     "kc": 191
     },
     {
      "name": "Vorkath",
@@ -647,7 +647,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 161
+     "gain": 183
     },
     {
      "name": "The Royal Titans",
@@ -689,7 +689,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 161
+     "gain": 183
     },
     {
      "name": "The Royal Titans",
@@ -2958,11 +2958,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 214,
+    "kills": 236,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 161
+      "kills": 183
      },
      {
       "player": "SSora",
@@ -4379,26 +4379,26 @@
    ]
   },
   {
+   "boss": "Wintertodt",
+   "kills": 189,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 183
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 6
+    }
+   ]
+  },
+  {
    "boss": "Maggot King",
    "kills": 189,
    "by": [
     {
      "player": "SSora",
      "kills": 189
-    }
-   ]
-  },
-  {
-   "boss": "Wintertodt",
-   "kills": 167,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 161
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 6
     }
    ]
   },
@@ -4870,7 +4870,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 621,
+   "kills": 643,
    "top": [
     {
      "name": "Brutus",
@@ -4878,7 +4878,7 @@
     },
     {
      "name": "Wintertodt",
-     "gain": 161
+     "gain": 183
     },
     {
      "name": "The Royal Titans",

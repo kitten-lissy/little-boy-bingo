@@ -21,7 +21,7 @@
  "Venenatis": 3,
  "Vet'ion": 16,
  "Vorkath": 69,
- "Wintertodt": 169,
+ "Wintertodt": 191,
  "Zulrah": 1,
  "_skills": {
   "Agility": 67,
@@ -31,7 +31,7 @@
   "Crafting": 77,
   "Defence": 84,
   "Farming": 96,
-  "Firemaking": 87,
+  "Firemaking": 88,
   "Fishing": 72,
   "Fletching": 73,
   "Herblore": 84,
@@ -39,7 +39,7 @@
   "Hunter": 72,
   "Magic": 81,
   "Mining": 73,
-  "Overall": 1851,
+  "Overall": 1853,
   "Prayer": 69,
   "Ranged": 84,
   "Runecraft": 73,
@@ -48,6 +48,6 @@
   "Smithing": 76,
   "Strength": 83,
   "Thieving": 75,
-  "Woodcutting": 73
+  "Woodcutting": 74
  }
 }
