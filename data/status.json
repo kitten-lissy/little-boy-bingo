@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13 00:02 UTC",
+ "checked": "2026-12-13 13:22 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -594,7 +594,7 @@
     "Slayer": 74,
     "Agility": 68,
     "Herblore": 84,
-    "Overall": 1857
+    "Overall": 1859
    },
    "top_kc": [
     {
@@ -603,7 +603,7 @@
     },
     {
      "name": "Wintertodt",
-     "kc": 240
+     "kc": 260
     },
     {
      "name": "The Royal Titans",
@@ -643,7 +643,7 @@
    "kc_gains": [
     {
      "name": "Wintertodt",
-     "gain": 232
+     "gain": 252
     },
     {
      "name": "Brutus",
@@ -685,7 +685,7 @@
    "kc_all": [
     {
      "name": "Wintertodt",
-     "gain": 232
+     "gain": 252
     },
     {
      "name": "Brutus",
@@ -1161,14 +1161,14 @@
     },
     {
      "name": "Nex",
-     "gain": 38
-    },
-    {
-     "name": "The Gauntlet",
-     "gain": 2
+     "gain": 67
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
+     "gain": 6
+    },
+    {
+     "name": "The Gauntlet",
      "gain": 2
     },
     {
@@ -1187,14 +1187,14 @@
     },
     {
      "name": "Nex",
-     "gain": 38
-    },
-    {
-     "name": "The Gauntlet",
-     "gain": 2
+     "gain": 67
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
+     "gain": 6
+    },
+    {
+     "name": "The Gauntlet",
      "gain": 2
     },
     {
@@ -2721,19 +2721,19 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 33,
+    "kills": 37,
     "kills_by": [
      {
       "player": "SSora",
       "kills": 26
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Caffeine Guy",
+      "kills": 6
      },
      {
-      "player": "Caffeine Guy",
-      "kills": 2
+      "player": "DemonWolfy",
+      "kills": 5
      }
     ],
     "on_it_kills": [],
@@ -2958,11 +2958,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 285,
+    "kills": 305,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 232
+      "kills": 252
      },
      {
       "player": "SSora",
@@ -3224,19 +3224,19 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 33,
+    "kills": 37,
     "kills_by": [
      {
       "player": "SSora",
       "kills": 26
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Caffeine Guy",
+      "kills": 6
      },
      {
-      "player": "Caffeine Guy",
-      "kills": 2
+      "player": "DemonWolfy",
+      "kills": 5
      }
     ],
     "on_it_kills": [],
@@ -3574,19 +3574,19 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 71,
+    "kills": 75,
     "kills_by": [
      {
       "player": "SSora",
       "kills": 64
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Caffeine Guy",
+      "kills": 6
      },
      {
-      "player": "Caffeine Guy",
-      "kills": 2
+      "player": "DemonWolfy",
+      "kills": 5
      }
     ],
     "on_it_kills": [
@@ -3665,11 +3665,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 68,
+    "kills": 97,
     "kills_by": [
      {
       "player": "Caffeine Guy",
-      "kills": 38
+      "kills": 67
      },
      {
       "player": "SSora",
@@ -3739,19 +3739,19 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 33,
+    "kills": 37,
     "kills_by": [
      {
       "player": "SSora",
       "kills": 26
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Caffeine Guy",
+      "kills": 6
      },
      {
-      "player": "Caffeine Guy",
-      "kills": 2
+      "player": "DemonWolfy",
+      "kills": 5
      }
     ],
     "on_it_kills": [],
@@ -3914,7 +3914,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 323,
+    "kills": 352,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3922,7 +3922,7 @@
      },
      {
       "player": "Caffeine Guy",
-      "kills": 38
+      "kills": 67
      },
      {
       "player": "SSora",
@@ -4327,6 +4327,20 @@
    ]
   },
   {
+   "boss": "Wintertodt",
+   "kills": 258,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 252
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 6
+    }
+   ]
+  },
+  {
    "boss": "General Graardor",
    "kills": 255,
    "by": [
@@ -4361,20 +4375,6 @@
     {
      "player": "Primal Sin",
      "kills": 240
-    }
-   ]
-  },
-  {
-   "boss": "Wintertodt",
-   "kills": 238,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 232
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 6
     }
    ]
   },
@@ -4451,6 +4451,20 @@
    ]
   },
   {
+   "boss": "Nex",
+   "kills": 97,
+   "by": [
+    {
+     "player": "Caffeine Guy",
+     "kills": 67
+    },
+    {
+     "player": "SSora",
+     "kills": 30
+    }
+   ]
+  },
+  {
    "boss": "Phantom Muspah",
    "kills": 95,
    "by": [
@@ -4509,20 +4523,6 @@
     {
      "player": "Kitten Lissy",
      "kills": 80
-    }
-   ]
-  },
-  {
-   "boss": "Nex",
-   "kills": 68,
-   "by": [
-    {
-     "player": "Caffeine Guy",
-     "kills": 38
-    },
-    {
-     "player": "SSora",
-     "kills": 30
     }
    ]
   },
@@ -4605,19 +4605,13 @@
    ]
   },
   {
-   "boss": "Hespori",
-   "kills": 8,
+   "boss": "Tombs of Amascut: Expert Mode",
+   "kills": 10,
    "by": [
     {
-     "player": "Trobro12",
-     "kills": 8
-    }
-   ]
-  },
-  {
-   "boss": "Tombs of Amascut: Expert Mode",
-   "kills": 6,
-   "by": [
+     "player": "Caffeine Guy",
+     "kills": 6
+    },
     {
      "player": "DemonWolfy",
      "kills": 2
@@ -4625,10 +4619,16 @@
     {
      "player": "SSora",
      "kills": 2
-    },
+    }
+   ]
+  },
+  {
+   "boss": "Hespori",
+   "kills": 8,
+   "by": [
     {
-     "player": "Caffeine Guy",
-     "kills": 2
+     "player": "Trobro12",
+     "kills": 8
     }
    ]
   },
@@ -4870,11 +4870,11 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 693,
+   "kills": 713,
    "top": [
     {
      "name": "Wintertodt",
-     "gain": 232
+     "gain": 252
     },
     {
      "name": "Brutus",
@@ -4889,7 +4889,7 @@
   {
    "player": "Caffeine Guy",
    "board": "Big",
-   "kills": 343,
+   "kills": 376,
    "top": [
     {
      "name": "Araxxor",
@@ -4901,7 +4901,7 @@
     },
     {
      "name": "Nex",
-     "gain": 38
+     "gain": 67
     }
    ]
   },
