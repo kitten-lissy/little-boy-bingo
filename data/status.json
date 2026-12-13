@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12 07:41 UTC",
+ "checked": "2026-12-13 00:02 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -592,9 +592,9 @@
     "Magic": 81,
     "Prayer": 69,
     "Slayer": 74,
-    "Agility": 67,
+    "Agility": 68,
     "Herblore": 84,
-    "Overall": 1853
+    "Overall": 1857
    },
    "top_kc": [
     {
@@ -602,12 +602,12 @@
      "kc": 307
     },
     {
-     "name": "The Royal Titans",
-     "kc": 222
+     "name": "Wintertodt",
+     "kc": 240
     },
     {
-     "name": "Wintertodt",
-     "kc": 191
+     "name": "The Royal Titans",
+     "kc": 222
     },
     {
      "name": "Vorkath",
@@ -615,7 +615,7 @@
     },
     {
      "name": "Hespori",
-     "kc": 52
+     "kc": 53
     },
     {
      "name": "Nightmare",
@@ -642,12 +642,12 @@
    "new_items": [],
    "kc_gains": [
     {
-     "name": "Brutus",
-     "gain": 219
+     "name": "Wintertodt",
+     "gain": 232
     },
     {
-     "name": "Wintertodt",
-     "gain": 183
+     "name": "Brutus",
+     "gain": 219
     },
     {
      "name": "The Royal Titans",
@@ -659,7 +659,7 @@
     },
     {
      "name": "Hespori",
-     "gain": 7
+     "gain": 8
     },
     {
      "name": "Dagannoth Rex",
@@ -684,12 +684,12 @@
    ],
    "kc_all": [
     {
-     "name": "Brutus",
-     "gain": 219
+     "name": "Wintertodt",
+     "gain": 232
     },
     {
-     "name": "Wintertodt",
-     "gain": 183
+     "name": "Brutus",
+     "gain": 219
     },
     {
      "name": "The Royal Titans",
@@ -701,7 +701,7 @@
     },
     {
      "name": "Hespori",
-     "gain": 7
+     "gain": 8
     },
     {
      "name": "Dagannoth Rex",
@@ -1168,11 +1168,11 @@
      "gain": 2
     },
     {
-     "name": "Alchemical Hydra",
-     "gain": 1
+     "name": "Tombs of Amascut: Expert Mode",
+     "gain": 2
     },
     {
-     "name": "Tombs of Amascut: Expert Mode",
+     "name": "Alchemical Hydra",
      "gain": 1
     }
    ],
@@ -1194,11 +1194,11 @@
      "gain": 2
     },
     {
-     "name": "Alchemical Hydra",
-     "gain": 1
+     "name": "Tombs of Amascut: Expert Mode",
+     "gain": 2
     },
     {
-     "name": "Tombs of Amascut: Expert Mode",
+     "name": "Alchemical Hydra",
      "gain": 1
     }
    ]
@@ -2721,7 +2721,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 32,
+    "kills": 33,
     "kills_by": [
      {
       "player": "SSora",
@@ -2733,7 +2733,7 @@
      },
      {
       "player": "Caffeine Guy",
-      "kills": 1
+      "kills": 2
      }
     ],
     "on_it_kills": [],
@@ -2958,11 +2958,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 236,
+    "kills": 285,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 183
+      "kills": 232
      },
      {
       "player": "SSora",
@@ -3224,7 +3224,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 32,
+    "kills": 33,
     "kills_by": [
      {
       "player": "SSora",
@@ -3236,7 +3236,7 @@
      },
      {
       "player": "Caffeine Guy",
-      "kills": 1
+      "kills": 2
      }
     ],
     "on_it_kills": [],
@@ -3574,7 +3574,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 70,
+    "kills": 71,
     "kills_by": [
      {
       "player": "SSora",
@@ -3586,7 +3586,7 @@
      },
      {
       "player": "Caffeine Guy",
-      "kills": 1
+      "kills": 2
      }
     ],
     "on_it_kills": [
@@ -3739,7 +3739,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 32,
+    "kills": 33,
     "kills_by": [
      {
       "player": "SSora",
@@ -3751,7 +3751,7 @@
      },
      {
       "player": "Caffeine Guy",
-      "kills": 1
+      "kills": 2
      }
     ],
     "on_it_kills": [],
@@ -4365,6 +4365,20 @@
    ]
   },
   {
+   "boss": "Wintertodt",
+   "kills": 238,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 232
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 6
+    }
+   ]
+  },
+  {
    "boss": "Chaos Fanatic",
    "kills": 204,
    "by": [
@@ -4375,20 +4389,6 @@
     {
      "player": "DemonWolfy",
      "kills": 25
-    }
-   ]
-  },
-  {
-   "boss": "Wintertodt",
-   "kills": 189,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 183
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 6
     }
    ]
   },
@@ -4606,11 +4606,29 @@
   },
   {
    "boss": "Hespori",
-   "kills": 7,
+   "kills": 8,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 7
+     "kills": 8
+    }
+   ]
+  },
+  {
+   "boss": "Tombs of Amascut: Expert Mode",
+   "kills": 6,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 2
+    },
+    {
+     "player": "SSora",
+     "kills": 2
+    },
+    {
+     "player": "Caffeine Guy",
+     "kills": 2
     }
    ]
   },
@@ -4635,24 +4653,6 @@
     {
      "player": "Primal Sin",
      "kills": 2
-    }
-   ]
-  },
-  {
-   "boss": "Tombs of Amascut: Expert Mode",
-   "kills": 5,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 2
-    },
-    {
-     "player": "SSora",
-     "kills": 2
-    },
-    {
-     "player": "Caffeine Guy",
-     "kills": 1
     }
    ]
   },
@@ -4870,15 +4870,15 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 643,
+   "kills": 693,
    "top": [
+    {
+     "name": "Wintertodt",
+     "gain": 232
+    },
     {
      "name": "Brutus",
      "gain": 219
-    },
-    {
-     "name": "Wintertodt",
-     "gain": 183
     },
     {
      "name": "The Royal Titans",
@@ -4889,7 +4889,7 @@
   {
    "player": "Caffeine Guy",
    "board": "Big",
-   "kills": 342,
+   "kills": 343,
    "top": [
     {
      "name": "Araxxor",
