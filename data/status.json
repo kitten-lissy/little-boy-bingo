@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14 22:30 UTC",
+ "checked": "2026-12-15 16:45 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -305,6 +305,10 @@
      "gain": 98
     },
     {
+     "name": "The Royal Titans",
+     "gain": 92
+    },
+    {
      "name": "Dagannoth Supreme",
      "gain": 85
     },
@@ -315,10 +319,6 @@
     {
      "name": "Dagannoth Prime",
      "gain": 82
-    },
-    {
-     "name": "The Royal Titans",
-     "gain": 79
     },
     {
      "name": "Grotesque Guardians",
@@ -355,6 +355,10 @@
      "gain": 98
     },
     {
+     "name": "The Royal Titans",
+     "gain": 92
+    },
+    {
      "name": "Dagannoth Supreme",
      "gain": 85
     },
@@ -365,10 +369,6 @@
     {
      "name": "Dagannoth Prime",
      "gain": 82
-    },
-    {
-     "name": "The Royal Titans",
-     "gain": 79
     },
     {
      "name": "Grotesque Guardians",
@@ -387,11 +387,11 @@
      "gain": 14
     },
     {
-     "name": "Scorpia",
-     "gain": 2
+     "name": "The Hueycoatl",
+     "gain": 8
     },
     {
-     "name": "The Hueycoatl",
+     "name": "Scorpia",
      "gain": 2
     }
    ]
@@ -417,7 +417,7 @@
     "Slayer": 79,
     "Agility": 75,
     "Herblore": 81,
-    "Overall": 1934
+    "Overall": 1935
    },
    "top_kc": [
     {
@@ -590,19 +590,19 @@
    "sources": [
     "Hiscores"
    ],
-   "combat": 104,
+   "combat": 105,
    "skills": {
     "Attack": 83,
-    "Strength": 83,
+    "Strength": 84,
     "Defence": 84,
-    "Hitpoints": 86,
+    "Hitpoints": 87,
     "Ranged": 84,
     "Magic": 81,
     "Prayer": 69,
     "Slayer": 74,
     "Agility": 68,
     "Herblore": 84,
-    "Overall": 1863
+    "Overall": 1865
    },
    "top_kc": [
     {
@@ -615,7 +615,7 @@
     },
     {
      "name": "The Royal Titans",
-     "kc": 222
+     "kc": 235
     },
     {
      "name": "Vorkath",
@@ -623,7 +623,7 @@
     },
     {
      "name": "The Hueycoatl",
-     "kc": 54
+     "kc": 59
     },
     {
      "name": "Hespori",
@@ -659,7 +659,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 156
+     "gain": 169
     },
     {
      "name": "Vorkath",
@@ -667,7 +667,7 @@
     },
     {
      "name": "The Hueycoatl",
-     "gain": 54
+     "gain": 59
     },
     {
      "name": "Hespori",
@@ -705,7 +705,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 156
+     "gain": 169
     },
     {
      "name": "Vorkath",
@@ -713,7 +713,7 @@
     },
     {
      "name": "The Hueycoatl",
-     "gain": 54
+     "gain": 59
     },
     {
      "name": "Hespori",
@@ -798,7 +798,7 @@
      "kc": 655
     }
    ],
-   "log_items": 638,
+   "log_items": 639,
    "has_baseline": true,
    "log_since": "2026-11-29 21:01 UTC",
    "going": [
@@ -847,6 +847,13 @@
      "other_tiles": []
     },
     {
+     "name": "Horn of Bran",
+     "tiles": [],
+     "starred": [],
+     "other_board": "",
+     "other_tiles": []
+    },
+    {
      "name": "Pristine spider silk",
      "tiles": [],
      "starred": [],
@@ -877,7 +884,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 50
+     "gain": 52
     },
     {
      "name": "Nex",
@@ -885,15 +892,15 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 23
+     "gain": 25
+    },
+    {
+     "name": "Phosani's Nightmare",
+     "gain": 16
     },
     {
      "name": "Skotizo",
      "gain": 16
-    },
-    {
-     "name": "Phosani's Nightmare",
-     "gain": 7
     },
     {
      "name": "Doom of Mokhaiotl",
@@ -927,7 +934,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 50
+     "gain": 52
     },
     {
      "name": "Nex",
@@ -935,15 +942,15 @@
     },
     {
      "name": "Theatre of Blood",
-     "gain": 23
+     "gain": 25
+    },
+    {
+     "name": "Phosani's Nightmare",
+     "gain": 16
     },
     {
      "name": "Skotizo",
      "gain": 16
-    },
-    {
-     "name": "Phosani's Nightmare",
-     "gain": 7
     },
     {
      "name": "Doom of Mokhaiotl",
@@ -959,7 +966,7 @@
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
-     "gain": 2
+     "gain": 3
     },
     {
      "name": "Alchemical Hydra",
@@ -1189,7 +1196,7 @@
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
-     "gain": 6
+     "gain": 7
     },
     {
      "name": "The Gauntlet",
@@ -1197,6 +1204,10 @@
     },
     {
      "name": "Alchemical Hydra",
+     "gain": 1
+    },
+    {
+     "name": "Chambers of Xeric",
      "gain": 1
     }
    ],
@@ -1215,7 +1226,7 @@
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
-     "gain": 6
+     "gain": 7
     },
     {
      "name": "The Gauntlet",
@@ -1223,6 +1234,10 @@
     },
     {
      "name": "Alchemical Hydra",
+     "gain": 1
+    },
+    {
+     "name": "Chambers of Xeric",
      "gain": 1
     }
    ]
@@ -2684,15 +2699,15 @@
     "starred": true,
     "manual": false,
     "progress": "1 of 2 crowns: fire done, ice crown still needed",
-    "kills": 254,
+    "kills": 280,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 156
+      "kills": 169
      },
      {
       "player": "Primal Sin",
-      "kills": 79
+      "kills": 92
      },
      {
       "player": "DemonWolfy",
@@ -2745,15 +2760,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 37,
+    "kills": 42,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 26
+      "kills": 29
      },
      {
       "player": "Caffeine Guy",
-      "kills": 6
+      "kills": 8
      },
      {
       "player": "DemonWolfy",
@@ -2822,29 +2837,29 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 97,
+    "kills": 108,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 54
+      "kills": 59
      },
      {
       "player": "Lasrgatr",
       "kills": 38
      },
      {
-      "player": "DemonWolfy",
-      "kills": 3
+      "player": "Primal Sin",
+      "kills": 8
      },
      {
-      "player": "Primal Sin",
-      "kills": 2
+      "player": "DemonWolfy",
+      "kills": 3
      }
     ],
     "on_it_kills": [
      "Trobro12",
-     "DemonWolfy",
-     "Primal Sin"
+     "Primal Sin",
+     "DemonWolfy"
     ],
     "state": "done",
     "on_it": [],
@@ -3002,15 +3017,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 473,
+    "kills": 486,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 371
+      "kills": 376
      },
      {
       "player": "SSora",
-      "kills": 50
+      "kills": 52
      },
      {
       "player": "Lasrgatr",
@@ -3021,12 +3036,12 @@
       "kills": 9
      },
      {
-      "player": "Kitten Lissy",
-      "kills": 3
+      "player": "Primal Sin",
+      "kills": 8
      },
      {
-      "player": "Primal Sin",
-      "kills": 2
+      "player": "Kitten Lissy",
+      "kills": 3
      }
     ],
     "on_it_kills": [
@@ -3239,7 +3254,7 @@
     "starred": false,
     "manual": false,
     "progress": "BGS from scratch: shard 3 in (Primal Sin); need shards 1 and 2 and a Bandos hilt",
-    "kills": 336,
+    "kills": 338,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3247,7 +3262,7 @@
      },
      {
       "player": "SSora",
-      "kills": 23
+      "kills": 25
      }
     ],
     "on_it_kills": [
@@ -3272,15 +3287,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 37,
+    "kills": 42,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 26
+      "kills": 29
      },
      {
       "player": "Caffeine Guy",
-      "kills": 6
+      "kills": 8
      },
      {
       "player": "DemonWolfy",
@@ -3622,15 +3637,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 86,
+    "kills": 92,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 75
+      "kills": 80
      },
      {
       "player": "Caffeine Guy",
-      "kills": 6
+      "kills": 7
      },
      {
       "player": "DemonWolfy",
@@ -3742,14 +3757,20 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 24,
+    "kills": 27,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 24
+      "kills": 26
+     },
+     {
+      "player": "Caffeine Guy",
+      "kills": 1
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "Caffeine Guy"
+    ],
     "state": "done",
     "on_it": [
      "SSora"
@@ -3787,15 +3808,15 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 37,
+    "kills": 42,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 26
+      "kills": 29
      },
      {
       "player": "Caffeine Guy",
-      "kills": 6
+      "kills": 8
      },
      {
       "player": "DemonWolfy",
@@ -4209,11 +4230,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 7,
+    "kills": 16,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 7
+      "kills": 16
      }
     ],
     "on_it_kills": [
@@ -4400,15 +4421,15 @@
   },
   {
    "boss": "The Royal Titans",
-   "kills": 254,
+   "kills": 280,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 156
+     "kills": 169
     },
     {
      "player": "Primal Sin",
-     "kills": 79
+     "kills": 92
     },
     {
      "player": "DemonWolfy",
@@ -4500,23 +4521,23 @@
   },
   {
    "boss": "The Hueycoatl",
-   "kills": 97,
+   "kills": 108,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 54
+     "kills": 59
     },
     {
      "player": "Lasrgatr",
      "kills": 38
     },
     {
-     "player": "DemonWolfy",
-     "kills": 3
+     "player": "Primal Sin",
+     "kills": 8
     },
     {
-     "player": "Primal Sin",
-     "kills": 2
+     "player": "DemonWolfy",
+     "kills": 3
     }
    ]
   },
@@ -4612,11 +4633,11 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 50,
+   "kills": 52,
    "by": [
     {
      "player": "SSora",
-     "kills": 50
+     "kills": 52
     }
    ]
   },
@@ -4684,28 +4705,38 @@
   },
   {
    "boss": "Theatre of Blood",
-   "kills": 23,
+   "kills": 25,
    "by": [
     {
      "player": "SSora",
-     "kills": 23
+     "kills": 25
+    }
+   ]
+  },
+  {
+   "boss": "Phosani's Nightmare",
+   "kills": 16,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 16
     }
    ]
   },
   {
    "boss": "Tombs of Amascut: Expert Mode",
-   "kills": 10,
+   "kills": 12,
    "by": [
     {
      "player": "Caffeine Guy",
-     "kills": 6
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 2
+     "kills": 7
     },
     {
      "player": "SSora",
+     "kills": 3
+    },
+    {
+     "player": "DemonWolfy",
      "kills": 2
     }
    ]
@@ -4717,16 +4748,6 @@
     {
      "player": "Trobro12",
      "kills": 9
-    }
-   ]
-  },
-  {
-   "boss": "Phosani's Nightmare",
-   "kills": 7,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 7
     }
    ]
   },
@@ -4833,6 +4854,20 @@
    ]
   },
   {
+   "boss": "Chambers of Xeric",
+   "kills": 2,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 1
+    },
+    {
+     "player": "Caffeine Guy",
+     "kills": 1
+    }
+   ]
+  },
+  {
    "boss": "The Gauntlet",
    "kills": 2,
    "by": [
@@ -4853,16 +4888,6 @@
    ]
   },
   {
-   "boss": "Chambers of Xeric",
-   "kills": 1,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 1
-    }
-   ]
-  },
-  {
    "boss": "Sol Heredit",
    "kills": 1,
    "by": [
@@ -4877,7 +4902,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7722,
+   "kills": 7736,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4896,7 +4921,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1836,
+   "kills": 1855,
    "top": [
     {
      "name": "Crazy Archaeologist",
@@ -4934,7 +4959,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 833,
+   "kills": 851,
    "top": [
     {
      "name": "Wintertodt",
@@ -4946,14 +4971,14 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 156
+     "gain": 169
     }
    ]
   },
   {
    "player": "Caffeine Guy",
    "board": "Big",
-   "kills": 376,
+   "kills": 378,
    "top": [
     {
      "name": "Araxxor",
