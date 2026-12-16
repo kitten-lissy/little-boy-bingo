@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15 16:45 UTC",
+ "checked": "2026-12-16 08:01 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -322,7 +322,7 @@
     },
     {
      "name": "Grotesque Guardians",
-     "gain": 36
+     "gain": 45
     },
     {
      "name": "Yama",
@@ -372,7 +372,7 @@
     },
     {
      "name": "Grotesque Guardians",
-     "gain": 36
+     "gain": 45
     },
     {
      "name": "Yama",
@@ -414,10 +414,10 @@
     "Ranged": 93,
     "Magic": 94,
     "Prayer": 81,
-    "Slayer": 79,
+    "Slayer": 80,
     "Agility": 75,
     "Herblore": 81,
-    "Overall": 1935
+    "Overall": 1936
    },
    "top_kc": [
     {
@@ -504,16 +504,16 @@
      "gain": 6
     },
     {
+     "name": "Grotesque Guardians",
+     "gain": 3
+    },
+    {
      "name": "The Hueycoatl",
      "gain": 3
     },
     {
      "name": "Tombs of Amascut",
      "gain": 3
-    },
-    {
-     "name": "Barrows Chests",
-     "gain": 2
     }
    ],
    "kc_all": [
@@ -552,6 +552,10 @@
     {
      "name": "Wintertodt",
      "gain": 6
+    },
+    {
+     "name": "Grotesque Guardians",
+     "gain": 3
     },
     {
      "name": "The Hueycoatl",
@@ -602,12 +606,12 @@
     "Slayer": 74,
     "Agility": 68,
     "Herblore": 84,
-    "Overall": 1865
+    "Overall": 1866
    },
    "top_kc": [
     {
      "name": "Wintertodt",
-     "kc": 325
+     "kc": 337
     },
     {
      "name": "Brutus",
@@ -618,12 +622,12 @@
      "kc": 235
     },
     {
-     "name": "Vorkath",
-     "kc": 69
+     "name": "The Hueycoatl",
+     "kc": 111
     },
     {
-     "name": "The Hueycoatl",
-     "kc": 59
+     "name": "Vorkath",
+     "kc": 69
     },
     {
      "name": "Hespori",
@@ -651,7 +655,7 @@
    "kc_gains": [
     {
      "name": "Wintertodt",
-     "gain": 317
+     "gain": 329
     },
     {
      "name": "Brutus",
@@ -662,12 +666,12 @@
      "gain": 169
     },
     {
-     "name": "Vorkath",
-     "gain": 69
+     "name": "The Hueycoatl",
+     "gain": 111
     },
     {
-     "name": "The Hueycoatl",
-     "gain": 59
+     "name": "Vorkath",
+     "gain": 69
     },
     {
      "name": "Hespori",
@@ -697,7 +701,7 @@
    "kc_all": [
     {
      "name": "Wintertodt",
-     "gain": 317
+     "gain": 329
     },
     {
      "name": "Brutus",
@@ -708,12 +712,12 @@
      "gain": 169
     },
     {
-     "name": "Vorkath",
-     "gain": 69
+     "name": "The Hueycoatl",
+     "gain": 111
     },
     {
-     "name": "The Hueycoatl",
-     "gain": 59
+     "name": "Vorkath",
+     "gain": 69
     },
     {
      "name": "Hespori",
@@ -896,7 +900,7 @@
     },
     {
      "name": "Phosani's Nightmare",
-     "gain": 16
+     "gain": 24
     },
     {
      "name": "Skotizo",
@@ -946,7 +950,7 @@
     },
     {
      "name": "Phosani's Nightmare",
-     "gain": 16
+     "gain": 24
     },
     {
      "name": "Skotizo",
@@ -1317,7 +1321,7 @@
      {
       "player": "DemonWolfy",
       "state": "cant",
-      "why": "Slayer 87 (has 79)"
+      "why": "Slayer 87 (has 80)"
      },
      {
       "player": "Trobro12",
@@ -2659,15 +2663,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 450,
+    "kills": 462,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 399
+      "kills": 402
      },
      {
       "player": "Primal Sin",
-      "kills": 51
+      "kills": 60
      }
     ],
     "on_it_kills": [
@@ -2837,11 +2841,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 108,
+    "kills": 160,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 59
+      "kills": 111
      },
      {
       "player": "Lasrgatr",
@@ -3017,11 +3021,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 486,
+    "kills": 550,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 376
+      "kills": 440
      },
      {
       "player": "SSora",
@@ -3231,15 +3235,20 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 349,
+    "kills": 361,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 349
+      "kills": 358
+     },
+     {
+      "player": "DemonWolfy",
+      "kills": 3
      }
     ],
     "on_it_kills": [
-     "Primal Sin"
+     "Primal Sin",
+     "DemonWolfy"
     ],
     "state": "on",
     "on_it": [],
@@ -4017,7 +4026,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 994,
+    "kills": 1006,
     "kills_by": [
      {
       "player": "SSora",
@@ -4028,16 +4037,16 @@
       "kills": 301
      },
      {
+      "player": "Primal Sin",
+      "kills": 143
+     },
+     {
       "player": "Lasrgatr",
       "kills": 141
      },
      {
-      "player": "Primal Sin",
-      "kills": 134
-     },
-     {
       "player": "DemonWolfy",
-      "kills": 14
+      "kills": 17
      }
     ],
     "on_it_kills": [],
@@ -4230,11 +4239,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 16,
+    "kills": 24,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 16
+      "kills": 24
      }
     ],
     "on_it_kills": [
@@ -4397,11 +4406,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 323,
+   "kills": 335,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 317
+     "kills": 329
     },
     {
      "player": "DemonWolfy",
@@ -4472,6 +4481,28 @@
    ]
   },
   {
+   "boss": "The Hueycoatl",
+   "kills": 160,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 111
+    },
+    {
+     "player": "Lasrgatr",
+     "kills": 38
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 8
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 3
+    }
+   ]
+  },
+  {
    "boss": "Araxxor",
    "kills": 157,
    "by": [
@@ -4516,28 +4547,6 @@
     {
      "player": "Primal Sin",
      "kills": 14
-    }
-   ]
-  },
-  {
-   "boss": "The Hueycoatl",
-   "kills": 108,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 59
-    },
-    {
-     "player": "Lasrgatr",
-     "kills": 38
-    },
-    {
-     "player": "Primal Sin",
-     "kills": 8
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 3
     }
    ]
   },
@@ -4642,6 +4651,20 @@
    ]
   },
   {
+   "boss": "Grotesque Guardians",
+   "kills": 48,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 45
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 3
+    }
+   ]
+  },
+  {
    "boss": "Vardorvis",
    "kills": 44,
    "by": [
@@ -4652,16 +4675,6 @@
     {
      "player": "SSora",
      "kills": 5
-    }
-   ]
-  },
-  {
-   "boss": "Grotesque Guardians",
-   "kills": 36,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 36
     }
    ]
   },
@@ -4715,11 +4728,11 @@
   },
   {
    "boss": "Phosani's Nightmare",
-   "kills": 16,
+   "kills": 24,
    "by": [
     {
      "player": "SSora",
-     "kills": 16
+     "kills": 24
     }
    ]
   },
@@ -4902,7 +4915,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7736,
+   "kills": 7744,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -4921,7 +4934,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1855,
+   "kills": 1864,
    "top": [
     {
      "name": "Crazy Archaeologist",
@@ -4940,7 +4953,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1221,
+   "kills": 1224,
    "top": [
     {
      "name": "Brutus",
@@ -4959,11 +4972,11 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 851,
+   "kills": 915,
    "top": [
     {
      "name": "Wintertodt",
-     "gain": 317
+     "gain": 329
     },
     {
      "name": "Brutus",
