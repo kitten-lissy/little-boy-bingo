@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16 08:01 UTC",
+ "checked": "2026-12-16 18:54 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -405,11 +405,11 @@
     "Temple",
     "Hiscores"
    ],
-   "combat": 114,
+   "combat": 115,
    "skills": {
     "Attack": 89,
     "Strength": 92,
-    "Defence": 88,
+    "Defence": 89,
     "Hitpoints": 96,
     "Ranged": 93,
     "Magic": 94,
@@ -417,7 +417,7 @@
     "Slayer": 80,
     "Agility": 75,
     "Herblore": 81,
-    "Overall": 1936
+    "Overall": 1937
    },
    "top_kc": [
     {
