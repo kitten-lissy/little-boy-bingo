@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17 00:55 UTC",
+ "checked": "2026-12-17 07:14 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -322,7 +322,7 @@
     },
     {
      "name": "Grotesque Guardians",
-     "gain": 45
+     "gain": 73
     },
     {
      "name": "Yama",
@@ -372,7 +372,7 @@
     },
     {
      "name": "Grotesque Guardians",
-     "gain": 45
+     "gain": 73
     },
     {
      "name": "Yama",
@@ -610,12 +610,12 @@
     "Slayer": 74,
     "Agility": 68,
     "Herblore": 84,
-    "Overall": 1867
+    "Overall": 1868
    },
    "top_kc": [
     {
      "name": "Wintertodt",
-     "kc": 344
+     "kc": 362
     },
     {
      "name": "Brutus",
@@ -635,7 +635,7 @@
     },
     {
      "name": "Hespori",
-     "kc": 54
+     "kc": 55
     },
     {
      "name": "Nightmare",
@@ -659,7 +659,7 @@
    "kc_gains": [
     {
      "name": "Wintertodt",
-     "gain": 336
+     "gain": 354
     },
     {
      "name": "Brutus",
@@ -679,7 +679,7 @@
     },
     {
      "name": "Hespori",
-     "gain": 9
+     "gain": 10
     },
     {
      "name": "Dagannoth Rex",
@@ -688,6 +688,10 @@
     {
      "name": "Lunar Chests",
      "gain": 3
+    },
+    {
+     "name": "Chambers of Xeric",
+     "gain": 1
     },
     {
      "name": "Dagannoth Prime",
@@ -705,7 +709,7 @@
    "kc_all": [
     {
      "name": "Wintertodt",
-     "gain": 336
+     "gain": 354
     },
     {
      "name": "Brutus",
@@ -725,7 +729,7 @@
     },
     {
      "name": "Hespori",
-     "gain": 9
+     "gain": 10
     },
     {
      "name": "Dagannoth Rex",
@@ -734,6 +738,10 @@
     {
      "name": "Lunar Chests",
      "gain": 3
+    },
+    {
+     "name": "Chambers of Xeric",
+     "gain": 1
     },
     {
      "name": "Dagannoth Prime",
@@ -1073,7 +1081,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 59
+     "gain": 62
     },
     {
      "name": "Vardorvis",
@@ -1099,7 +1107,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 59
+     "gain": 62
     },
     {
      "name": "Vardorvis",
@@ -2667,7 +2675,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 462,
+    "kills": 490,
     "kills_by": [
      {
       "player": "DemonWolfy",
@@ -2675,7 +2683,7 @@
      },
      {
       "player": "Primal Sin",
-      "kills": 60
+      "kills": 88
      }
     ],
     "on_it_kills": [
@@ -2768,7 +2776,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 43,
+    "kills": 44,
     "kills_by": [
      {
       "player": "SSora",
@@ -2781,9 +2789,15 @@
      {
       "player": "DemonWolfy",
       "kills": 5
+     },
+     {
+      "player": "Trobro12",
+      "kills": 1
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "Trobro12"
+    ],
     "state": "done",
     "on_it": [
      "DemonWolfy"
@@ -3025,11 +3039,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 557,
+    "kills": 575,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 447
+      "kills": 465
      },
      {
       "player": "SSora",
@@ -3239,11 +3253,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 361,
+    "kills": 389,
     "kills_by": [
      {
       "player": "Primal Sin",
-      "kills": 358
+      "kills": 386
      },
      {
       "player": "DemonWolfy",
@@ -3300,7 +3314,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 43,
+    "kills": 44,
     "kills_by": [
      {
       "player": "SSora",
@@ -3313,9 +3327,15 @@
      {
       "player": "DemonWolfy",
       "kills": 5
+     },
+     {
+      "player": "Trobro12",
+      "kills": 1
      }
     ],
-    "on_it_kills": [],
+    "on_it_kills": [
+     "Trobro12"
+    ],
     "state": "on",
     "on_it": [
      "DemonWolfy"
@@ -3774,11 +3794,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 28,
+    "kills": 29,
     "kills_by": [
      {
       "player": "SSora",
       "kills": 27
+     },
+     {
+      "player": "Trobro12",
+      "kills": 1
      },
      {
       "player": "Caffeine Guy",
@@ -3825,7 +3849,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 43,
+    "kills": 44,
     "kills_by": [
      {
       "player": "SSora",
@@ -3838,6 +3862,10 @@
      {
       "player": "DemonWolfy",
       "kills": 5
+     },
+     {
+      "player": "Trobro12",
+      "kills": 1
      }
     ],
     "on_it_kills": [],
@@ -3970,11 +3998,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 61,
+    "kills": 64,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 59
+      "kills": 62
      },
      {
       "player": "Caffeine Guy",
@@ -4034,7 +4062,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 1006,
+    "kills": 1034,
     "kills_by": [
      {
       "player": "SSora",
@@ -4046,7 +4074,7 @@
      },
      {
       "player": "Primal Sin",
-      "kills": 143
+      "kills": 171
      },
      {
       "player": "Lasrgatr",
@@ -4418,11 +4446,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 342,
+   "kills": 360,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 336
+     "kills": 354
     },
     {
      "player": "DemonWolfy",
@@ -4643,12 +4671,26 @@
    ]
   },
   {
+   "boss": "Grotesque Guardians",
+   "kills": 76,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 73
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 3
+    }
+   ]
+  },
+  {
    "boss": "The Corrupted Gauntlet",
-   "kills": 59,
+   "kills": 62,
    "by": [
     {
      "player": "Lasrgatr",
-     "kills": 59
+     "kills": 62
     }
    ]
   },
@@ -4659,20 +4701,6 @@
     {
      "player": "SSora",
      "kills": 52
-    }
-   ]
-  },
-  {
-   "boss": "Grotesque Guardians",
-   "kills": 48,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 45
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 3
     }
    ]
   },
@@ -4772,11 +4800,11 @@
   },
   {
    "boss": "Hespori",
-   "kills": 9,
+   "kills": 10,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 9
+     "kills": 10
     }
    ]
   },
@@ -4849,6 +4877,24 @@
    ]
   },
   {
+   "boss": "Chambers of Xeric",
+   "kills": 3,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 1
+    },
+    {
+     "player": "SSora",
+     "kills": 1
+    },
+    {
+     "player": "Caffeine Guy",
+     "kills": 1
+    }
+   ]
+  },
+  {
    "boss": "Scorpia",
    "kills": 2,
    "by": [
@@ -4870,20 +4916,6 @@
   },
   {
    "boss": "Alchemical Hydra",
-   "kills": 2,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 1
-    },
-    {
-     "player": "Caffeine Guy",
-     "kills": 1
-    }
-   ]
-  },
-  {
-   "boss": "Chambers of Xeric",
    "kills": 2,
    "by": [
     {
@@ -4950,7 +4982,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1864,
+   "kills": 1892,
    "top": [
     {
      "name": "Crazy Archaeologist",
@@ -4988,11 +5020,11 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 922,
+   "kills": 942,
    "top": [
     {
      "name": "Wintertodt",
-     "gain": 336
+     "gain": 354
     },
     {
      "name": "Brutus",
@@ -5045,7 +5077,7 @@
   {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 298,
+   "kills": 301,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
@@ -5053,7 +5085,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 59
+     "gain": 62
     },
     {
      "name": "Vardorvis",

@@ -2,14 +2,14 @@
  "Barrows Chests": 9,
  "Brutus": 307,
  "Bryophyta": 43,
- "Chambers of Xeric": 22,
+ "Chambers of Xeric": 23,
  "Clue Scrolls (all)": 287,
  "Clue Scrolls (beginner)": 287,
  "Collections Logged": 151,
  "Dagannoth Prime": 13,
  "Dagannoth Rex": 38,
  "Dagannoth Supreme": 2,
- "Hespori": 54,
+ "Hespori": 55,
  "King Black Dragon": 2,
  "Lunar Chests": 6,
  "Nightmare": 48,
@@ -22,7 +22,7 @@
  "Venenatis": 3,
  "Vet'ion": 16,
  "Vorkath": 69,
- "Wintertodt": 344,
+ "Wintertodt": 362,
  "Zulrah": 1,
  "_skills": {
   "Agility": 68,
@@ -40,7 +40,7 @@
   "Hunter": 73,
   "Magic": 81,
   "Mining": 73,
-  "Overall": 1867,
+  "Overall": 1868,
   "Prayer": 69,
   "Ranged": 84,
   "Runecraft": 73,
@@ -49,6 +49,6 @@
   "Smithing": 76,
   "Strength": 84,
   "Thieving": 75,
-  "Woodcutting": 74
+  "Woodcutting": 75
  }
 }
