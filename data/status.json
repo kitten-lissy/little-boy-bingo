@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17 23:36 UTC",
+ "checked": "2026-12-18 05:15 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -615,7 +615,7 @@
    "top_kc": [
     {
      "name": "Wintertodt",
-     "kc": 362
+     "kc": 366
     },
     {
      "name": "Brutus",
@@ -659,7 +659,7 @@
    "kc_gains": [
     {
      "name": "Wintertodt",
-     "gain": 354
+     "gain": 358
     },
     {
      "name": "Brutus",
@@ -691,7 +691,7 @@
     },
     {
      "name": "Chambers of Xeric",
-     "gain": 1
+     "gain": 2
     },
     {
      "name": "Dagannoth Prime",
@@ -702,14 +702,14 @@
      "gain": 1
     },
     {
-     "name": "TzTok-Jad",
+     "name": "Tombs of Amascut",
      "gain": 1
     }
    ],
    "kc_all": [
     {
      "name": "Wintertodt",
-     "gain": 354
+     "gain": 358
     },
     {
      "name": "Brutus",
@@ -741,7 +741,7 @@
     },
     {
      "name": "Chambers of Xeric",
-     "gain": 1
+     "gain": 2
     },
     {
      "name": "Dagannoth Prime",
@@ -749,6 +749,10 @@
     },
     {
      "name": "Dagannoth Supreme",
+     "gain": 1
+    },
+    {
+     "name": "Tombs of Amascut",
      "gain": 1
     },
     {
@@ -900,7 +904,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 52
+     "gain": 59
     },
     {
      "name": "Nex",
@@ -950,7 +954,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 52
+     "gain": 59
     },
     {
      "name": "Nex",
@@ -1081,7 +1085,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 62
+     "gain": 69
     },
     {
      "name": "Vardorvis",
@@ -1107,7 +1111,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 62
+     "gain": 69
     },
     {
      "name": "Vardorvis",
@@ -1212,7 +1216,7 @@
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
-     "gain": 7
+     "gain": 8
     },
     {
      "name": "The Gauntlet",
@@ -1242,7 +1246,7 @@
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
-     "gain": 7
+     "gain": 8
     },
     {
      "name": "The Gauntlet",
@@ -2776,7 +2780,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 44,
+    "kills": 47,
     "kills_by": [
      {
       "player": "SSora",
@@ -2784,7 +2788,7 @@
      },
      {
       "player": "Caffeine Guy",
-      "kills": 8
+      "kills": 9
      },
      {
       "player": "DemonWolfy",
@@ -2792,7 +2796,7 @@
      },
      {
       "player": "Trobro12",
-      "kills": 1
+      "kills": 3
      }
     ],
     "on_it_kills": [
@@ -3039,15 +3043,15 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 575,
+    "kills": 586,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 465
+      "kills": 469
      },
      {
       "player": "SSora",
-      "kills": 52
+      "kills": 59
      },
      {
       "player": "Lasrgatr",
@@ -3314,7 +3318,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 44,
+    "kills": 47,
     "kills_by": [
      {
       "player": "SSora",
@@ -3322,7 +3326,7 @@
      },
      {
       "player": "Caffeine Guy",
-      "kills": 8
+      "kills": 9
      },
      {
       "player": "DemonWolfy",
@@ -3330,7 +3334,7 @@
      },
      {
       "player": "Trobro12",
-      "kills": 1
+      "kills": 3
      }
     ],
     "on_it_kills": [
@@ -3674,19 +3678,23 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 93,
+    "kills": 102,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 81
+      "kills": 88
      },
      {
       "player": "Caffeine Guy",
-      "kills": 7
+      "kills": 8
      },
      {
       "player": "DemonWolfy",
       "kills": 5
+     },
+     {
+      "player": "Trobro12",
+      "kills": 1
      }
     ],
     "on_it_kills": [
@@ -3794,7 +3802,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 29,
+    "kills": 30,
     "kills_by": [
      {
       "player": "SSora",
@@ -3802,7 +3810,7 @@
      },
      {
       "player": "Trobro12",
-      "kills": 1
+      "kills": 2
      },
      {
       "player": "Caffeine Guy",
@@ -3849,7 +3857,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 44,
+    "kills": 47,
     "kills_by": [
      {
       "player": "SSora",
@@ -3857,7 +3865,7 @@
      },
      {
       "player": "Caffeine Guy",
-      "kills": 8
+      "kills": 9
      },
      {
       "player": "DemonWolfy",
@@ -3865,7 +3873,7 @@
      },
      {
       "player": "Trobro12",
-      "kills": 1
+      "kills": 3
      }
     ],
     "on_it_kills": [],
@@ -3998,11 +4006,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 64,
+    "kills": 71,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 62
+      "kills": 69
      },
      {
       "player": "Caffeine Guy",
@@ -4446,11 +4454,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 360,
+   "kills": 364,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 354
+     "kills": 358
     },
     {
      "player": "DemonWolfy",
@@ -4686,21 +4694,21 @@
   },
   {
    "boss": "The Corrupted Gauntlet",
-   "kills": 62,
+   "kills": 69,
    "by": [
     {
      "player": "Lasrgatr",
-     "kills": 62
+     "kills": 69
     }
    ]
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 52,
+   "kills": 59,
    "by": [
     {
      "player": "SSora",
-     "kills": 52
+     "kills": 59
     }
    ]
   },
@@ -4782,11 +4790,11 @@
   },
   {
    "boss": "Tombs of Amascut: Expert Mode",
-   "kills": 12,
+   "kills": 13,
    "by": [
     {
      "player": "Caffeine Guy",
-     "kills": 7
+     "kills": 8
     },
     {
      "player": "SSora",
@@ -4815,6 +4823,38 @@
     {
      "player": "SSora",
      "kills": 6
+    }
+   ]
+  },
+  {
+   "boss": "Tombs of Amascut",
+   "kills": 4,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 3
+    },
+    {
+     "player": "Trobro12",
+     "kills": 1
+    }
+   ]
+  },
+  {
+   "boss": "Chambers of Xeric",
+   "kills": 4,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 2
+    },
+    {
+     "player": "SSora",
+     "kills": 1
+    },
+    {
+     "player": "Caffeine Guy",
+     "kills": 1
     }
    ]
   },
@@ -4862,34 +4902,6 @@
     },
     {
      "player": "Trobro12",
-     "kills": 1
-    }
-   ]
-  },
-  {
-   "boss": "Tombs of Amascut",
-   "kills": 3,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 3
-    }
-   ]
-  },
-  {
-   "boss": "Chambers of Xeric",
-   "kills": 3,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 1
-    },
-    {
-     "player": "SSora",
-     "kills": 1
-    },
-    {
-     "player": "Caffeine Guy",
      "kills": 1
     }
    ]
@@ -4963,7 +4975,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7747,
+   "kills": 7754,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -5020,11 +5032,11 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 942,
+   "kills": 948,
    "top": [
     {
      "name": "Wintertodt",
-     "gain": 354
+     "gain": 358
     },
     {
      "name": "Brutus",
@@ -5039,7 +5051,7 @@
   {
    "player": "Caffeine Guy",
    "board": "Big",
-   "kills": 378,
+   "kills": 379,
    "top": [
     {
      "name": "Araxxor",
@@ -5077,7 +5089,7 @@
   {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 301,
+   "kills": 308,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
@@ -5085,7 +5097,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 62
+     "gain": 69
     },
     {
      "name": "Vardorvis",
