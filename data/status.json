@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18 17:41 UTC",
+ "checked": "2026-12-18 21:55 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -508,15 +508,15 @@
      "gain": 6
     },
     {
+     "name": "Yama",
+     "gain": 5
+    },
+    {
      "name": "Grotesque Guardians",
      "gain": 3
     },
     {
      "name": "The Hueycoatl",
-     "gain": 3
-    },
-    {
-     "name": "Tombs of Amascut",
      "gain": 3
     }
    ],
@@ -558,6 +558,10 @@
      "gain": 6
     },
     {
+     "name": "Yama",
+     "gain": 5
+    },
+    {
      "name": "Grotesque Guardians",
      "gain": 3
     },
@@ -579,10 +583,6 @@
     },
     {
      "name": "Tombs of Amascut: Expert Mode",
-     "gain": 2
-    },
-    {
-     "name": "Yama",
      "gain": 2
     },
     {
@@ -639,7 +639,7 @@
     },
     {
      "name": "Hespori",
-     "kc": 55
+     "kc": 56
     },
     {
      "name": "Nightmare",
@@ -683,7 +683,7 @@
     },
     {
      "name": "Hespori",
-     "gain": 10
+     "gain": 11
     },
     {
      "name": "Dagannoth Rex",
@@ -733,7 +733,7 @@
     },
     {
      "name": "Hespori",
-     "gain": 10
+     "gain": 11
     },
     {
      "name": "Dagannoth Rex",
@@ -908,7 +908,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 59
+     "gain": 63
     },
     {
      "name": "Nex",
@@ -958,7 +958,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 59
+     "gain": 63
     },
     {
      "name": "Nex",
@@ -3052,7 +3052,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 586,
+    "kills": 590,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3060,7 +3060,7 @@
      },
      {
       "player": "SSora",
-      "kills": 59
+      "kills": 63
      },
      {
       "player": "Lasrgatr",
@@ -3626,7 +3626,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 32,
+    "kills": 35,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3634,7 +3634,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 2
+      "kills": 5
      }
     ],
     "on_it_kills": [],
@@ -3687,11 +3687,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 102,
+    "kills": 106,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 88
+      "kills": 92
      },
      {
       "player": "Caffeine Guy",
@@ -4120,7 +4120,7 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 32,
+    "kills": 35,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -4128,7 +4128,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 2
+      "kills": 5
      }
     ],
     "on_it_kills": [],
@@ -4717,11 +4717,11 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 59,
+   "kills": 63,
    "by": [
     {
      "player": "SSora",
-     "kills": 59
+     "kills": 63
     }
    ]
   },
@@ -4740,6 +4740,20 @@
    ]
   },
   {
+   "boss": "Yama",
+   "kills": 35,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 30
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 5
+    }
+   ]
+  },
+  {
    "boss": "Skotizo",
    "kills": 33,
    "by": [
@@ -4750,20 +4764,6 @@
     {
      "player": "SSora",
      "kills": 16
-    }
-   ]
-  },
-  {
-   "boss": "Yama",
-   "kills": 32,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 30
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 2
     }
    ]
   },
@@ -4821,11 +4821,11 @@
   },
   {
    "boss": "Hespori",
-   "kills": 10,
+   "kills": 11,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 10
+     "kills": 11
     }
    ]
   },
@@ -4988,7 +4988,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7754,
+   "kills": 7758,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -5026,7 +5026,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1226,
+   "kills": 1229,
    "top": [
     {
      "name": "Brutus",
@@ -5045,7 +5045,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 948,
+   "kills": 949,
    "top": [
     {
      "name": "Wintertodt",
