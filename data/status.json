@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18 21:55 UTC",
+ "checked": "2026-12-19 01:15 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -504,16 +504,16 @@
      "gain": 14
     },
     {
+     "name": "Grotesque Guardians",
+     "gain": 6
+    },
+    {
      "name": "Wintertodt",
      "gain": 6
     },
     {
      "name": "Yama",
      "gain": 5
-    },
-    {
-     "name": "Grotesque Guardians",
-     "gain": 3
     },
     {
      "name": "The Hueycoatl",
@@ -554,16 +554,16 @@
      "gain": 14
     },
     {
+     "name": "Grotesque Guardians",
+     "gain": 6
+    },
+    {
      "name": "Wintertodt",
      "gain": 6
     },
     {
      "name": "Yama",
      "gain": 5
-    },
-    {
-     "name": "Grotesque Guardians",
-     "gain": 3
     },
     {
      "name": "The Hueycoatl",
@@ -694,6 +694,10 @@
      "gain": 3
     },
     {
+     "name": "Barrows Chests",
+     "gain": 2
+    },
+    {
      "name": "Chambers of Xeric",
      "gain": 2
     },
@@ -703,10 +707,6 @@
     },
     {
      "name": "Dagannoth Supreme",
-     "gain": 1
-    },
-    {
-     "name": "Tombs of Amascut",
      "gain": 1
     }
    ],
@@ -742,6 +742,10 @@
     {
      "name": "Lunar Chests",
      "gain": 3
+    },
+    {
+     "name": "Barrows Chests",
+     "gain": 2
     },
     {
      "name": "Chambers of Xeric",
@@ -2683,11 +2687,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 490,
+    "kills": 493,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 402
+      "kills": 405
      },
      {
       "player": "Primal Sin",
@@ -2989,7 +2993,7 @@
     "starred": false,
     "manual": false,
     "progress": "Karil's: leathertop, leatherskirt and crossbow in (Kitten Lissy); just need the coif. Also Dharok's helm",
-    "kills": 98,
+    "kills": 100,
     "kills_by": [
      {
       "player": "Kitten Lissy",
@@ -3002,11 +3006,16 @@
      {
       "player": "DemonWolfy",
       "kills": 2
+     },
+     {
+      "player": "Trobro12",
+      "kills": 2
      }
     ],
     "on_it_kills": [
      "Primal Sin",
-     "DemonWolfy"
+     "DemonWolfy",
+     "Trobro12"
     ],
     "state": "on",
     "on_it": [
@@ -3266,7 +3275,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 389,
+    "kills": 392,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3274,7 +3283,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 3
+      "kills": 6
      }
     ],
     "on_it_kills": [
@@ -4079,7 +4088,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 1034,
+    "kills": 1037,
     "kills_by": [
      {
       "player": "SSora",
@@ -4099,7 +4108,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 17
+      "kills": 20
      }
     ],
     "on_it_kills": [],
@@ -4609,7 +4618,7 @@
   },
   {
    "boss": "Barrows Chests",
-   "kills": 98,
+   "kills": 100,
    "by": [
     {
      "player": "Kitten Lissy",
@@ -4621,6 +4630,10 @@
     },
     {
      "player": "DemonWolfy",
+     "kills": 2
+    },
+    {
+     "player": "Trobro12",
      "kills": 2
     }
    ]
@@ -4693,7 +4706,7 @@
   },
   {
    "boss": "Grotesque Guardians",
-   "kills": 76,
+   "kills": 79,
    "by": [
     {
      "player": "Primal Sin",
@@ -4701,7 +4714,7 @@
     },
     {
      "player": "DemonWolfy",
-     "kills": 3
+     "kills": 6
     }
    ]
   },
@@ -5026,7 +5039,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1229,
+   "kills": 1232,
    "top": [
     {
      "name": "Brutus",
@@ -5045,7 +5058,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 949,
+   "kills": 951,
    "top": [
     {
      "name": "Wintertodt",
