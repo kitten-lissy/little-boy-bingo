@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19 20:14 UTC",
+ "checked": "2026-12-19 23:01 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -500,12 +500,12 @@
      "gain": 19
     },
     {
-     "name": "Sarachnis",
+     "name": "Grotesque Guardians",
      "gain": 14
     },
     {
-     "name": "Grotesque Guardians",
-     "gain": 11
+     "name": "Sarachnis",
+     "gain": 14
     },
     {
      "name": "Wintertodt",
@@ -550,12 +550,12 @@
      "gain": 19
     },
     {
-     "name": "Sarachnis",
+     "name": "Grotesque Guardians",
      "gain": 14
     },
     {
-     "name": "Grotesque Guardians",
-     "gain": 11
+     "name": "Sarachnis",
+     "gain": 14
     },
     {
      "name": "Wintertodt",
@@ -614,12 +614,12 @@
     "Slayer": 74,
     "Agility": 68,
     "Herblore": 85,
-    "Overall": 1870
+    "Overall": 1871
    },
    "top_kc": [
     {
      "name": "Wintertodt",
-     "kc": 379
+     "kc": 380
     },
     {
      "name": "Brutus",
@@ -663,7 +663,7 @@
    "kc_gains": [
     {
      "name": "Wintertodt",
-     "gain": 371
+     "gain": 372
     },
     {
      "name": "Brutus",
@@ -713,7 +713,7 @@
    "kc_all": [
     {
      "name": "Wintertodt",
-     "gain": 371
+     "gain": 372
     },
     {
      "name": "Brutus",
@@ -2687,11 +2687,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 498,
+    "kills": 501,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 410
+      "kills": 413
      },
      {
       "player": "Primal Sin",
@@ -3061,11 +3061,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 603,
+    "kills": 604,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 482
+      "kills": 483
      },
      {
       "player": "SSora",
@@ -3275,7 +3275,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 397,
+    "kills": 400,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3283,7 +3283,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 11
+      "kills": 14
      }
     ],
     "on_it_kills": [
@@ -4088,7 +4088,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 1042,
+    "kills": 1045,
     "kills_by": [
      {
       "player": "SSora",
@@ -4108,7 +4108,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 25
+      "kills": 28
      }
     ],
     "on_it_kills": [],
@@ -4472,11 +4472,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 377,
+   "kills": 378,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 371
+     "kills": 372
     },
     {
      "player": "DemonWolfy",
@@ -4663,6 +4663,20 @@
    ]
   },
   {
+   "boss": "Grotesque Guardians",
+   "kills": 87,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 73
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 14
+    }
+   ]
+  },
+  {
    "boss": "Dagannoth Supreme",
    "kills": 86,
    "by": [
@@ -4687,20 +4701,6 @@
     {
      "player": "Trobro12",
      "kills": 3
-    }
-   ]
-  },
-  {
-   "boss": "Grotesque Guardians",
-   "kills": 84,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 73
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 11
     }
    ]
   },
@@ -5039,7 +5039,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1237,
+   "kills": 1240,
    "top": [
     {
      "name": "Brutus",
@@ -5058,11 +5058,11 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 967,
+   "kills": 968,
    "top": [
     {
      "name": "Wintertodt",
-     "gain": 371
+     "gain": 372
     },
     {
      "name": "Brutus",
