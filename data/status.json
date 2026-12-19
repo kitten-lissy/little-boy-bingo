@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19 06:14 UTC",
+ "checked": "2026-12-19 12:06 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -920,7 +920,7 @@
     },
     {
      "name": "Phosani's Nightmare",
-     "gain": 26
+     "gain": 27
     },
     {
      "name": "Theatre of Blood",
@@ -970,7 +970,7 @@
     },
     {
      "name": "Phosani's Nightmare",
-     "gain": 26
+     "gain": 27
     },
     {
      "name": "Theatre of Blood",
@@ -4305,11 +4305,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 26,
+    "kills": 27,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 26
+      "kills": 27
      }
     ],
     "on_it_kills": [
@@ -4796,11 +4796,11 @@
   },
   {
    "boss": "Phosani's Nightmare",
-   "kills": 26,
+   "kills": 27,
    "by": [
     {
      "player": "SSora",
-     "kills": 26
+     "kills": 27
     }
    ]
   },
@@ -5001,7 +5001,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7758,
+   "kills": 7759,
    "top": [
     {
      "name": "Colosseum Glory",
