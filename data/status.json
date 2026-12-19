@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19 01:15 UTC",
+ "checked": "2026-12-19 06:14 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -325,8 +325,8 @@
      "gain": 73
     },
     {
-     "name": "Yama",
-     "gain": 30
+     "name": "Barrows Chests",
+     "gain": 36
     }
    ],
    "kc_all": [
@@ -375,12 +375,12 @@
      "gain": 73
     },
     {
-     "name": "Yama",
-     "gain": 30
+     "name": "Barrows Chests",
+     "gain": 36
     },
     {
-     "name": "Barrows Chests",
-     "gain": 16
+     "name": "Yama",
+     "gain": 30
     },
     {
      "name": "Mad Angel",
@@ -619,7 +619,7 @@
    "top_kc": [
     {
      "name": "Wintertodt",
-     "kc": 366
+     "kc": 372
     },
     {
      "name": "Brutus",
@@ -663,7 +663,7 @@
    "kc_gains": [
     {
      "name": "Wintertodt",
-     "gain": 358
+     "gain": 364
     },
     {
      "name": "Brutus",
@@ -686,16 +686,16 @@
      "gain": 11
     },
     {
+     "name": "Barrows Chests",
+     "gain": 5
+    },
+    {
      "name": "Dagannoth Rex",
      "gain": 3
     },
     {
      "name": "Lunar Chests",
      "gain": 3
-    },
-    {
-     "name": "Barrows Chests",
-     "gain": 2
     },
     {
      "name": "Chambers of Xeric",
@@ -713,7 +713,7 @@
    "kc_all": [
     {
      "name": "Wintertodt",
-     "gain": 358
+     "gain": 364
     },
     {
      "name": "Brutus",
@@ -736,16 +736,16 @@
      "gain": 11
     },
     {
+     "name": "Barrows Chests",
+     "gain": 5
+    },
+    {
      "name": "Dagannoth Rex",
      "gain": 3
     },
     {
      "name": "Lunar Chests",
      "gain": 3
-    },
-    {
-     "name": "Barrows Chests",
-     "gain": 2
     },
     {
      "name": "Chambers of Xeric",
@@ -1093,7 +1093,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 69
+     "gain": 70
     },
     {
      "name": "Vardorvis",
@@ -1119,7 +1119,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 69
+     "gain": 70
     },
     {
      "name": "Vardorvis",
@@ -2993,7 +2993,7 @@
     "starred": false,
     "manual": false,
     "progress": "Karil's: leathertop, leatherskirt and crossbow in (Kitten Lissy); just need the coif. Also Dharok's helm",
-    "kills": 100,
+    "kills": 123,
     "kills_by": [
      {
       "player": "Kitten Lissy",
@@ -3001,21 +3001,21 @@
      },
      {
       "player": "Primal Sin",
-      "kills": 16
-     },
-     {
-      "player": "DemonWolfy",
-      "kills": 2
+      "kills": 36
      },
      {
       "player": "Trobro12",
+      "kills": 5
+     },
+     {
+      "player": "DemonWolfy",
       "kills": 2
      }
     ],
     "on_it_kills": [
      "Primal Sin",
-     "DemonWolfy",
-     "Trobro12"
+     "Trobro12",
+     "DemonWolfy"
     ],
     "state": "on",
     "on_it": [
@@ -3061,11 +3061,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 590,
+    "kills": 596,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 469
+      "kills": 475
      },
      {
       "player": "SSora",
@@ -4024,11 +4024,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 71,
+    "kills": 72,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 69
+      "kills": 70
      },
      {
       "player": "Caffeine Guy",
@@ -4472,11 +4472,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 364,
+   "kills": 370,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 358
+     "kills": 364
     },
     {
      "player": "DemonWolfy",
@@ -4599,6 +4599,28 @@
    ]
   },
   {
+   "boss": "Barrows Chests",
+   "kills": 123,
+   "by": [
+    {
+     "player": "Kitten Lissy",
+     "kills": 80
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 36
+    },
+    {
+     "player": "Trobro12",
+     "kills": 5
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 2
+    }
+   ]
+  },
+  {
    "boss": "Vorkath",
    "kills": 116,
    "by": [
@@ -4613,28 +4635,6 @@
     {
      "player": "Primal Sin",
      "kills": 14
-    }
-   ]
-  },
-  {
-   "boss": "Barrows Chests",
-   "kills": 100,
-   "by": [
-    {
-     "player": "Kitten Lissy",
-     "kills": 80
-    },
-    {
-     "player": "Primal Sin",
-     "kills": 16
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 2
-    },
-    {
-     "player": "Trobro12",
-     "kills": 2
     }
    ]
   },
@@ -4720,11 +4720,11 @@
   },
   {
    "boss": "The Corrupted Gauntlet",
-   "kills": 69,
+   "kills": 70,
    "by": [
     {
      "player": "Lasrgatr",
-     "kills": 69
+     "kills": 70
     }
    ]
   },
@@ -5020,7 +5020,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1908,
+   "kills": 1928,
    "top": [
     {
      "name": "Crazy Archaeologist",
@@ -5058,11 +5058,11 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 951,
+   "kills": 960,
    "top": [
     {
      "name": "Wintertodt",
-     "gain": 358
+     "gain": 364
     },
     {
      "name": "Brutus",
@@ -5115,7 +5115,7 @@
   {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 308,
+   "kills": 309,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
@@ -5123,7 +5123,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 69
+     "gain": 70
     },
     {
      "name": "Vardorvis",
