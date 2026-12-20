@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20 19:18 UTC",
+ "checked": "2026-12-20 23:29 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -421,7 +421,7 @@
     "Slayer": 80,
     "Agility": 75,
     "Herblore": 81,
-    "Overall": 1940
+    "Overall": 1941
    },
    "top_kc": [
     {
@@ -916,7 +916,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 63
+     "gain": 66
     },
     {
      "name": "Nex",
@@ -966,7 +966,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 63
+     "gain": 66
     },
     {
      "name": "Nex",
@@ -3065,7 +3065,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 611,
+    "kills": 614,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3073,7 +3073,7 @@
      },
      {
       "player": "SSora",
-      "kills": 63
+      "kills": 66
      },
      {
       "player": "Lasrgatr",
@@ -3705,11 +3705,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 106,
+    "kills": 109,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 92
+      "kills": 95
      },
      {
       "player": "Caffeine Guy",
@@ -4739,11 +4739,11 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 63,
+   "kills": 66,
    "by": [
     {
      "player": "SSora",
-     "kills": 63
+     "kills": 66
     }
    ]
   },
@@ -5014,7 +5014,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7759,
+   "kills": 7762,
    "top": [
     {
      "name": "Colosseum Glory",
