@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20 08:03 UTC",
+ "checked": "2026-12-20 14:29 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -416,12 +416,12 @@
     "Defence": 89,
     "Hitpoints": 96,
     "Ranged": 93,
-    "Magic": 94,
+    "Magic": 95,
     "Prayer": 81,
     "Slayer": 80,
     "Agility": 75,
     "Herblore": 81,
-    "Overall": 1939
+    "Overall": 1940
    },
    "top_kc": [
     {
@@ -508,12 +508,12 @@
      "gain": 14
     },
     {
-     "name": "Wintertodt",
-     "gain": 6
+     "name": "Yama",
+     "gain": 10
     },
     {
-     "name": "Yama",
-     "gain": 5
+     "name": "Wintertodt",
+     "gain": 6
     },
     {
      "name": "The Hueycoatl",
@@ -558,12 +558,12 @@
      "gain": 14
     },
     {
-     "name": "Wintertodt",
-     "gain": 6
+     "name": "Yama",
+     "gain": 10
     },
     {
-     "name": "Yama",
-     "gain": 5
+     "name": "Wintertodt",
+     "gain": 6
     },
     {
      "name": "The Hueycoatl",
@@ -3644,7 +3644,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 35,
+    "kills": 40,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3652,7 +3652,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 5
+      "kills": 10
      }
     ],
     "on_it_kills": [],
@@ -4138,7 +4138,7 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 35,
+    "kills": 40,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -4146,7 +4146,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 5
+      "kills": 10
      }
     ],
     "on_it_kills": [],
@@ -4763,7 +4763,7 @@
   },
   {
    "boss": "Yama",
-   "kills": 35,
+   "kills": 40,
    "by": [
     {
      "player": "Primal Sin",
@@ -4771,7 +4771,7 @@
     },
     {
      "player": "DemonWolfy",
-     "kills": 5
+     "kills": 10
     }
    ]
   },
@@ -5052,7 +5052,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1240,
+   "kills": 1245,
    "top": [
     {
      "name": "Brutus",
