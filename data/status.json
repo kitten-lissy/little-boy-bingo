@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19 23:01 UTC",
+ "checked": "2026-12-20 01:53 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -619,7 +619,7 @@
    "top_kc": [
     {
      "name": "Wintertodt",
-     "kc": 380
+     "kc": 384
     },
     {
      "name": "Brutus",
@@ -663,7 +663,7 @@
    "kc_gains": [
     {
      "name": "Wintertodt",
-     "gain": 372
+     "gain": 376
     },
     {
      "name": "Brutus",
@@ -713,7 +713,7 @@
    "kc_all": [
     {
      "name": "Wintertodt",
-     "gain": 372
+     "gain": 376
     },
     {
      "name": "Brutus",
@@ -3061,11 +3061,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 604,
+    "kills": 608,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 483
+      "kills": 487
      },
      {
       "player": "SSora",
@@ -4472,11 +4472,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 378,
+   "kills": 382,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 372
+     "kills": 376
     },
     {
      "player": "DemonWolfy",
@@ -5058,11 +5058,11 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 968,
+   "kills": 972,
    "top": [
     {
      "name": "Wintertodt",
-     "gain": 372
+     "gain": 376
     },
     {
      "name": "Brutus",
