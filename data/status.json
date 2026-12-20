@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20 01:53 UTC",
+ "checked": "2026-12-20 08:03 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -326,7 +326,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 36
+     "gain": 43
     }
    ],
    "kc_all": [
@@ -376,7 +376,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 36
+     "gain": 43
     },
     {
      "name": "Yama",
@@ -611,15 +611,15 @@
     "Ranged": 84,
     "Magic": 81,
     "Prayer": 69,
-    "Slayer": 74,
+    "Slayer": 75,
     "Agility": 68,
     "Herblore": 85,
-    "Overall": 1871
+    "Overall": 1872
    },
    "top_kc": [
     {
      "name": "Wintertodt",
-     "kc": 384
+     "kc": 387
     },
     {
      "name": "Brutus",
@@ -647,7 +647,7 @@
     },
     {
      "name": "Bryophyta",
-     "kc": 43
+     "kc": 44
     }
    ],
    "log_items": 0,
@@ -663,7 +663,7 @@
    "kc_gains": [
     {
      "name": "Wintertodt",
-     "gain": 376
+     "gain": 379
     },
     {
      "name": "Brutus",
@@ -687,7 +687,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 5
+     "gain": 8
     },
     {
      "name": "Dagannoth Rex",
@@ -702,18 +702,18 @@
      "gain": 2
     },
     {
-     "name": "Dagannoth Prime",
+     "name": "Bryophyta",
      "gain": 1
     },
     {
-     "name": "Dagannoth Supreme",
+     "name": "Dagannoth Prime",
      "gain": 1
     }
    ],
    "kc_all": [
     {
      "name": "Wintertodt",
-     "gain": 376
+     "gain": 379
     },
     {
      "name": "Brutus",
@@ -737,7 +737,7 @@
     },
     {
      "name": "Barrows Chests",
-     "gain": 5
+     "gain": 8
     },
     {
      "name": "Dagannoth Rex",
@@ -750,6 +750,10 @@
     {
      "name": "Chambers of Xeric",
      "gain": 2
+    },
+    {
+     "name": "Bryophyta",
+     "gain": 1
     },
     {
      "name": "Dagannoth Prime",
@@ -1093,7 +1097,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 70
+     "gain": 76
     },
     {
      "name": "Vardorvis",
@@ -1119,7 +1123,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 70
+     "gain": 76
     },
     {
      "name": "Vardorvis",
@@ -1350,7 +1354,7 @@
      {
       "player": "Trobro12",
       "state": "cant",
-      "why": "Slayer 87 (has 74)"
+      "why": "Slayer 87 (has 75)"
      }
     ]
    },
@@ -1700,8 +1704,8 @@
      },
      {
       "player": "Trobro12",
-      "state": "cant",
-      "why": "Slayer 75 (has 74)"
+      "state": "unknown",
+      "why": "check: Troll Stronghold"
      }
     ]
    },
@@ -2993,7 +2997,7 @@
     "starred": false,
     "manual": false,
     "progress": "Karil's: leathertop, leatherskirt and crossbow in (Kitten Lissy); just need the coif. Also Dharok's helm",
-    "kills": 123,
+    "kills": 133,
     "kills_by": [
      {
       "player": "Kitten Lissy",
@@ -3001,11 +3005,11 @@
      },
      {
       "player": "Primal Sin",
-      "kills": 36
+      "kills": 43
      },
      {
       "player": "Trobro12",
-      "kills": 5
+      "kills": 8
      },
      {
       "player": "DemonWolfy",
@@ -3061,11 +3065,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 608,
+    "kills": 611,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 487
+      "kills": 490
      },
      {
       "player": "SSora",
@@ -3108,7 +3112,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 241,
+    "kills": 242,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3117,10 +3121,15 @@
      {
       "player": "DemonWolfy",
       "kills": 1
+     },
+     {
+      "player": "Trobro12",
+      "kills": 1
      }
     ],
     "on_it_kills": [
-     "DemonWolfy"
+     "DemonWolfy",
+     "Trobro12"
     ],
     "state": "done",
     "on_it": [
@@ -4024,11 +4033,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 74,
+    "kills": 80,
     "kills_by": [
      {
       "player": "Lasrgatr",
-      "kills": 70
+      "kills": 76
      },
      {
       "player": "Caffeine Guy",
@@ -4472,11 +4481,11 @@
   },
   {
    "boss": "Wintertodt",
-   "kills": 382,
+   "kills": 385,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 376
+     "kills": 379
     },
     {
      "player": "DemonWolfy",
@@ -4600,7 +4609,7 @@
   },
   {
    "boss": "Barrows Chests",
-   "kills": 123,
+   "kills": 133,
    "by": [
     {
      "player": "Kitten Lissy",
@@ -4608,11 +4617,11 @@
     },
     {
      "player": "Primal Sin",
-     "kills": 36
+     "kills": 43
     },
     {
      "player": "Trobro12",
-     "kills": 5
+     "kills": 8
     },
     {
      "player": "DemonWolfy",
@@ -4720,11 +4729,11 @@
   },
   {
    "boss": "The Corrupted Gauntlet",
-   "kills": 70,
+   "kills": 76,
    "by": [
     {
      "player": "Lasrgatr",
-     "kills": 70
+     "kills": 76
     }
    ]
   },
@@ -4963,6 +4972,20 @@
    ]
   },
   {
+   "boss": "Bryophyta",
+   "kills": 2,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 1
+    },
+    {
+     "player": "Trobro12",
+     "kills": 1
+    }
+   ]
+  },
+  {
    "boss": "Alchemical Hydra",
    "kills": 2,
    "by": [
@@ -4972,16 +4995,6 @@
     },
     {
      "player": "Caffeine Guy",
-     "kills": 1
-    }
-   ]
-  },
-  {
-   "boss": "Bryophyta",
-   "kills": 1,
-   "by": [
-    {
-     "player": "DemonWolfy",
      "kills": 1
     }
    ]
@@ -5020,7 +5033,7 @@
   {
    "player": "Primal Sin",
    "board": "Little",
-   "kills": 1928,
+   "kills": 1935,
    "top": [
     {
      "name": "Crazy Archaeologist",
@@ -5058,11 +5071,11 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 972,
+   "kills": 979,
    "top": [
     {
      "name": "Wintertodt",
-     "gain": 376
+     "gain": 379
     },
     {
      "name": "Brutus",
@@ -5115,7 +5128,7 @@
   {
    "player": "Lasrgatr",
    "board": "Big",
-   "kills": 309,
+   "kills": 315,
    "top": [
     {
      "name": "Thermonuclear Smoke Devil",
@@ -5123,7 +5136,7 @@
     },
     {
      "name": "The Corrupted Gauntlet",
-     "gain": 70
+     "gain": 76
     },
     {
      "name": "Vardorvis",
