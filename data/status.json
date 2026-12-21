@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21 05:31 UTC",
+ "checked": "2026-12-21 15:06 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -421,7 +421,7 @@
     "Slayer": 80,
     "Agility": 75,
     "Herblore": 81,
-    "Overall": 1941
+    "Overall": 1942
    },
    "top_kc": [
     {
@@ -441,12 +441,12 @@
      "kc": 53
     },
     {
-     "name": "Crazy Archaeologist",
-     "kc": 35
+     "name": "Yama",
+     "kc": 39
     },
     {
-     "name": "Yama",
-     "kc": 34
+     "name": "Crazy Archaeologist",
+     "kc": 35
     },
     {
      "name": "Lunar Chests",
@@ -488,16 +488,16 @@
      "gain": 33
     },
     {
+     "name": "Yama",
+     "gain": 27
+    },
+    {
      "name": "Chaos Fanatic",
      "gain": 25
     },
     {
      "name": "Lunar Chests",
      "gain": 25
-    },
-    {
-     "name": "Yama",
-     "gain": 22
     },
     {
      "name": "The Royal Titans",
@@ -538,16 +538,16 @@
      "gain": 33
     },
     {
+     "name": "Yama",
+     "gain": 27
+    },
+    {
      "name": "Chaos Fanatic",
      "gain": 25
     },
     {
      "name": "Lunar Chests",
      "gain": 25
-    },
-    {
-     "name": "Yama",
-     "gain": 22
     },
     {
      "name": "The Royal Titans",
@@ -604,7 +604,7 @@
    ],
    "combat": 105,
    "skills": {
-    "Attack": 83,
+    "Attack": 84,
     "Strength": 84,
     "Defence": 84,
     "Hitpoints": 87,
@@ -614,7 +614,7 @@
     "Slayer": 75,
     "Agility": 68,
     "Herblore": 85,
-    "Overall": 1872
+    "Overall": 1873
    },
    "top_kc": [
     {
@@ -3644,7 +3644,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 52,
+    "kills": 57,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3652,7 +3652,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 22
+      "kills": 27
      }
     ],
     "on_it_kills": [],
@@ -4138,7 +4138,7 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 52,
+    "kills": 57,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -4146,7 +4146,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 22
+      "kills": 27
      }
     ],
     "on_it_kills": [],
@@ -4749,7 +4749,7 @@
   },
   {
    "boss": "Yama",
-   "kills": 52,
+   "kills": 57,
    "by": [
     {
      "player": "Primal Sin",
@@ -4757,7 +4757,7 @@
     },
     {
      "player": "DemonWolfy",
-     "kills": 22
+     "kills": 27
     }
    ]
   },
@@ -5052,7 +5052,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1257,
+   "kills": 1262,
    "top": [
     {
      "name": "Brutus",
