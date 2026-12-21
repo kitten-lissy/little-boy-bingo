@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21 15:06 UTC",
+ "checked": "2026-12-21 22:36 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -442,7 +442,7 @@
     },
     {
      "name": "Yama",
-     "kc": 39
+     "kc": 50
     },
     {
      "name": "Crazy Archaeologist",
@@ -480,16 +480,16 @@
      "gain": 399
     },
     {
+     "name": "Yama",
+     "gain": 38
+    },
+    {
      "name": "Crazy Archaeologist",
      "gain": 35
     },
     {
      "name": "Vorkath",
      "gain": 33
-    },
-    {
-     "name": "Yama",
-     "gain": 27
     },
     {
      "name": "Chaos Fanatic",
@@ -530,16 +530,16 @@
      "gain": 399
     },
     {
+     "name": "Yama",
+     "gain": 38
+    },
+    {
      "name": "Crazy Archaeologist",
      "gain": 35
     },
     {
      "name": "Vorkath",
      "gain": 33
-    },
-    {
-     "name": "Yama",
-     "gain": 27
     },
     {
      "name": "Chaos Fanatic",
@@ -916,11 +916,11 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 68
+     "gain": 74
     },
     {
      "name": "Phosani's Nightmare",
-     "gain": 44
+     "gain": 45
     },
     {
      "name": "Nex",
@@ -966,11 +966,11 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 68
+     "gain": 74
     },
     {
      "name": "Phosani's Nightmare",
-     "gain": 44
+     "gain": 45
     },
     {
      "name": "Nex",
@@ -3065,7 +3065,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 616,
+    "kills": 622,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3073,7 +3073,7 @@
      },
      {
       "player": "SSora",
-      "kills": 68
+      "kills": 74
      },
      {
       "player": "Lasrgatr",
@@ -3644,15 +3644,15 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 57,
+    "kills": 68,
     "kills_by": [
+     {
+      "player": "DemonWolfy",
+      "kills": 38
+     },
      {
       "player": "Primal Sin",
       "kills": 30
-     },
-     {
-      "player": "DemonWolfy",
-      "kills": 27
      }
     ],
     "on_it_kills": [],
@@ -3705,11 +3705,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 111,
+    "kills": 117,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 97
+      "kills": 103
      },
      {
       "player": "Caffeine Guy",
@@ -4138,15 +4138,15 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 57,
+    "kills": 68,
     "kills_by": [
+     {
+      "player": "DemonWolfy",
+      "kills": 38
+     },
      {
       "player": "Primal Sin",
       "kills": 30
-     },
-     {
-      "player": "DemonWolfy",
-      "kills": 27
      }
     ],
     "on_it_kills": [],
@@ -4314,11 +4314,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 44,
+    "kills": 45,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 44
+      "kills": 45
      }
     ],
     "on_it_kills": [
@@ -4739,35 +4739,35 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 68,
+   "kills": 74,
    "by": [
     {
      "player": "SSora",
-     "kills": 68
+     "kills": 74
     }
    ]
   },
   {
    "boss": "Yama",
-   "kills": 57,
+   "kills": 68,
    "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 38
+    },
     {
      "player": "Primal Sin",
      "kills": 30
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 27
     }
    ]
   },
   {
    "boss": "Phosani's Nightmare",
-   "kills": 44,
+   "kills": 45,
    "by": [
     {
      "player": "SSora",
-     "kills": 44
+     "kills": 45
     }
    ]
   },
@@ -5014,7 +5014,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7781,
+   "kills": 7788,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -5052,7 +5052,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1262,
+   "kills": 1273,
    "top": [
     {
      "name": "Brutus",
@@ -5063,8 +5063,8 @@
      "gain": 399
     },
     {
-     "name": "Crazy Archaeologist",
-     "gain": 35
+     "name": "Yama",
+     "gain": 38
     }
    ]
   },
