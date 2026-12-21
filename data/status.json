@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20 23:29 UTC",
+ "checked": "2026-12-21 05:31 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -445,12 +445,12 @@
      "kc": 35
     },
     {
-     "name": "Lunar Chests",
-     "kc": 26
+     "name": "Yama",
+     "kc": 34
     },
     {
-     "name": "Yama",
-     "kc": 25
+     "name": "Lunar Chests",
+     "kc": 26
     },
     {
      "name": "Deranged Archaeologist",
@@ -496,6 +496,10 @@
      "gain": 25
     },
     {
+     "name": "Yama",
+     "gain": 22
+    },
+    {
      "name": "The Royal Titans",
      "gain": 19
     },
@@ -506,10 +510,6 @@
     {
      "name": "Sarachnis",
      "gain": 14
-    },
-    {
-     "name": "Yama",
-     "gain": 13
     },
     {
      "name": "Wintertodt",
@@ -546,6 +546,10 @@
      "gain": 25
     },
     {
+     "name": "Yama",
+     "gain": 22
+    },
+    {
      "name": "The Royal Titans",
      "gain": 19
     },
@@ -556,10 +560,6 @@
     {
      "name": "Sarachnis",
      "gain": 14
-    },
-    {
-     "name": "Yama",
-     "gain": 13
     },
     {
      "name": "Wintertodt",
@@ -690,16 +690,16 @@
      "gain": 8
     },
     {
+     "name": "Chambers of Xeric",
+     "gain": 4
+    },
+    {
      "name": "Dagannoth Rex",
      "gain": 3
     },
     {
      "name": "Lunar Chests",
      "gain": 3
-    },
-    {
-     "name": "Chambers of Xeric",
-     "gain": 2
     },
     {
      "name": "Bryophyta",
@@ -740,16 +740,16 @@
      "gain": 8
     },
     {
+     "name": "Chambers of Xeric",
+     "gain": 4
+    },
+    {
      "name": "Dagannoth Rex",
      "gain": 3
     },
     {
      "name": "Lunar Chests",
      "gain": 3
-    },
-    {
-     "name": "Chambers of Xeric",
-     "gain": 2
     },
     {
      "name": "Bryophyta",
@@ -916,15 +916,15 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 66
+     "gain": 68
+    },
+    {
+     "name": "Phosani's Nightmare",
+     "gain": 44
     },
     {
      "name": "Nex",
      "gain": 30
-    },
-    {
-     "name": "Phosani's Nightmare",
-     "gain": 27
     },
     {
      "name": "Theatre of Blood",
@@ -966,15 +966,15 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 66
+     "gain": 68
+    },
+    {
+     "name": "Phosani's Nightmare",
+     "gain": 44
     },
     {
      "name": "Nex",
      "gain": 30
-    },
-    {
-     "name": "Phosani's Nightmare",
-     "gain": 27
     },
     {
      "name": "Theatre of Blood",
@@ -2792,7 +2792,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 47,
+    "kills": 49,
     "kills_by": [
      {
       "player": "SSora",
@@ -2808,7 +2808,7 @@
      },
      {
       "player": "Trobro12",
-      "kills": 3
+      "kills": 5
      }
     ],
     "on_it_kills": [
@@ -3065,7 +3065,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 614,
+    "kills": 616,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3073,7 +3073,7 @@
      },
      {
       "player": "SSora",
-      "kills": 66
+      "kills": 68
      },
      {
       "player": "Lasrgatr",
@@ -3345,7 +3345,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 47,
+    "kills": 49,
     "kills_by": [
      {
       "player": "SSora",
@@ -3361,7 +3361,7 @@
      },
      {
       "player": "Trobro12",
-      "kills": 3
+      "kills": 5
      }
     ],
     "on_it_kills": [
@@ -3644,7 +3644,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 43,
+    "kills": 52,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -3652,7 +3652,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 13
+      "kills": 22
      }
     ],
     "on_it_kills": [],
@@ -3705,11 +3705,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 109,
+    "kills": 111,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 95
+      "kills": 97
      },
      {
       "player": "Caffeine Guy",
@@ -3829,7 +3829,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 30,
+    "kills": 32,
     "kills_by": [
      {
       "player": "SSora",
@@ -3837,7 +3837,7 @@
      },
      {
       "player": "Trobro12",
-      "kills": 2
+      "kills": 4
      },
      {
       "player": "Caffeine Guy",
@@ -3884,7 +3884,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 47,
+    "kills": 49,
     "kills_by": [
      {
       "player": "SSora",
@@ -3900,7 +3900,7 @@
      },
      {
       "player": "Trobro12",
-      "kills": 3
+      "kills": 5
      }
     ],
     "on_it_kills": [],
@@ -4138,7 +4138,7 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 43,
+    "kills": 52,
     "kills_by": [
      {
       "player": "Primal Sin",
@@ -4146,7 +4146,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 13
+      "kills": 22
      }
     ],
     "on_it_kills": [],
@@ -4314,11 +4314,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 27,
+    "kills": 44,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 27
+      "kills": 44
      }
     ],
     "on_it_kills": [
@@ -4739,11 +4739,35 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 66,
+   "kills": 68,
    "by": [
     {
      "player": "SSora",
-     "kills": 66
+     "kills": 68
+    }
+   ]
+  },
+  {
+   "boss": "Yama",
+   "kills": 52,
+   "by": [
+    {
+     "player": "Primal Sin",
+     "kills": 30
+    },
+    {
+     "player": "DemonWolfy",
+     "kills": 22
+    }
+   ]
+  },
+  {
+   "boss": "Phosani's Nightmare",
+   "kills": 44,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 44
     }
    ]
   },
@@ -4758,20 +4782,6 @@
     {
      "player": "SSora",
      "kills": 5
-    }
-   ]
-  },
-  {
-   "boss": "Yama",
-   "kills": 43,
-   "by": [
-    {
-     "player": "Primal Sin",
-     "kills": 30
-    },
-    {
-     "player": "DemonWolfy",
-     "kills": 13
     }
    ]
   },
@@ -4800,16 +4810,6 @@
     {
      "player": "Trobro12",
      "kills": 3
-    }
-   ]
-  },
-  {
-   "boss": "Phosani's Nightmare",
-   "kills": 27,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 27
     }
    ]
   },
@@ -4852,6 +4852,24 @@
    ]
   },
   {
+   "boss": "Chambers of Xeric",
+   "kills": 6,
+   "by": [
+    {
+     "player": "Trobro12",
+     "kills": 4
+    },
+    {
+     "player": "SSora",
+     "kills": 1
+    },
+    {
+     "player": "Caffeine Guy",
+     "kills": 1
+    }
+   ]
+  },
+  {
    "boss": "Doom of Mokhaiotl",
    "kills": 6,
    "by": [
@@ -4871,24 +4889,6 @@
     },
     {
      "player": "Trobro12",
-     "kills": 1
-    }
-   ]
-  },
-  {
-   "boss": "Chambers of Xeric",
-   "kills": 4,
-   "by": [
-    {
-     "player": "Trobro12",
-     "kills": 2
-    },
-    {
-     "player": "SSora",
-     "kills": 1
-    },
-    {
-     "player": "Caffeine Guy",
      "kills": 1
     }
    ]
@@ -5014,7 +5014,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7762,
+   "kills": 7781,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -5052,7 +5052,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1248,
+   "kills": 1257,
    "top": [
     {
      "name": "Brutus",
@@ -5071,7 +5071,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 979,
+   "kills": 981,
    "top": [
     {
      "name": "Wintertodt",
