@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22 11:30 UTC",
+ "checked": "2026-12-22 19:16 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -421,7 +421,7 @@
     "Slayer": 80,
     "Agility": 75,
     "Herblore": 81,
-    "Overall": 1942
+    "Overall": 1944
    },
    "top_kc": [
     {
@@ -438,7 +438,7 @@
     },
     {
      "name": "Yama",
-     "kc": 58
+     "kc": 83
     },
     {
      "name": "Vorkath",
@@ -481,7 +481,7 @@
     },
     {
      "name": "Yama",
-     "gain": 46
+     "gain": 71
     },
     {
      "name": "Crazy Archaeologist",
@@ -531,7 +531,7 @@
     },
     {
      "name": "Yama",
-     "gain": 46
+     "gain": 71
     },
     {
      "name": "Crazy Archaeologist",
@@ -923,7 +923,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 79
+     "gain": 81
     },
     {
      "name": "Phosani's Nightmare",
@@ -973,7 +973,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 79
+     "gain": 81
     },
     {
      "name": "Phosani's Nightmare",
@@ -3072,7 +3072,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 627,
+    "kills": 629,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3080,7 +3080,7 @@
      },
      {
       "player": "SSora",
-      "kills": 79
+      "kills": 81
      },
      {
       "player": "Lasrgatr",
@@ -3651,11 +3651,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 76,
+    "kills": 101,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 46
+      "kills": 71
      },
      {
       "player": "Primal Sin",
@@ -3712,11 +3712,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 123,
+    "kills": 125,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 109
+      "kills": 111
      },
      {
       "player": "Caffeine Guy",
@@ -4145,11 +4145,11 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 76,
+    "kills": 101,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 46
+      "kills": 71
      },
      {
       "player": "Primal Sin",
@@ -4655,6 +4655,20 @@
    ]
   },
   {
+   "boss": "Yama",
+   "kills": 101,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 71
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 30
+    }
+   ]
+  },
+  {
    "boss": "Nex",
    "kills": 97,
    "by": [
@@ -4736,25 +4750,11 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 79,
+   "kills": 81,
    "by": [
     {
      "player": "SSora",
-     "kills": 79
-    }
-   ]
-  },
-  {
-   "boss": "Yama",
-   "kills": 76,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 46
-    },
-    {
-     "player": "Primal Sin",
-     "kills": 30
+     "kills": 81
     }
    ]
   },
@@ -5021,7 +5021,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7796,
+   "kills": 7798,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -5059,7 +5059,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1281,
+   "kills": 1306,
    "top": [
     {
      "name": "Brutus",
@@ -5071,7 +5071,7 @@
     },
     {
      "name": "Yama",
-     "gain": 46
+     "gain": 71
     }
    ]
   },
