@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23 05:56 UTC",
+ "checked": "2026-12-23 13:41 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -434,7 +434,7 @@
     },
     {
      "name": "Yama",
-     "kc": 106
+     "kc": 107
     },
     {
      "name": "Wintertodt",
@@ -481,7 +481,7 @@
     },
     {
      "name": "Yama",
-     "gain": 94
+     "gain": 95
     },
     {
      "name": "Crazy Archaeologist",
@@ -531,7 +531,7 @@
     },
     {
      "name": "Yama",
-     "gain": 94
+     "gain": 95
     },
     {
      "name": "Crazy Archaeologist",
@@ -3651,11 +3651,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 124,
+    "kills": 125,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 94
+      "kills": 95
      },
      {
       "player": "Primal Sin",
@@ -4145,11 +4145,11 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 124,
+    "kills": 125,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 94
+      "kills": 95
      },
      {
       "player": "Primal Sin",
@@ -4638,11 +4638,11 @@
   },
   {
    "boss": "Yama",
-   "kills": 124,
+   "kills": 125,
    "by": [
     {
      "player": "DemonWolfy",
-     "kills": 94
+     "kills": 95
     },
     {
      "player": "Primal Sin",
@@ -5059,7 +5059,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1329,
+   "kills": 1330,
    "top": [
     {
      "name": "Brutus",
@@ -5071,7 +5071,7 @@
     },
     {
      "name": "Yama",
-     "gain": 94
+     "gain": 95
     }
    ]
   },
