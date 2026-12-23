@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22 23:51 UTC",
+ "checked": "2026-12-23 05:56 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -433,12 +433,12 @@
      "kc": 400
     },
     {
-     "name": "Wintertodt",
-     "kc": 93
+     "name": "Yama",
+     "kc": 106
     },
     {
-     "name": "Yama",
-     "kc": 90
+     "name": "Wintertodt",
+     "kc": 93
     },
     {
      "name": "Vorkath",
@@ -481,7 +481,7 @@
     },
     {
      "name": "Yama",
-     "gain": 78
+     "gain": 94
     },
     {
      "name": "Crazy Archaeologist",
@@ -531,7 +531,7 @@
     },
     {
      "name": "Yama",
-     "gain": 78
+     "gain": 94
     },
     {
      "name": "Crazy Archaeologist",
@@ -627,7 +627,7 @@
     },
     {
      "name": "The Royal Titans",
-     "kc": 235
+     "kc": 241
     },
     {
      "name": "The Hueycoatl",
@@ -671,7 +671,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 169
+     "gain": 175
     },
     {
      "name": "The Hueycoatl",
@@ -721,7 +721,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 169
+     "gain": 175
     },
     {
      "name": "The Hueycoatl",
@@ -923,7 +923,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 81
+     "gain": 87
     },
     {
      "name": "Phosani's Nightmare",
@@ -973,7 +973,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 81
+     "gain": 87
     },
     {
      "name": "Phosani's Nightmare",
@@ -1186,7 +1186,7 @@
     },
     {
      "name": "Araxxor",
-     "kc": 1232
+     "kc": 1257
     },
     {
      "name": "Brutus",
@@ -1223,7 +1223,7 @@
    "kc_gains": [
     {
      "name": "Araxxor",
-     "gain": 158
+     "gain": 183
     },
     {
      "name": "Sarachnis",
@@ -1253,7 +1253,7 @@
    "kc_all": [
     {
      "name": "Araxxor",
-     "gain": 158
+     "gain": 183
     },
     {
      "name": "Sarachnis",
@@ -2738,11 +2738,11 @@
     "starred": true,
     "manual": false,
     "progress": "1 of 2 crowns: fire done, ice crown still needed",
-    "kills": 280,
+    "kills": 286,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 169
+      "kills": 175
      },
      {
       "player": "Primal Sin",
@@ -3072,7 +3072,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 629,
+    "kills": 635,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3080,7 +3080,7 @@
      },
      {
       "player": "SSora",
-      "kills": 81
+      "kills": 87
      },
      {
       "player": "Lasrgatr",
@@ -3651,11 +3651,11 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 108,
+    "kills": 124,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 78
+      "kills": 94
      },
      {
       "player": "Primal Sin",
@@ -3712,11 +3712,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 125,
+    "kills": 131,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 111
+      "kills": 117
      },
      {
       "player": "Caffeine Guy",
@@ -4104,7 +4104,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 1046,
+    "kills": 1071,
     "kills_by": [
      {
       "player": "SSora",
@@ -4112,7 +4112,7 @@
      },
      {
       "player": "Caffeine Guy",
-      "kills": 302
+      "kills": 327
      },
      {
       "player": "Primal Sin",
@@ -4145,11 +4145,11 @@
     "starred": false,
     "manual": true,
     "progress": "",
-    "kills": 108,
+    "kills": 124,
     "kills_by": [
      {
       "player": "DemonWolfy",
-      "kills": 78
+      "kills": 94
      },
      {
       "player": "Primal Sin",
@@ -4512,11 +4512,11 @@
   },
   {
    "boss": "The Royal Titans",
-   "kills": 280,
+   "kills": 286,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 169
+     "kills": 175
     },
     {
      "player": "Primal Sin",
@@ -4563,6 +4563,16 @@
    ]
   },
   {
+   "boss": "Araxxor",
+   "kills": 183,
+   "by": [
+    {
+     "player": "Caffeine Guy",
+     "kills": 183
+    }
+   ]
+  },
+  {
    "boss": "The Hueycoatl",
    "kills": 160,
    "by": [
@@ -4581,16 +4591,6 @@
     {
      "player": "DemonWolfy",
      "kills": 3
-    }
-   ]
-  },
-  {
-   "boss": "Araxxor",
-   "kills": 158,
-   "by": [
-    {
-     "player": "Caffeine Guy",
-     "kills": 158
     }
    ]
   },
@@ -4637,6 +4637,20 @@
    ]
   },
   {
+   "boss": "Yama",
+   "kills": 124,
+   "by": [
+    {
+     "player": "DemonWolfy",
+     "kills": 94
+    },
+    {
+     "player": "Primal Sin",
+     "kills": 30
+    }
+   ]
+  },
+  {
    "boss": "Vorkath",
    "kills": 116,
    "by": [
@@ -4651,20 +4665,6 @@
     {
      "player": "Primal Sin",
      "kills": 14
-    }
-   ]
-  },
-  {
-   "boss": "Yama",
-   "kills": 108,
-   "by": [
-    {
-     "player": "DemonWolfy",
-     "kills": 78
-    },
-    {
-     "player": "Primal Sin",
-     "kills": 30
     }
    ]
   },
@@ -4707,6 +4707,16 @@
    ]
   },
   {
+   "boss": "The Fractured Archive",
+   "kills": 87,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 87
+    }
+   ]
+  },
+  {
    "boss": "Dagannoth Supreme",
    "kills": 86,
    "by": [
@@ -4745,16 +4755,6 @@
     {
      "player": "Trobro12",
      "kills": 1
-    }
-   ]
-  },
-  {
-   "boss": "The Fractured Archive",
-   "kills": 81,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 81
     }
    ]
   },
@@ -5021,7 +5021,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7798,
+   "kills": 7804,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -5059,7 +5059,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1313,
+   "kills": 1329,
    "top": [
     {
      "name": "Brutus",
@@ -5071,14 +5071,14 @@
     },
     {
      "name": "Yama",
-     "gain": 78
+     "gain": 94
     }
    ]
   },
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 982,
+   "kills": 988,
    "top": [
     {
      "name": "Wintertodt",
@@ -5090,18 +5090,18 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 169
+     "gain": 175
     }
    ]
   },
   {
    "player": "Caffeine Guy",
    "board": "Big",
-   "kills": 382,
+   "kills": 407,
    "top": [
     {
      "name": "Araxxor",
-     "gain": 158
+     "gain": 183
     },
     {
      "name": "Sarachnis",
