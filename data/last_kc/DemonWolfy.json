@@ -33,7 +33,7 @@
  "Vardorvis": 1,
  "Vorkath": 53,
  "Wintertodt": 93,
- "Yama": 107,
+ "Yama": 110,
  "Zulrah": 10,
  "_skills": {
   "Agility": 75,
@@ -51,15 +51,15 @@
   "Hunter": 71,
   "Magic": 95,
   "Mining": 76,
-  "Overall": 1945,
+  "Overall": 1947,
   "Prayer": 81,
   "Ranged": 93,
   "Runecraft": 65,
-  "Sailing": 66,
+  "Sailing": 67,
   "Slayer": 80,
   "Smithing": 77,
   "Strength": 92,
-  "Thieving": 75,
+  "Thieving": 76,
   "Woodcutting": 75
  }
 }
