@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24 00:17 UTC",
+ "checked": "2026-12-24 07:23 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -691,7 +691,7 @@
     },
     {
      "name": "Chambers of Xeric",
-     "gain": 4
+     "gain": 5
     },
     {
      "name": "Dagannoth Rex",
@@ -741,7 +741,7 @@
     },
     {
      "name": "Chambers of Xeric",
-     "gain": 4
+     "gain": 5
     },
     {
      "name": "Dagannoth Rex",
@@ -2799,7 +2799,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 51,
+    "kills": 52,
     "kills_by": [
      {
       "player": "SSora",
@@ -2810,11 +2810,11 @@
       "kills": 9
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Trobro12",
+      "kills": 6
      },
      {
-      "player": "Trobro12",
+      "player": "DemonWolfy",
       "kills": 5
      }
     ],
@@ -3352,7 +3352,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 51,
+    "kills": 52,
     "kills_by": [
      {
       "player": "SSora",
@@ -3363,11 +3363,11 @@
       "kills": 9
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Trobro12",
+      "kills": 6
      },
      {
-      "player": "Trobro12",
+      "player": "DemonWolfy",
       "kills": 5
      }
     ],
@@ -3836,7 +3836,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 33,
+    "kills": 34,
     "kills_by": [
      {
       "player": "SSora",
@@ -3844,7 +3844,7 @@
      },
      {
       "player": "Trobro12",
-      "kills": 4
+      "kills": 5
      },
      {
       "player": "Caffeine Guy",
@@ -3891,7 +3891,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 51,
+    "kills": 52,
     "kills_by": [
      {
       "player": "SSora",
@@ -3902,11 +3902,11 @@
       "kills": 9
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Trobro12",
+      "kills": 6
      },
      {
-      "player": "Trobro12",
+      "player": "DemonWolfy",
       "kills": 5
      }
     ],
@@ -4860,11 +4860,11 @@
   },
   {
    "boss": "Chambers of Xeric",
-   "kills": 7,
+   "kills": 8,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 4
+     "kills": 5
     },
     {
      "player": "SSora",
@@ -5078,7 +5078,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 988,
+   "kills": 989,
    "top": [
     {
      "name": "Wintertodt",
