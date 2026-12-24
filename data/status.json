@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24 15:40 UTC",
+ "checked": "2026-12-24 21:17 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -421,7 +421,7 @@
     "Slayer": 80,
     "Agility": 75,
     "Herblore": 81,
-    "Overall": 1947
+    "Overall": 1948
    },
    "top_kc": [
     {
@@ -627,7 +627,7 @@
     },
     {
      "name": "The Royal Titans",
-     "kc": 241
+     "kc": 243
     },
     {
      "name": "The Hueycoatl",
@@ -671,7 +671,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 175
+     "gain": 177
     },
     {
      "name": "The Hueycoatl",
@@ -721,7 +721,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 175
+     "gain": 177
     },
     {
      "name": "The Hueycoatl",
@@ -918,12 +918,12 @@
      "gain": 135
     },
     {
-     "name": "Phantom Muspah",
-     "gain": 95
+     "name": "The Fractured Archive",
+     "gain": 97
     },
     {
-     "name": "The Fractured Archive",
-     "gain": 94
+     "name": "Phantom Muspah",
+     "gain": 95
     },
     {
      "name": "Phosani's Nightmare",
@@ -968,12 +968,12 @@
      "gain": 135
     },
     {
-     "name": "Phantom Muspah",
-     "gain": 95
+     "name": "The Fractured Archive",
+     "gain": 97
     },
     {
-     "name": "The Fractured Archive",
-     "gain": 94
+     "name": "Phantom Muspah",
+     "gain": 95
     },
     {
      "name": "Phosani's Nightmare",
@@ -2738,11 +2738,11 @@
     "starred": true,
     "manual": false,
     "progress": "1 of 2 crowns: fire done, ice crown still needed",
-    "kills": 286,
+    "kills": 288,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 175
+      "kills": 177
      },
      {
       "player": "Primal Sin",
@@ -3072,7 +3072,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 642,
+    "kills": 645,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3080,7 +3080,7 @@
      },
      {
       "player": "SSora",
-      "kills": 94
+      "kills": 97
      },
      {
       "player": "Lasrgatr",
@@ -3712,11 +3712,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 138,
+    "kills": 141,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 124
+      "kills": 127
      },
      {
       "player": "Caffeine Guy",
@@ -4512,11 +4512,11 @@
   },
   {
    "boss": "The Royal Titans",
-   "kills": 286,
+   "kills": 288,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 175
+     "kills": 177
     },
     {
      "player": "Primal Sin",
@@ -4669,6 +4669,16 @@
    ]
   },
   {
+   "boss": "The Fractured Archive",
+   "kills": 97,
+   "by": [
+    {
+     "player": "SSora",
+     "kills": 97
+    }
+   ]
+  },
+  {
    "boss": "Nex",
    "kills": 97,
    "by": [
@@ -4689,16 +4699,6 @@
     {
      "player": "SSora",
      "kills": 95
-    }
-   ]
-  },
-  {
-   "boss": "The Fractured Archive",
-   "kills": 94,
-   "by": [
-    {
-     "player": "SSora",
-     "kills": 94
     }
    ]
   },
@@ -5021,7 +5021,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7811,
+   "kills": 7814,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -5078,7 +5078,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 990,
+   "kills": 992,
    "top": [
     {
      "name": "Wintertodt",
@@ -5090,7 +5090,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 175
+     "gain": 177
     }
    ]
   },
