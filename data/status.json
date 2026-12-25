@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25 01:23 UTC",
+ "checked": "2026-12-25 08:57 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -611,10 +611,10 @@
     "Ranged": 84,
     "Magic": 81,
     "Prayer": 69,
-    "Slayer": 75,
+    "Slayer": 76,
     "Agility": 68,
     "Herblore": 86,
-    "Overall": 1876
+    "Overall": 1877
    },
    "top_kc": [
     {
@@ -761,6 +761,10 @@
     },
     {
      "name": "Dagannoth Supreme",
+     "gain": 1
+    },
+    {
+     "name": "Skotizo",
      "gain": 1
     },
     {
@@ -919,7 +923,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 98
+     "gain": 99
     },
     {
      "name": "Phantom Muspah",
@@ -969,7 +973,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 98
+     "gain": 99
     },
     {
      "name": "Phantom Muspah",
@@ -1361,7 +1365,7 @@
      {
       "player": "Trobro12",
       "state": "cant",
-      "why": "Slayer 87 (has 75)"
+      "why": "Slayer 87 (has 76)"
      }
     ]
    },
@@ -3072,7 +3076,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 646,
+    "kills": 647,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3080,7 +3084,7 @@
      },
      {
       "player": "SSora",
-      "kills": 98
+      "kills": 99
      },
      {
       "player": "Lasrgatr",
@@ -3712,11 +3716,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 142,
+    "kills": 143,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 128
+      "kills": 129
      },
      {
       "player": "Caffeine Guy",
@@ -4670,11 +4674,11 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 98,
+   "kills": 99,
    "by": [
     {
      "player": "SSora",
-     "kills": 98
+     "kills": 99
     }
    ]
   },
@@ -4794,7 +4798,7 @@
   },
   {
    "boss": "Skotizo",
-   "kills": 33,
+   "kills": 34,
    "by": [
     {
      "player": "Lasrgatr",
@@ -4803,6 +4807,10 @@
     {
      "player": "SSora",
      "kills": 16
+    },
+    {
+     "player": "Trobro12",
+     "kills": 1
     }
    ]
   },
@@ -5021,7 +5029,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7815,
+   "kills": 7816,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -5078,7 +5086,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 995,
+   "kills": 996,
    "top": [
     {
      "name": "Wintertodt",
