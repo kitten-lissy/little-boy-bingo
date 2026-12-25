@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24 21:17 UTC",
+ "checked": "2026-12-25 01:23 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -421,7 +421,7 @@
     "Slayer": 80,
     "Agility": 75,
     "Herblore": 81,
-    "Overall": 1948
+    "Overall": 1949
    },
    "top_kc": [
     {
@@ -516,7 +516,7 @@
      "gain": 6
     },
     {
-     "name": "The Hueycoatl",
+     "name": "Barrows Chests",
      "gain": 3
     }
    ],
@@ -566,16 +566,16 @@
      "gain": 6
     },
     {
+     "name": "Barrows Chests",
+     "gain": 3
+    },
+    {
      "name": "The Hueycoatl",
      "gain": 3
     },
     {
      "name": "Tombs of Amascut",
      "gain": 3
-    },
-    {
-     "name": "Barrows Chests",
-     "gain": 2
     },
     {
      "name": "Shellbane Gryphon",
@@ -627,7 +627,7 @@
     },
     {
      "name": "The Royal Titans",
-     "kc": 243
+     "kc": 246
     },
     {
      "name": "The Hueycoatl",
@@ -671,7 +671,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 177
+     "gain": 180
     },
     {
      "name": "The Hueycoatl",
@@ -721,7 +721,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 177
+     "gain": 180
     },
     {
      "name": "The Hueycoatl",
@@ -919,7 +919,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 97
+     "gain": 98
     },
     {
      "name": "Phantom Muspah",
@@ -969,7 +969,7 @@
     },
     {
      "name": "The Fractured Archive",
-     "gain": 97
+     "gain": 98
     },
     {
      "name": "Phantom Muspah",
@@ -2738,11 +2738,11 @@
     "starred": true,
     "manual": false,
     "progress": "1 of 2 crowns: fire done, ice crown still needed",
-    "kills": 288,
+    "kills": 291,
     "kills_by": [
      {
       "player": "Trobro12",
-      "kills": 177
+      "kills": 180
      },
      {
       "player": "Primal Sin",
@@ -3004,7 +3004,7 @@
     "starred": false,
     "manual": false,
     "progress": "Karil's: leathertop, leatherskirt and crossbow in (Kitten Lissy); just need the coif. Also Dharok's helm",
-    "kills": 133,
+    "kills": 134,
     "kills_by": [
      {
       "player": "Kitten Lissy",
@@ -3020,7 +3020,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 2
+      "kills": 3
      }
     ],
     "on_it_kills": [
@@ -3072,7 +3072,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 645,
+    "kills": 646,
     "kills_by": [
      {
       "player": "Trobro12",
@@ -3080,7 +3080,7 @@
      },
      {
       "player": "SSora",
-      "kills": 97
+      "kills": 98
      },
      {
       "player": "Lasrgatr",
@@ -3712,11 +3712,11 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 141,
+    "kills": 142,
     "kills_by": [
      {
       "player": "SSora",
-      "kills": 127
+      "kills": 128
      },
      {
       "player": "Caffeine Guy",
@@ -4512,11 +4512,11 @@
   },
   {
    "boss": "The Royal Titans",
-   "kills": 288,
+   "kills": 291,
    "by": [
     {
      "player": "Trobro12",
-     "kills": 177
+     "kills": 180
     },
     {
      "player": "Primal Sin",
@@ -4616,7 +4616,7 @@
   },
   {
    "boss": "Barrows Chests",
-   "kills": 133,
+   "kills": 134,
    "by": [
     {
      "player": "Kitten Lissy",
@@ -4632,7 +4632,7 @@
     },
     {
      "player": "DemonWolfy",
-     "kills": 2
+     "kills": 3
     }
    ]
   },
@@ -4670,11 +4670,11 @@
   },
   {
    "boss": "The Fractured Archive",
-   "kills": 97,
+   "kills": 98,
    "by": [
     {
      "player": "SSora",
-     "kills": 97
+     "kills": 98
     }
    ]
   },
@@ -5021,7 +5021,7 @@
   {
    "player": "SSora",
    "board": "Big",
-   "kills": 7814,
+   "kills": 7815,
    "top": [
     {
      "name": "Colosseum Glory",
@@ -5059,7 +5059,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1333,
+   "kills": 1334,
    "top": [
     {
      "name": "Brutus",
@@ -5078,7 +5078,7 @@
   {
    "player": "Trobro12",
    "board": "Little",
-   "kills": 992,
+   "kills": 995,
    "top": [
     {
      "name": "Wintertodt",
@@ -5090,7 +5090,7 @@
     },
     {
      "name": "The Royal Titans",
-     "gain": 177
+     "gain": 180
     }
    ]
   },

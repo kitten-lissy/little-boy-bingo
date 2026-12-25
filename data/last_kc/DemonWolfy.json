@@ -1,5 +1,5 @@
 {
- "Barrows Chests": 7,
+ "Barrows Chests": 8,
  "Brutus": 652,
  "Bryophyta": 1,
  "Chaos Fanatic": 25,
@@ -51,7 +51,7 @@
   "Hunter": 71,
   "Magic": 95,
   "Mining": 76,
-  "Overall": 1948,
+  "Overall": 1949,
   "Prayer": 81,
   "Ranged": 93,
   "Runecraft": 65,
@@ -59,7 +59,7 @@
   "Slayer": 80,
   "Smithing": 77,
   "Strength": 92,
-  "Thieving": 77,
+  "Thieving": 78,
   "Woodcutting": 75
  }
 }
