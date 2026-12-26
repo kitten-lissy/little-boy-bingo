@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25 21:56 UTC",
+ "checked": "2026-12-26 02:18 UTC",
  "started": true,
  "start": "2026-11-20 01:00 UTC",
  "players": [
@@ -578,11 +578,11 @@
      "gain": 3
     },
     {
-     "name": "Shellbane Gryphon",
-     "gain": 2
+     "name": "Tombs of Amascut: Expert Mode",
+     "gain": 3
     },
     {
-     "name": "Tombs of Amascut: Expert Mode",
+     "name": "Shellbane Gryphon",
      "gain": 2
     },
     {
@@ -784,7 +784,7 @@
    "sources": [
     "WikiSync",
     "Temple",
-    "Hiscores"
+    "Hiscores (last known)"
    ],
    "combat": 126,
    "skills": {
@@ -2803,7 +2803,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 52,
+    "kills": 53,
     "kills_by": [
      {
       "player": "SSora",
@@ -2814,12 +2814,12 @@
       "kills": 9
      },
      {
-      "player": "Trobro12",
+      "player": "DemonWolfy",
       "kills": 6
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Trobro12",
+      "kills": 6
      }
     ],
     "on_it_kills": [
@@ -3356,7 +3356,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 52,
+    "kills": 53,
     "kills_by": [
      {
       "player": "SSora",
@@ -3367,12 +3367,12 @@
       "kills": 9
      },
      {
-      "player": "Trobro12",
+      "player": "DemonWolfy",
       "kills": 6
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Trobro12",
+      "kills": 6
      }
     ],
     "on_it_kills": [
@@ -3716,7 +3716,7 @@
     "starred": false,
     "manual": false,
     "progress": "",
-    "kills": 143,
+    "kills": 144,
     "kills_by": [
      {
       "player": "SSora",
@@ -3728,7 +3728,7 @@
      },
      {
       "player": "DemonWolfy",
-      "kills": 5
+      "kills": 6
      },
      {
       "player": "Trobro12",
@@ -3895,7 +3895,7 @@
     "starred": true,
     "manual": false,
     "progress": "",
-    "kills": 52,
+    "kills": 53,
     "kills_by": [
      {
       "player": "SSora",
@@ -3906,12 +3906,12 @@
       "kills": 9
      },
      {
-      "player": "Trobro12",
+      "player": "DemonWolfy",
       "kills": 6
      },
      {
-      "player": "DemonWolfy",
-      "kills": 5
+      "player": "Trobro12",
+      "kills": 6
      }
     ],
     "on_it_kills": [],
@@ -4840,7 +4840,7 @@
   },
   {
    "boss": "Tombs of Amascut: Expert Mode",
-   "kills": 14,
+   "kills": 15,
    "by": [
     {
      "player": "Caffeine Guy",
@@ -4852,7 +4852,7 @@
     },
     {
      "player": "DemonWolfy",
-     "kills": 2
+     "kills": 3
     }
    ]
   },
@@ -5067,7 +5067,7 @@
   {
    "player": "DemonWolfy",
    "board": "Little",
-   "kills": 1338,
+   "kills": 1339,
    "top": [
     {
      "name": "Brutus",
